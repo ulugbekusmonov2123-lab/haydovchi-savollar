@@ -1,10 +1,11 @@
 {
  "format": 1,
- "nashr": 4,
+ "nashr": 5,
  "fayllar": {
   "savollar.json": "cb93120999d0db9d41d44262c5b6a09b18a73472d56d02734c26e2d41864b9cd",
-  "harakat.json": "bc89b49841d3fc8f531e5f4ccbfaf7498b90cbc7044f632460f83d503305f54e",
+  "harakat.json": "811cd259bac75d5d353a862b2667ba07b79732a29a408183e93d00d70e699d3e",
   "jism/avtobus.png": "78f4de290135f0918a3c047d84288c608695e5cf465a9012f3ad5f2d24aa49a4",
+  "jism/film_29.png": "0a8b9751ef7a0826c09fd10e3fc5de61ce321ae7f732334b5b5859ca7966f130",
   "jism/harf_A.png": "e396d93ed51cb0223c3b5b792abb1b952fd003cb59988e4bb47a3eafc97daf43",
   "jism/harf_B.png": "0164384df2c7bec2c7f8d6067afbc124e6c719428583cfd05d7e40033adf7cb4",
   "jism/ishora_c.png": "304ec6be61beed53c51ad07daf9abeab5474bd6ce88aaf84b547c2462227ba20",
@@ -55,7 +56,7 @@
   "savol/26.png": "6c94d1043e2ac57a9015e451d33c66faa19b31b17ca34aa2b3b25c66b4cba6f0",
   "savol/27.png": "53f17834c5e3f311b18ef6df6064cfb3cbe96ac2f5c2bf30ec346800036995a2",
   "savol/28.png": "2eb2ab709765fb950407218568e18d6f81fac73921afcc5a2a840682357f76bf",
-  "savol/29.png": "9a745f640572de0c796bf4860b7fc3edfaa43c65fc61d938ca0214a446cc0514",
+  "savol/29.png": "20952025c041cff33c4f38e80550fe93622f05738ed9eda1497a7cb572e28bc1",
   "savol/30.png": "14a74ba697a92aa77509f47264fae73164177fffccd9e7fdc9b00e4d9d0a595a",
   "savol/31.png": "0641effa94afe8d21ce94d408972f2720d73c72dcd8391b79a38d173506699e7",
   "savol/32.png": "3ae7c2d963fea286687093478ab5e48cc2c79e26c5bfe9b78866840cdeb32ddc",
