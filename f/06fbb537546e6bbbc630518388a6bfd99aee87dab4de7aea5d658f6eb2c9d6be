@@ -1,0 +1,4964 @@
+[
+ {
+  "id": 1,
+  "bob": "Tezlik",
+  "savol": "Toshkent shahrida yengil avtomobil uchun ruxsat etilgan eng yuqori tezlik qancha (belgi bo'lmasa)?",
+  "javoblar": [
+   "50 km/soat",
+   "60 km/soat",
+   "70 km/soat",
+   "80 km/soat"
+  ],
+  "togri": 1,
+  "izoh": "Nukus va Toshkent shaharlarida, viloyat va tuman markazlarida hamda shaharlar hududida tezlik 60 km/soatdan oshmasligi kerak.",
+  "manba": "YHQ 78-band, 2-xatboshi"
+ },
+ {
+  "id": 2,
+  "bob": "Tezlik",
+  "savol": "Shahar ham, tuman markazi ham bo'lmagan qishloqda (tezlik belgisi yo'q) eng yuqori ruxsat etilgan tezlik qancha?",
+  "javoblar": [
+   "60 km/soat",
+   "70 km/soat",
+   "80 km/soat",
+   "90 km/soat"
+  ],
+  "togri": 1,
+  "izoh": "Aholi punktlarida tezlik 70 km/soatdan oshmasligi kerak; shaharlarda, viloyat va tuman markazlarida esa 60 km/soat.",
+  "manba": "YHQ 78-band"
+ },
+ {
+  "id": 3,
+  "bob": "Tezlik",
+  "savol": "Maktab oldida tegishli belgi o'rnatilgan bo'lsa, undan oldin va o'tib ketib 300 metrgacha tezlik qanchadan oshmasligi kerak?",
+  "javoblar": [
+   "20 km/soat",
+   "30 km/soat",
+   "40 km/soat",
+   "50 km/soat"
+  ],
+  "togri": 1,
+  "izoh": "Maktab va maktabgacha ta'lim tashkilotlariga yetmasdan va o'tib ketib 300 metrdan kam masofada — 30 km/soat.",
+  "manba": "YHQ 78-band"
+ },
+ {
+  "id": 4,
+  "bob": "Tezlik",
+  "savol": "Turar joy dahasida (uylar orasidagi hovlida) tezlik qanchadan oshmasligi kerak?",
+  "javoblar": [
+   "10 km/soat",
+   "20 km/soat",
+   "30 km/soat",
+   "40 km/soat"
+  ],
+  "togri": 1,
+  "izoh": "Turar joy dahalari va yondosh hududlarda — 20 km/soat.",
+  "manba": "YHQ 78-band"
+ },
+ {
+  "id": 5,
+  "bob": "Tezlik",
+  "savol": "Aholi punktidan tashqarida yengil avtomobil uchun eng yuqori tezlik qancha?",
+  "javoblar": [
+   "80 km/soat",
+   "90 km/soat",
+   "100 km/soat",
+   "120 km/soat"
+  ],
+  "togri": 2,
+  "izoh": "Aholi punktlaridan tashqarida yengil avtomobillar va to'liq vazni 3,5 tonnagacha yuk avtomobillari uchun — 100 km/soat.",
+  "manba": "YHQ 79-band"
+ },
+ {
+  "id": 6,
+  "bob": "Tezlik",
+  "savol": "Aholi punktidan tashqarida shaharlararo qatnaydigan avtobus uchun eng yuqori tezlik qancha?",
+  "javoblar": [
+   "70 km/soat",
+   "80 km/soat",
+   "90 km/soat",
+   "100 km/soat"
+  ],
+  "togri": 2,
+  "izoh": "Shaharlararo avtobus va mikroavtobuslar uchun — 90 km/soat.",
+  "manba": "YHQ 79-band"
+ },
+ {
+  "id": 7,
+  "bob": "Tezlik",
+  "savol": "Aholi punktidan tashqarida tirkamali yengil avtomobil uchun eng yuqori tezlik qancha?",
+  "javoblar": [
+   "70 km/soat",
+   "80 km/soat",
+   "90 km/soat",
+   "100 km/soat"
+  ],
+  "togri": 1,
+  "izoh": "Tirkamali yengil avtomobillar, mototsikllar va 3,5 tonnadan og'ir yuk avtomobillari uchun — 80 km/soat.",
+  "manba": "YHQ 79-band"
+ },
+ {
+  "id": 8,
+  "bob": "Tezlik",
+  "savol": "Aholi punktidan tashqarida tirkamali yuk avtomobili uchun eng yuqori tezlik qancha?",
+  "javoblar": [
+   "60 km/soat",
+   "70 km/soat",
+   "80 km/soat",
+   "90 km/soat"
+  ],
+  "togri": 1,
+  "izoh": "Tirkamali yuk avtomobillari uchun — 70 km/soat.",
+  "manba": "YHQ 79-band"
+ },
+ {
+  "id": 9,
+  "bob": "Tezlik",
+  "savol": "Haydovchi yo'lda xavfni sezsa nima qilishi kerak?",
+  "javoblar": [
+   "Signal chalib, tezlikni saqlab o'tishi",
+   "Tezlikni to'liq to'xtashni ta'minlaydigan darajada kamaytirishi yoki xavfsiz aylanib o'tishi",
+   "Faqat avariya ishorasini yoqishi",
+   "Chapdagi bo'lakka o'tib tezlikni oshirishi"
+  ],
+  "togri": 1,
+  "izoh": "Xavf yuzaga kelsa, haydovchi to'liq to'xtashni ta'minlaydigan darajada tezlikni kamaytirishi yoki boshqalarga xavf tug'dirmay aylanib o'tishi kerak.",
+  "manba": "YHQ 77-band, 3-xatboshi"
+ },
+ {
+  "id": 10,
+  "bob": "Quvib o'tish",
+  "savol": "Quvib o'tishni boshlashdan oldin haydovchi qaysi ishorani yoqishi kerak?",
+  "javoblar": [
+   "O'ngga burilish ishorasini",
+   "Chapga burilish ishorasini",
+   "Avariya ishorasini",
+   "Uzoqni yorituvchi farani"
+  ],
+  "togri": 1,
+  "izoh": "Quvib o'tishdan oldin chapga burilish ishorasi yoqiladi va yo'l bo'shligiga ishonch hosil qilinadi.",
+  "manba": "YHQ 82-band"
+ },
+ {
+  "id": 11,
+  "bob": "Quvib o'tish",
+  "savol": "Oldingi mashina chapga burilish ishorasini berib burilayotgan bo'lsa, uni qaysi tomondan o'zib ketish mumkin?",
+  "javoblar": [
+   "Chap tomondan",
+   "O'ng tomondan",
+   "Umuman mumkin emas",
+   "Faqat signal chalgandan keyin chapdan"
+  ],
+  "togri": 1,
+  "izoh": "Chapga burilishga kirishgan transport vositasini o'zib ketish o'ng tomondan amalga oshiriladi.",
+  "manba": "YHQ 83-band"
+ },
+ {
+  "id": 12,
+  "bob": "Quvib o'tish",
+  "savol": "Sizni quvib o'tayotgan mashina bo'lsa, nima qilish taqiqlanadi?",
+  "javoblar": [
+   "O'ng tomonga yaqinroq yurish",
+   "Tezlikni oshirib yoki boshqa harakat bilan to'sqinlik qilish",
+   "Tezlikni saqlash",
+   "Oynaga qarash"
+  ],
+  "togri": 1,
+  "izoh": "Quvib o'tilayotgan haydovchiga tezlikni oshirish yoki boshqa xatti-harakatlar bilan to'sqinlik qilish taqiqlanadi.",
+  "manba": "YHQ 84-band"
+ },
+ {
+  "id": 13,
+  "bob": "Quvib o'tish",
+  "savol": "Qaysi joyda quvib o'tish TAQIQLANADI?",
+  "javoblar": [
+   "To'g'ri, yaxshi ko'rinadigan yo'lda",
+   "Piyodalar o'tish joyida",
+   "Avtomagistralning chap bo'lagida",
+   "Bir tomonlama keng yo'lda"
+  ],
+  "togri": 1,
+  "izoh": "Piyodalar o'tish joylarida quvib o'tish taqiqlanadi.",
+  "manba": "YHQ 86-band"
+ },
+ {
+  "id": 14,
+  "bob": "Quvib o'tish",
+  "savol": "Temir yo'l kesishmasigacha qancha masofa qolganda quvib o'tish taqiqlanadi?",
+  "javoblar": [
+   "50 metrdan kam",
+   "100 metrdan kam",
+   "150 metrdan kam",
+   "300 metrdan kam"
+  ],
+  "togri": 1,
+  "izoh": "Temir yo'l kesishmalarida va ulargacha 100 metrdan kam masofa qolganda quvib o'tish taqiqlanadi.",
+  "manba": "YHQ 86-band"
+ },
+ {
+  "id": 15,
+  "bob": "Quvib o'tish",
+  "savol": "Ko'prikda quvib o'tish mumkinmi?",
+  "javoblar": [
+   "Ha, agar yo'l bo'sh bo'lsa",
+   "Yo'q, ko'priklarda, yo'l o'tkazgich va estakadalarda va ularning ostida taqiqlanadi",
+   "Faqat kunduzi mumkin",
+   "Faqat yengil avtomobillarga mumkin"
+  ],
+  "togri": 1,
+  "izoh": "Ko'priklarda, yo'l o'tkazgichlarda, estakadalarda va ularning ostida quvib o'tish taqiqlanadi.",
+  "manba": "YHQ 86-band"
+ },
+ {
+  "id": 16,
+  "bob": "Quvib o'tish",
+  "savol": "Quvib o'tib bo'lgach haydovchi nima qilishi shart?",
+  "javoblar": [
+   "Chap bo'lakda davom etishi",
+   "Ilgari egallagan harakatlanish yo'nalishiga qaytishi",
+   "To'xtashi",
+   "Signal chalishi"
+  ],
+  "togri": 1,
+  "izoh": "Quvib o'tishni tugallagandan so'ng haydovchi ilgari egallagan yo'nalishga qaytishi shart.",
+  "manba": "YHQ 85-band"
+ },
+ {
+  "id": 17,
+  "bob": "Temir yo'l kesishmasi",
+  "savol": "Shlagbaum yo'q, harakat taqiqlangan bo'lsa, haydovchi birinchi temir yo'l izidan kamida qancha masofada to'xtashi kerak?",
+  "javoblar": [
+   "5 metr",
+   "10 metr",
+   "15 metr",
+   "20 metr"
+  ],
+  "togri": 1,
+  "izoh": "To'xtash chizig'i, belgi yoki svetofor bo'lmasa: shlagbaumga kamida 5 metr, shlagbaum bo'lmasa birinchi izga kamida 10 metr qolganda to'xtash kerak.",
+  "manba": "YHQ 119-band"
+ },
+ {
+  "id": 18,
+  "bob": "Temir yo'l kesishmasi",
+  "savol": "Svetofor ruxsat bergan, lekin shlagbaum yopila boshlagan. Kesishmaga kirish mumkinmi?",
+  "javoblar": [
+   "Ha, svetofor ruxsat bersa bo'ladi",
+   "Yo'q, svetofor ishorasidan qat'i nazar taqiqlanadi",
+   "Tezlikni oshirib o'tib ketish kerak",
+   "Faqat poyezd ko'rinmasa bo'ladi"
+  ],
+  "togri": 1,
+  "izoh": "Shlagbaum yopiq yoki yopila boshlagan bo'lsa, svetofor ishorasidan qat'i nazar kesishmaga kirish taqiqlanadi.",
+  "manba": "YHQ 118-band"
+ },
+ {
+  "id": 19,
+  "bob": "Temir yo'l kesishmasi",
+  "savol": "Kesishmadan keyin tirbandlik bo'lib, siz kesishmada to'xtab qolishingiz mumkin bo'lsa nima qilasiz?",
+  "javoblar": [
+   "Kesishmaga kirib, tirbandlik tugashini kutaman",
+   "Kesishmaga kirmayman",
+   "Qarama-qarshi bo'lakdan aylanib o'taman",
+   "Signal chalib kiraman"
+  ],
+  "togri": 1,
+  "izoh": "Kesishmadan keyin haydovchini to'xtashga majbur qiladigan tirbandlik bo'lsa, kesishmaga kirish taqiqlanadi.",
+  "manba": "YHQ 118-band"
+ },
+ {
+  "id": 20,
+  "bob": "Temir yo'l kesishmasi",
+  "savol": "Mashina temir yo'l kesishmasida majburan to'xtab qolsa, haydovchi birinchi navbatda nima qilishi kerak?",
+  "javoblar": [
+   "Yordam kelishini kutishi",
+   "Darhol odamlarni tushirishi va kesishmani bo'shatish choralarini ko'rishi",
+   "Dvigatelni ta'mirlashni boshlashi",
+   "Mashinani qulflab ketishi"
+  ],
+  "togri": 1,
+  "izoh": "Majburan to'xtab qolgan haydovchi darhol odamlarni tushirishi va kesishmani bo'shatish choralarini ko'rishi kerak.",
+  "manba": "YHQ 120-band"
+ },
+ {
+  "id": 21,
+  "bob": "Yoritish asboblari",
+  "savol": "Qarama-qarshi mashinaga kamida qancha masofa qolganda uzoqni yorituvchi faradan yaqinni yorituvchiga o'tish kerak?",
+  "javoblar": [
+   "50 metr",
+   "100 metr",
+   "150 metr",
+   "300 metr"
+  ],
+  "togri": 2,
+  "izoh": "Qarama-qarshi transport vositasiga kamida 150 metr qolganda yaqinni yorituvchi faralar yoqilishi kerak.",
+  "manba": "YHQ 135-band"
+ },
+ {
+  "id": 22,
+  "bob": "Yoritish asboblari",
+  "savol": "Qarshidagi faralar ko'zingizni qamashtirsa nima qilish kerak?",
+  "javoblar": [
+   "Uzoq farani yoqib javob berish",
+   "Avariya ishorasini yoqib, bo'lakni o'zgartirmasdan tezlikni kamaytirish va to'xtash",
+   "Chap bo'lakka o'tish",
+   "Tezlikni oshirib tezroq o'tib ketish"
+  ],
+  "togri": 1,
+  "izoh": "Ko'zi qamashgan haydovchi avariya ishoralarini yoqishi, harakatlanish bo'lagini o'zgartirmasdan tezlikni kamaytirishi va to'xtashi kerak.",
+  "manba": "YHQ 135-band"
+ },
+ {
+  "id": 23,
+  "bob": "Yoritish asboblari",
+  "savol": "Tunnelda kunduzi, tunnel yoritilgan bo'lsa ham, faralar yoqilishi shartmi?",
+  "javoblar": [
+   "Yo'q, yoritilgan bo'lsa shart emas",
+   "Ha, yo'lning yoritilganligidan qat'i nazar tunnellarda faralar yoqilishi kerak",
+   "Faqat avtobuslar uchun shart",
+   "Faqat tunda shart"
+  ],
+  "togri": 1,
+  "izoh": "Tunnellarda yo'lning yoritilganligidan qat'i nazar uzoqni yoki yaqinni yorituvchi faralar yoqilgan bo'lishi kerak.",
+  "manba": "YHQ 134-band"
+ },
+ {
+  "id": 24,
+  "bob": "Yoritish asboblari",
+  "savol": "Tunda yoritilmagan yo'lda to'xtab turgan mashinada qaysi chiroqlar yoqilgan bo'lishi kerak?",
+  "javoblar": [
+   "Hech qanday",
+   "Gabarit chiroqlari",
+   "Faqat salon chirog'i",
+   "Faqat tumanga qarshi faralar"
+  ],
+  "togri": 1,
+  "izoh": "Sutkaning qorong'i vaqtida yo'lning yoritilmagan qismida to'xtagan yoki to'xtab turgan transport vositasida gabarit chiroqlari yoqilgan bo'lishi kerak.",
+  "manba": "YHQ 136-band"
+ },
+ {
+  "id": 25,
+  "bob": "Yo'l belgilari",
+  "savol": "Yo'l chetida shu belgi turibdi. Haydovchi 3 daqiqaga to'xtab, yo'lovchini tushirmoqchi. Mumkinmi?",
+  "javoblar": [
+   "Yo'q, bu yerda umuman to'xtash mumkin emas",
+   "Ha, belgi 10 daqiqagacha to'xtashni taqiqlamaydi",
+   "Faqat kechasi mumkin",
+   "Faqat taksilarga mumkin"
+  ],
+  "togri": 1,
+  "izoh": "Bu 3.28 \"To'xtab turish taqiqlangan\" belgisi. U uzoq to'xtab turishni taqiqlaydi. 10 daqiqagacha to'xtash esa \"to'xtash\" hisoblanadi va bu belgi uni taqiqlamaydi.",
+  "manba": "YHQ 1-ilova, 3.28-belgi; 6-band (\"to'xtash\" ta'rifi)",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/25.png"
+ },
+ {
+  "id": 26,
+  "bob": "Yo'l belgilari",
+  "savol": "Rasmdagi belgi qaysi haydovchiga to'xtashni taqiqlaydi?",
+  "javoblar": [
+   "Faqat A haydovchiga",
+   "Faqat B haydovchiga",
+   "Ikkala haydovchiga",
+   "Hech qaysisiga"
+  ],
+  "togri": 0,
+  "izoh": "3.27 \"To'xtash taqiqlangan\" belgisi yo'lning qaysi tomoniga o'rnatilsa, faqat o'sha tomonga ta'sir qiladi. B qarama-qarshi tomonda.",
+  "manba": "YHQ 1-ilova, 3.27-belgi va 3-bo'lim izohi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/26.png"
+ },
+ {
+  "id": 27,
+  "bob": "Yo'l belgilari",
+  "savol": "Chorraha oldida shu belgini ko'rdingiz. Qaysi yo'nalishda yurish mumkin EMAS?",
+  "javoblar": [
+   "To'g'riga",
+   "O'ngga",
+   "Chapga",
+   "Barcha yo'nalishlarda mumkin"
+  ],
+  "togri": 2,
+  "izoh": "Bu 4.1.4 belgisi: faqat to'g'riga yoki o'ngga yurish mumkin. Chapga burilish belgida ko'rsatilmagan, demak taqiqlanadi.",
+  "manba": "YHQ 1-ilova, 4.1.1–4.1.6-belgilar",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/27.png"
+ },
+ {
+  "id": 28,
+  "bob": "Yo'l belgilari",
+  "savol": "Oq mashina oldidagi belgi aynan qaysi manyovrni taqiqlaydi?",
+  "javoblar": [
+   "O'ngga burilishni",
+   "To'g'riga yurishni",
+   "To'xtashni",
+   "Chapga burilishni"
+  ],
+  "togri": 3,
+  "izoh": "Bu 3.18.2 \"Chapga burilish taqiqlanadi\" belgisi. U o'rnatilgan chorrahadagi qatnov qismlari kesishmasiga taalluqli.",
+  "manba": "YHQ 1-ilova, 3.18.2-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/28.png"
+ },
+ {
+  "id": 29,
+  "bob": "Chorrahalar",
+  "savol": "Teng ahamiyatli yo'llar kesishgan, svetofor va belgi yo'q. Kim yo'l beradi?",
+  "javoblar": [
+   "Qizil mashina",
+   "Oq mashina",
+   "Tezligi pastroq bo'lgani",
+   "Keyinroq yetib kelgani"
+  ],
+  "togri": 1,
+  "izoh": "Teng ahamiyatli chorrahada o'ngdan kelayotganga yo'l beriladi. Qizil mashina oq mashinaga o'ng tomondan kelyapti.",
+  "manba": "YHQ 105-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/29.png"
+ },
+ {
+  "id": 30,
+  "bob": "Chorrahalar",
+  "savol": "Ko'k mashina teng ahamiyatli chorrahada chapga burilmoqchi, yashil mashina qarshidan to'g'riga kelyapti. Ko'k mashina haydovchisi nima qiladi?",
+  "javoblar": [
+   "Yashil mashinani o'tkazib yuboradi",
+   "Birinchi buriladi, chunki ishora yoqqan",
+   "Tovushli ishora berib buriladi",
+   "Yashil mashina to'xtashini talab qiladi"
+  ],
+  "togri": 0,
+  "izoh": "Chapga burilayotgan haydovchi qarshidan to'g'riga yoki o'ngga ketayotgan transportga yo'l beradi. Burilish chirog'i imtiyoz bermaydi.",
+  "manba": "YHQ 107-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/30.png"
+ },
+ {
+  "id": 31,
+  "bob": "Chorrahalar",
+  "savol": "Teng ahamiyatli chorrahaga tramvay va uning o'ng tomonidan sariq mashina keldi. Kim birinchi o'tadi?",
+  "javoblar": [
+   "Sariq mashina, chunki u o'ngda",
+   "Kim birinchi yetib kelsa",
+   "Tramvay",
+   "Haydovchilar o'zaro kelishadi"
+  ],
+  "togri": 2,
+  "izoh": "Teng ahamiyatli chorrahada tramvay, qaysi yo'nalishda ketishidan qat'i nazar, relssiz transportdan oldin o'tadi.",
+  "manba": "YHQ 105-band, 2-xatboshi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/31.png"
+ },
+ {
+  "id": 32,
+  "bob": "Chorrahalar",
+  "savol": "Svetoforda qizil bilan birga o'ngga yashil yo'naltirgich yondi. Ko'k mashina o'ngga burilishda nimaga majbur?",
+  "javoblar": [
+   "Hech narsaga, yo'l unga ochiq",
+   "Asosiy ishora yashil bo'lishini kutishga",
+   "Faqat piyodalarga qarashga",
+   "Boshqa yo'nalishdan kelayotganlarga yo'l berishga"
+  ],
+  "togri": 3,
+  "izoh": "Qizil yoki sariq bilan birga yongan yashil yo'naltirgich bo'yicha yurish mumkin, lekin boshqa yo'nalishlardan kelayotgan transportga yo'l berish shart.",
+  "manba": "YHQ 100-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/32.png"
+ },
+ {
+  "id": 33,
+  "bob": "Tartibga soluvchi",
+  "savol": "Tartibga soluvchi qo'lini yuqoriga ko'tardi. Chorrahaga hali yaqinlashmagan haydovchi nima qiladi?",
+  "javoblar": [
+   "To'xtaydi, hamma yo'nalishda harakat taqiqlangan",
+   "Faqat o'ngga buriladi",
+   "Tezlikni oshirib o'tib oladi",
+   "Svetofor yashil bo'lsa, yuraveradi"
+  ],
+  "togri": 0,
+  "izoh": "Qo'l yuqoriga ko'tarilsa, barcha transport va piyodalar uchun harakat taqiqlanadi. Faqat keskin tormozsiz to'xtashga ulgurmaydiganlar o'tib ketishi mumkin.",
+  "manba": "YHQ 38, 42-bandlar",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/33.png"
+ },
+ {
+  "id": 34,
+  "bob": "Tartibga soluvchi",
+  "savol": "Tartibga soluvchi qo'llarini yonga uzatgan va sizga (ko'k mashina) yuzi bilan turibdi. Nima qilasiz?",
+  "javoblar": [
+   "To'g'riga yuraman",
+   "Faqat o'ngga burilaman",
+   "To'xtayman",
+   "Chapga burilaman"
+  ],
+  "togri": 2,
+  "izoh": "Qo'llar yonga uzatilganda tartibga soluvchining old va orqa tomonidan harakatlanish taqiqlanadi.",
+  "manba": "YHQ 38-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/34.png"
+ },
+ {
+  "id": 35,
+  "bob": "Tartibga soluvchi",
+  "savol": "Tartibga soluvchi qo'llarini yonga uzatgan. Qizil mashina uning yon tomonidan kelyapti. Qaysi yo'nalishda yurishi mumkin?",
+  "javoblar": [
+   "Faqat to'g'riga",
+   "To'g'riga va o'ngga",
+   "Barcha yo'nalishlarda",
+   "Hech qayerga"
+  ],
+  "togri": 1,
+  "izoh": "Qo'llar yonga uzatilgan yoki tushirilganda yon tomondan kelayotgan relssiz transportga to'g'riga va o'ngga yurishga ruxsat beriladi.",
+  "manba": "YHQ 38-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/35.png"
+ },
+ {
+  "id": 36,
+  "bob": "Maxsus ishoralar",
+  "savol": "Yo'l xizmati mashinasida sariq mayoqcha yonib turibdi. Bu nimani bildiradi?",
+  "javoblar": [
+   "Unga hamma yo'l berishi shart",
+   "U qizil chiroqda ham o'ta oladi",
+   "Uni quvib o'tish har doim taqiqlangan",
+   "Xavf haqida ogohlantiradi, imtiyoz bermaydi"
+  ],
+  "togri": 3,
+  "izoh": "Sariq yoki zarg'aldoq mayoqcha faqat xavf haqida ogohlantiradi. Imtiyoz olish uchun ko'k yoki qizil mayoqcha va maxsus tovushli ishora birga yoqilgan bo'lishi kerak.",
+  "manba": "YHQ 25, 28-bandlar",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/36.png"
+ },
+ {
+  "id": 37,
+  "bob": "Odam va yuk tashish",
+  "savol": "Odam tashishga mo'ljallangan yuk avtomobilida o'rindiqlar yukxona tubidan qanday balandlikda mahkamlanadi?",
+  "javoblar": [
+   "0,1–0,2 metr",
+   "0,6–0,8 metr",
+   "0,3–0,5 metr",
+   "Balandligi belgilanmagan"
+  ],
+  "togri": 2,
+  "izoh": "O'rindiqlar yukxonaning pastki qismidan 0,3–0,5 metr balandlikda mahkamlanadi. Yukxona borti esa 1,3 metrdan past bo'lmasligi shart.",
+  "manba": "YHQ 153-band",
+  "qiyinlik": 3,
+  "toifa": "C",
+  "rasm": "assets/savol/37.png"
+ },
+ {
+  "id": 38,
+  "bob": "Taniqlik belgilari",
+  "savol": "Avtopoyezdning umumiy uzunligi 22 metr. Uning orqasiga qaysi taniqlik belgisi o'rnatiladi?",
+  "javoblar": [
+   "\"Katta o'lchamli yuk\"",
+   "\"Uzun o'lchamli transport vositasi\"",
+   "\"Turumlangan\"",
+   "Belgi talab qilinmaydi"
+  ],
+  "togri": 1,
+  "izoh": "Yukli yoki yuksiz uzunligi 20 metrdan oshadigan transport vositasining orqasiga \"Uzun o'lchamli transport vositasi\" belgisi o'rnatiladi.",
+  "manba": "YHQ 176-band",
+  "qiyinlik": 2,
+  "toifa": "CE",
+  "rasm": "assets/savol/38.png"
+ },
+ {
+  "id": 39,
+  "bob": "Avtomagistral",
+  "savol": "Avtomagistralda kerakli chiqishdan o'tib ketdingiz. To'g'ri yechim qaysi?",
+  "javoblar": [
+   "Keyingi chiqishgacha davom etish",
+   "Chetga olib, orqaga yurish",
+   "Ajratuvchi bo'lakdagi uzilishdan qayrilib olish",
+   "To'xtab, yo'l bo'shashini kutish"
+  ],
+  "togri": 0,
+  "izoh": "Avtomagistralda orqaga yurish, ajratuvchi bo'lakning uzilish joylarida qayrilib olish va maxsus maydonchalardan boshqa joyda to'xtash taqiqlanadi.",
+  "manba": "YHQ 121-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/39.png"
+ },
+ {
+  "id": 40,
+  "bob": "Manyovrlar",
+  "savol": "Haydovchi orqaga yurib, piyodalar o'tish joyidan o'tmoqchi. Bu mumkinmi?",
+  "javoblar": [
+   "Ha, piyoda bo'lmasa",
+   "Ha, avariya chirog'ini yoqib",
+   "Ha, yordamchi kishi ko'rsatib tursa",
+   "Yo'q, bu joyda orqaga yurish taqiqlangan"
+  ],
+  "togri": 3,
+  "izoh": "Qayrilib olish mumkin bo'lmagan joylarda orqaga yurish ham taqiqlanadi. Piyodalar o'tish joyi shular qatoriga kiradi.",
+  "manba": "YHQ 62, 63-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/40.png"
+ },
+ {
+  "id": 41,
+  "bob": "Manyovrlar",
+  "savol": "Yo'l ikki tomonlama, har yo'nalishda 2 tadan tasma bor. Ko'k mashina oldidagilarni quvib o'tish uchun qarama-qarshi tasmaga chiqsa bo'ladimi?",
+  "javoblar": [
+   "Ha, qarshidan mashina kelmasa",
+   "Yo'q, bunday yo'lda bu taqiqlangan",
+   "Ha, burilish chirog'ini yoqib",
+   "Ha, tezlik 40 km/soatdan past bo'lsa"
+  ],
+  "togri": 1,
+  "izoh": "To'rt va undan ortiq tasmali ikki tomonlama yo'lda qarama-qarshi yo'nalish tasmalariga chiqish taqiqlanadi, u yer bo'sh bo'lsa ham.",
+  "manba": "YHQ 65-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/41.png"
+ },
+ {
+  "id": 42,
+  "bob": "Yo'l chiziqlari",
+  "savol": "Asfaltda \"STOP\" yozuvi va oldinda sakkiz burchakli STOP belgisi (2.5) turibdi. Yozuv haydovchini nima haqida ogohlantiradi?",
+  "javoblar": [
+   "To'xtash chizig'i yaqinligi haqida",
+   "Avtobus bekati yaqinligi haqida",
+   "Yo'l berk ekani haqida",
+   "To'xtab turish joyi borligi haqida"
+  ],
+  "togri": 0,
+  "izoh": "1.21 (\"STOP\") yozuvi 2.5 belgisi bilan birga qo'llanilganda 1.12 to'xtash chizig'iga yaqinlashayotganingizni bildiradi.",
+  "manba": "YHQ 2-ilova, 1.21-chiziq",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/42.png"
+ },
+ {
+  "id": 43,
+  "bob": "Texnik holat",
+  "savol": "Yo'lga chiqishdan oldin gidravlik tormoz tizimidan suyuqlik sizayotganini ko'rdingiz. To'g'ri qaror qaysi?",
+  "javoblar": [
+   "Suyuqlik quyib, safarga chiqish",
+   "Sekin haydab yetib olish",
+   "Nosozlik tuzatilmaguncha haydamaslik",
+   "Faqat qo'l tormozidan foydalanish"
+  ],
+  "togri": 2,
+  "izoh": "Gidravlik tormoz yuritmasining zichligi buzilgan bo'lsa, transport vositasidan foydalanish taqiqlanadi.",
+  "manba": "YHQ 3-ilova, 1.3-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/43.png"
+ },
+ {
+  "id": 44,
+  "bob": "Texnik holat",
+  "savol": "Yo'lovchi avtobusida (M2, M3 toifa) kamida nechta o't o'chirgich bo'lishi kerak?",
+  "javoblar": [
+   "1 ta",
+   "2 ta",
+   "3 ta",
+   "Talab qilinmaydi"
+  ],
+  "togri": 1,
+  "izoh": "Ikkita: bittasi haydovchi kabinasida, ikkinchisi yo'lovchilar salonida. Tibbiyot qutichasi va oynani sindirish bolg'achasi ham bo'lishi shart.",
+  "manba": "YHQ 3-ilova, 7.10-band",
+  "qiyinlik": 2,
+  "toifa": "D",
+  "rasm": "assets/savol/44.png"
+ },
+ {
+  "id": 45,
+  "bob": "Haydovchining majburiyatlari",
+  "savol": "Yo'l chetidagi shifokor sizni to'xtatdi: u yo'lingiz ustidagi bemorga shoshilinch yordamga ketyapti. Nima qilasiz?",
+  "javoblar": [
+   "Rad etaman, bu taksining ishi",
+   "Faqat pul to'lasa olib boraman",
+   "Uni olib borishim shart",
+   "IIO xodimi buyursagina olib boraman"
+  ],
+  "togri": 2,
+  "izoh": "Yo'lakay yo'nalishda kechiktirib bo'lmaydigan tibbiy yordamga ketayotgan tibbiyot xodimiga haydovchi transport vositasini berishi shart. Undan xizmat guvohnomasini ko'rsatishni so'rashingiz mumkin.",
+  "manba": "YHQ 11-band, \"z\" kichik bandi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/45.png"
+ },
+ {
+  "id": 46,
+  "bob": "Yo'l chiziqlari",
+  "savol": "Yo'l o'rtasida uzluksiz chiziq bor. Chapdagi yoqilg'i shoxobchasiga shu joydan burilsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, uzluksiz chiziqni bosib o'tish mumkin emas",
+   "Ha, qarshidan mashina kelmasa",
+   "Ha, chap burilish chirog'ini yoqib",
+   "Ha, tezlik past bo'lsa"
+  ],
+  "togri": 0,
+  "izoh": "1.1 uzluksiz chizig'ini bosib o'tish taqiqlanadi. Burilish yoki qayrilib olish ruxsat etilgan joygacha davom etish kerak.",
+  "manba": "YHQ 2-ilova, 1.1-chiziq",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/46.png"
+ },
+ {
+  "id": 47,
+  "bob": "Yo'l belgilari",
+  "savol": "Tor ko'prik oldida shu belgi turibdi, qarshidan qizil mashina yaqinlashdi. Ko'k mashina haydovchisi nima qiladi?",
+  "javoblar": [
+   "Birinchi o'tadi, belgi unga imtiyoz beradi",
+   "Signal berib, baravar kiradi",
+   "Tezlashib, oldin o'tib oladi",
+   "Qizil mashinani o'tkazib yuboradi"
+  ],
+  "togri": 3,
+  "izoh": "2.6 \"Ro'para harakatlanishning ustunligi\" belgisi: tor qismda bo'lgan yoki unga ro'paradan yaqinlashgan mashinaga yo'l berasiz.",
+  "manba": "YHQ 1-ilova, 2.6-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/47.png"
+ },
+ {
+  "id": 48,
+  "bob": "Yo'l belgilari",
+  "savol": "Oq fondagi shahar nomi ustidan qizil chiziq tortilgan. Bu belgidan keyin nima o'zgaradi?",
+  "javoblar": [
+   "Shaharga kirish taqiqlanadi",
+   "Aholi punkti uchun harakat talablari tugaydi",
+   "Quvib o'tish taqiqlanadi",
+   "Hech narsa o'zgarmaydi"
+  ],
+  "togri": 1,
+  "izoh": "5.23 \"Aholi punktining oxiri\" belgisi aholi punktlarida harakatlanish tartib-talablari bekor bo'lgan joyni bildiradi.",
+  "manba": "YHQ 1-ilova, 5.23-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/48.png"
+ },
+ {
+  "id": 49,
+  "bob": "Manyovrlar",
+  "savol": "O'ng chetdagi avtobus tasmasi uzuq-uzuq chiziq bilan ajratilgan. Ko'k mashina o'ngga burilmoqchi. Qanday buriladi?",
+  "javoblar": [
+   "O'z tasmasidan, avtobus tasmasini kesib",
+   "Bu yerdan o'ngga burilish mumkin emas",
+   "Avval avtobus tasmasiga o'tib, keyin",
+   "Avtobuslar o'tib ketmaguncha kutib"
+  ],
+  "togri": 2,
+  "izoh": "5.9 belgisi bilan belgilangan tasma uzuq-uzuq chiziq bilan ajratilgan bo'lsa, buriluvchi mashinalar shu tasmaga qayta tizilishi kerak. Boshqa paytda bu tasmada yurish taqiqlanadi.",
+  "manba": "YHQ 132-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/49.png"
+ },
+ {
+  "id": 50,
+  "bob": "Chorrahalar",
+  "savol": "Ikkala yo'nalishda ham yashil yondi. Ko'k mashina chapga buriladi, sariq mashina qarshidan to'g'riga kelyapti. Kim birinchi o'tadi?",
+  "javoblar": [
+   "Sariq mashina",
+   "Ko'k mashina",
+   "Ikkalasi baravar",
+   "Chorrahaga birinchi kirgani"
+  ],
+  "togri": 0,
+  "izoh": "Yashil ishorada chapga burilayotgan yoki qayrilayotgan haydovchi qarshidan to'g'riga va o'ngga ketayotganlarga yo'l beradi.",
+  "manba": "YHQ 99-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/50.png"
+ },
+ {
+  "id": 51,
+  "bob": "Chorrahalar",
+  "savol": "Svetofor tramvayga ham, qizil mashinaga ham yashil. Tramvay chapga buriladi, mashina to'g'riga ketadi. Kim yo'l beradi?",
+  "javoblar": [
+   "Tramvay, chunki u buriladi",
+   "Hech kim, ikkalasiga yashil",
+   "Tramvay, chunki u uzunroq",
+   "Qizil mashina"
+  ],
+  "togri": 3,
+  "izoh": "Svetofor ikkalasiga bir vaqtda ruxsat bersa, tramvay qaysi yo'nalishda ketishidan qat'i nazar oldin o'tadi.",
+  "manba": "YHQ 101-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/51.png"
+ },
+ {
+  "id": 52,
+  "bob": "To'xtash",
+  "savol": "Yo'l chetida oq mashina turibdi. Ko'k mashina uning yoniga, ikkinchi qator bo'lib to'xtasa bo'ladimi?",
+  "javoblar": [
+   "Ha, 5 daqiqagacha",
+   "Yo'q, mashinalar bir qator qilib qo'yiladi",
+   "Ha, avariya chirog'ini yoqib",
+   "Ha, haydovchi ichida o'tirsa"
+  ],
+  "togri": 1,
+  "izoh": "Transport vositalari qatnov qismi chetiga bir qator, parallel qo'yiladi. Ikki qator qilib faqat kajavasiz ikki g'ildirakli transportni qo'yish mumkin.",
+  "manba": "YHQ 89-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/52.png"
+ },
+ {
+  "id": 53,
+  "bob": "To'xtash",
+  "savol": "Mashinani rasmdagidek burchak ostida qo'yish qayerda mumkin?",
+  "javoblar": [
+   "Har qanday keng ko'chada",
+   "Bir tomonlama yo'lning istalgan joyida",
+   "Yo'l kengaytirilib, alohida ajratilgan joyda",
+   "Faqat kechqurun, yo'l bo'sh bo'lsa"
+  ],
+  "togri": 2,
+  "izoh": "Odatda mashina yo'l chetiga parallel qo'yiladi. Boshqacha joylashtirish qatnov qismi kengaytirilib ajratilgan joylarda, boshqalarga xalaqit bermasa mumkin.",
+  "manba": "YHQ 89-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/53.png"
+ },
+ {
+  "id": 54,
+  "bob": "Odam va yuk tashish",
+  "savol": "Yuk mashinasiga qum ortildi. Yo'lga chiqishdan oldin nima qilish shart?",
+  "javoblar": [
+   "Yukxona ustini tent bilan to'liq yopish",
+   "Qumga suv sepish kifoya",
+   "Tezlikni 40 km/soatdan oshirmaslik",
+   "Orqaga qizil bayroqcha bog'lash"
+  ],
+  "togri": 0,
+  "izoh": "Sochiluvchan yuk bort sathidan oshmasligi, usti tent bilan to'liq yopilib, mahkam qotirilishi kerak. Yuk chang ko'tarmasligi va yo'lni iflos qilmasligi shart.",
+  "manba": "YHQ 162-band",
+  "qiyinlik": 2,
+  "toifa": "C",
+  "rasm": "assets/savol/54.png"
+ },
+ {
+  "id": 55,
+  "bob": "Odam va yuk tashish",
+  "savol": "Taxtalar mashinaning orqa gabaritidan 1,3 metr chiqib turibdi. Nima qilish kerak?",
+  "javoblar": [
+   "Hech narsa, 2 metrgacha mumkin",
+   "Faqat avariya chirog'ini yoqish",
+   "Orqadan boshqa mashina kuzatib borishi shart",
+   "\"Katta o'lchamli yuk\" belgisini o'rnatish"
+  ],
+  "togri": 3,
+  "izoh": "Yuk oldi yoki orqadan 1 metrdan, yondan 0,4 metrdan ortiq chiqsa, \"Katta o'lchamli yuk\" belgisi qo'yiladi. Qorong'ida oldiga oq, orqasiga qizil chiroq yoki yorug'lik qaytargich ham kerak.",
+  "manba": "YHQ 163-band",
+  "qiyinlik": 3,
+  "toifa": "BC",
+  "rasm": "assets/savol/55.png"
+ },
+ {
+  "id": 56,
+  "bob": "Yo'l belgilari",
+  "savol": "Haydovchi bu belgini ko'rganda nimaga tayyor turishi kerak?",
+  "javoblar": [
+   "Piyodalar uchun yo'lka boshlanishiga",
+   "Oldinda piyodalar o'tish joyi borligiga",
+   "Maktab yaqinligiga",
+   "Piyodalar harakati taqiqlanganiga"
+  ],
+  "togri": 1,
+  "izoh": "Bu 1.20 \"Piyodalar o'tish joyi\" ogohlantiruvchi belgisi: oldinda belgi yoki chiziq bilan belgilangan piyodalar o'tish joyi bor.",
+  "manba": "YHQ 1-ilova, 1.20-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/56.png"
+ },
+ {
+  "id": 57,
+  "bob": "To'xtash",
+  "savol": "Aholi punktidagi bir tomonlama yo'l. Ruxsat etilgan to'liq vazni 5 tonna bo'lgan yuk mashinasi chap chetda qachon to'xtashi mumkin?",
+  "javoblar": [
+   "Faqat yuk ortish yoki tushirish uchun",
+   "Istalgan vaqtda",
+   "Faqat tunda",
+   "Hech qachon"
+  ],
+  "togri": 0,
+  "izoh": "Bir tomonlama yo'lning chap tomonida to'xtash mumkin, lekin to'liq vazni 3,5 tonnadan ko'p yuk mashinalari u yerda faqat yuk ortish va tushirish uchun to'xtaydi.",
+  "manba": "YHQ 88-band",
+  "qiyinlik": 3,
+  "toifa": "C",
+  "rasm": "assets/savol/57.png"
+ },
+ {
+  "id": 58,
+  "bob": "Temir yo'l kesishmasi",
+  "savol": "Yo'l chetidagi X shaklidagi belgi nimani bildiradi?",
+  "javoblar": [
+   "Oldinda chorraha borligini",
+   "Shlagbaumli kesishmani",
+   "Shlagbaumsiz, bir izli temir yo'lni",
+   "Yo'l yopiqligini"
+  ],
+  "togri": 2,
+  "izoh": "1.3.1 \"Bir izli temir yo'l\" belgisi shlagbaumsiz kesishma oldiga o'rnatiladi. Ikki va undan ortiq iz bo'lsa, 1.3.2 belgisi qo'yiladi.",
+  "manba": "YHQ 1-ilova, 1.3.1-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/58.png"
+ },
+ {
+  "id": 59,
+  "bob": "Tartibga soluvchi",
+  "savol": "Tartibga soluvchi o'ng qo'lini oldinga uzatgan, siz (ko'k mashina) uning chap yonidan kelyapsiz. Qayoqqa yurishingiz mumkin?",
+  "javoblar": [
+   "Faqat o'ngga",
+   "Barcha yo'nalishlarda",
+   "Faqat to'g'riga",
+   "Hech qayoqqa"
+  ],
+  "togri": 1,
+  "izoh": "O'ng qo'l oldinga uzatilganda chap yondagi relssiz transportga barcha yo'nalishlarda, old tomondagilarga faqat o'ngga yurish mumkin. Orqa va o'ng yondagilar to'xtaydi.",
+  "manba": "YHQ 38-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/59.png"
+ },
+ {
+  "id": 60,
+  "bob": "Manyovrlar",
+  "savol": "Yo'nalishingizda 2 ta tasma bor, siz chap tasmadasiz va o'ngga burilishingiz kerak. To'g'ri tartib qaysi?",
+  "javoblar": [
+   "Chap tasmadan to'g'ridan-to'g'ri burilish",
+   "Ikki tasma o'rtasidan burilish",
+   "To'xtab, o'ngdagilar o'tishini kutib, joydan burilish",
+   "Oldindan chetki o'ng tasmaga o'tib, keyin burilish"
+  ],
+  "togri": 3,
+  "izoh": "Burilishdan oldinroq shu yo'nalish uchun mo'ljallangan eng chetki holat egallanadi: o'ngga burilishda chetki o'ng tasma. Qayta tizilishda o'sha tasmadagilarga yo'l berasiz.",
+  "manba": "YHQ 55, 56-bandlar",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/60.png"
+ },
+ {
+  "id": 61,
+  "bob": "Texnik holat",
+  "savol": "Tunda orqa gabarit chiroqlari yonmay qoldi. Shu holda haydashni davom ettirish mumkinmi?",
+  "javoblar": [
+   "Yo'q, taqiqlanadi",
+   "Ha, sekin yurilsa",
+   "Ha, old chiroqlar yonsa",
+   "Ha, faqat shahar ichida"
+  ],
+  "togri": 0,
+  "izoh": "Qorong'i vaqtda yoki ko'rinish cheklanganda orqa gabarit chiroqlari yonmaydigan transport vositasini boshqarish taqiqlanadi: orqadagilar sizni ko'rmaydi.",
+  "manba": "YHQ 12-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/61.png"
+ },
+ {
+  "id": 62,
+  "bob": "To'xtash",
+  "savol": "Yo'l o'rtasida uzluksiz chiziq bor. Ko'k mashina yon yo'lning qarshisida, belgilangan joyda to'xtamoqchi. Mashina bilan chiziq orasida 3 metrdan ko'p joy qoladi. Mumkinmi?",
+  "javoblar": [
+   "Yo'q, chorrahada to'xtash har doim taqiqlangan",
+   "Ha, faqat yo'lovchi tushirish uchun",
+   "Ha, chunki bu tomon uzluksiz chiziq bilan ajratilgan",
+   "Yo'q, avval yon yo'ldan ruxsat olish kerak"
+  ],
+  "togri": 2,
+  "izoh": "Kesishmada va undan 30 metrgacha to'xtash taqiqlanadi. Istisno: uch tomonlama chorrahada yon yo'l qarshisidagi tomon uzluksiz chiziq yoki ajratuvchi mintaqa bilan ajratilgan bo'lsa. Mashina bilan chiziq orasida kamida 3 metr qolishi ham shart.",
+  "manba": "YHQ 91-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/62.png"
+ },
+ {
+  "id": 63,
+  "bob": "Haydovchining majburiyatlari",
+  "savol": "IIO xodimi qaysi holda sizdan mashinangizni berishni talab qila oladi?",
+  "javoblar": [
+   "Ishga kechikayotgan bo'lsa",
+   "Kechiktirib bo'lmaydigan xizmat vazifasi uchun",
+   "Istalgan vaqtda, sababsiz",
+   "Hech qachon"
+  ],
+  "togri": 1,
+  "izoh": "Haydovchi qonunchilikda belgilangan hollarda IIO xodimiga kechiktirib bo'lmaydigan xizmat vazifasi uchun mashinasini berishi shart. Xodim talabingiz bilan xizmat guvohnomasini ko'rsatadi.",
+  "manba": "YHQ 11-band, \"z\" kichik bandi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/63.png"
+ },
+ {
+  "id": 64,
+  "bob": "Yo'l belgilari",
+  "savol": "Tor ko'prik oldida ko'k mashina tomonida shu belgi turibdi. Qarshidan qizil mashina kelyapti. Kim birinchi o'tadi?",
+  "javoblar": [
+   "Qizil mashina",
+   "Kim tezroq yetib kelsa",
+   "Ikkalasi baravar",
+   "Ko'k mashina"
+  ],
+  "togri": 3,
+  "izoh": "2.7 \"Ro'paradagi harakatlanishga nisbatan imtiyoz\" belgisi: yo'lning tor qismida siz ro'paradan kelayotgan mashinadan oldin o'tasiz.",
+  "manba": "YHQ 1-ilova, 2.7-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/64.png"
+ },
+ {
+  "id": 65,
+  "bob": "Yo'l belgilari",
+  "savol": "Shu belgi o'rnatilgan yo'lda nima qilish taqiqlanadi?",
+  "javoblar": [
+   "Oldingi mashinaga 70 metrdan yaqin yurish",
+   "70 metr davomida to'xtash",
+   "70 km/soatdan tez yurish",
+   "70 metr davomida quvib o'tish"
+  ],
+  "togri": 0,
+  "izoh": "3.16 \"Eng kam oraliq\" belgisi: oldingi mashina bilan orangizdagi masofa belgidagidan kam bo'lmasligi kerak.",
+  "manba": "YHQ 1-ilova, 3.16-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/65.png"
+ },
+ {
+  "id": 66,
+  "bob": "Odam va yuk tashish",
+  "savol": "Yengil mashina tomidagi yukxonaga qutilar taxlandi. Yukning balandligi ko'pi bilan qancha bo'lishi mumkin?",
+  "javoblar": [
+   "0,5 metr",
+   "1,5 metr",
+   "1 metr",
+   "2 metr"
+  ],
+  "togri": 2,
+  "izoh": "Tomdagi yuk balandligi 1 metrdan, uzunligi mashina gabaritidan 0,5 metrdan oshmasligi kerak. Maxsus moslamaga mahkamlangan velosipedlar bundan mustasno.",
+  "manba": "YHQ 162-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/66.png"
+ },
+ {
+  "id": 67,
+  "bob": "Tartibga soluvchi",
+  "savol": "Tartibga soluvchi o'ng qo'lini oldinga, aynan siz (ko'k mashina) tomonga uzatgan. Qayoqqa yurishingiz mumkin?",
+  "javoblar": [
+   "Barcha yo'nalishlarda",
+   "Faqat to'g'riga",
+   "Faqat o'ngga",
+   "Hech qayoqqa"
+  ],
+  "togri": 2,
+  "izoh": "O'ng qo'l oldinga uzatilganda uning old tomonidagi transport faqat o'ngga yura oladi. Barcha yo'nalishlar faqat uning chap yonidan kelayotganlarga ochiq.",
+  "manba": "YHQ 38-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/67.png"
+ },
+ {
+  "id": 68,
+  "bob": "Chorrahalar",
+  "savol": "Aylanma harakatlanish chorrahasiga kirishda yo'nalishingizda 2 ta tasma bor. Qaysi tasmadan kirish mumkin?",
+  "javoblar": [
+   "Istalganidan: chapdan ham, o'ngdan ham",
+   "Faqat o'ng tasmadan",
+   "Faqat chap tasmadan",
+   "Tasmalar chizig'i ustidan"
+  ],
+  "togri": 0,
+  "izoh": "Burilishdan oldin chetki tasmani egallash talabi aylanma harakatlanish chorrahasiga kirishga tatbiq etilmaydi. Aylanada yurayotganlar esa kirayotganlarga nisbatan imtiyozga ega.",
+  "manba": "YHQ 56, 98-bandlar",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/68.png"
+ },
+ {
+  "id": 69,
+  "bob": "Velosiped va mopedlar",
+  "savol": "Bir yo'nalishda 2 ta tasma bor. Velosipedchi velosipedini minib chapga burilsa bo'ladimi?",
+  "javoblar": [
+   "Ha, qo'li bilan ishora bersa",
+   "Yo'q, bunday yo'lda taqiqlangan",
+   "Ha, chap tasmaga o'tib olsa",
+   "Ha, faqat kunduzi"
+  ],
+  "togri": 1,
+  "izoh": "Bir yo'nalishda tasmasi bittadan ko'p yoki tramvay qatnaydigan yo'lda velosipedchiga chapga burilish va qayrilib olish taqiqlanadi.",
+  "manba": "YHQ 168-band",
+  "qiyinlik": 2,
+  "toifa": "A",
+  "rasm": "assets/savol/69.png"
+ },
+ {
+  "id": 70,
+  "bob": "Piyodalar",
+  "savol": "Ko'rinadigan masofada o'tish joyi ham, chorraha ham yo'q. Yo'lda to'siq va ajratuvchi mintaqa yo'q. Piyoda qanday o'tadi?",
+  "javoblar": [
+   "Umuman o'tishi mumkin emas",
+   "Qiyalab, eng qisqa yo'l bilan",
+   "Mashinalar to'xtashini talab qilib",
+   "Yo'l yaxshi ko'rinadigan joydan, to'g'ri burchak ostida"
+  ],
+  "togri": 3,
+  "izoh": "Bunday joyda piyoda yo'lning ikki tomoni yaxshi ko'rinadigan yerdan, qatnov qismi chetiga nisbatan to'g'ri burchak ostida kesib o'tishi mumkin.",
+  "manba": "YHQ 17-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/70.png"
+ },
+ {
+  "id": 71,
+  "bob": "Yo'l belgilari",
+  "savol": "Shu belgi ta'sir qiladigan ko'chadagi do'konga yuk mashinasi mahsulot olib keldi. U kirishi mumkinmi?",
+  "javoblar": [
+   "Yo'q, yuk mashinasiga har doim taqiqlangan",
+   "Ha, u shu yerdagi do'konga xizmat ko'rsatyapti",
+   "Faqat tunda",
+   "Faqat IIO xodimi kuzatuvida"
+  ],
+  "togri": 1,
+  "izoh": "3.4 belgisi uning ta'sir oralig'idagi korxonalarga xizmat ko'rsatuvchi, shu yerda yashovchi yoki ishlovchilarga tegishli mashinalarga ta'sir qilmaydi. Ular eng yaqin chorrahadan kirib chiqadi.",
+  "manba": "YHQ 1-ilova, 3.4-belgi va 3-bo'lim izohi",
+  "qiyinlik": 3,
+  "toifa": "C",
+  "rasm": "assets/savol/71.png"
+ },
+ {
+  "id": 72,
+  "bob": "Yo'l belgilari",
+  "savol": "Aholi punktida ogohlantiruvchi belgi odatda xavfli joydan qancha oldin o'rnatiladi?",
+  "javoblar": [
+   "5–10 metr",
+   "20–30 metr",
+   "50–100 metr",
+   "150–300 metr"
+  ],
+  "togri": 2,
+  "izoh": "Aholi punktida ogohlantiruvchi belgilarning ko'pi xavfli joydan 50–100 metr, undan tashqarida esa 150–300 metr oldin turadi. Boshqa masofa 7.1.1 qo'shimcha belgisida ko'rsatiladi.",
+  "manba": "YHQ 1-ilova, 1-bo'lim izohi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/72.png"
+ },
+ {
+  "id": 73,
+  "bob": "Shatakka olish",
+  "savol": "Avtomagistralda buzilgan mashinani shatakka olib ketyapsiz. Eng ko'pi bilan qanday tezlikda yurasiz?",
+  "javoblar": [
+   "50 km/soat",
+   "70 km/soat",
+   "90 km/soat",
+   "Avtomagistralda shatakka olish mumkin emas"
+  ],
+  "togri": 0,
+  "izoh": "Shatakka olgan mashina tezligi har qanday yo'lda 50 km/soatdan oshmasligi kerak. Avtomagistralda taqiqlangan harakatlar ro'yxatida shatakka olish yo'q.",
+  "manba": "YHQ 80, 121-bandlar",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/73.png"
+ },
+ {
+  "id": 74,
+  "bob": "Chorrahalar",
+  "savol": "Yashil yondi. Tramvay o'ngga buriladi, yonidagi yo'nalishli avtobus to'g'riga ketmoqchi. Kim yo'l beradi?",
+  "javoblar": [
+   "Tramvay, chunki u buriladi",
+   "Tramvay, chunki avtobus yo'nalishli",
+   "Hech kim, ikkalasi baravar yuradi",
+   "Avtobus"
+  ],
+  "togri": 3,
+  "izoh": "Ishora ikkalasiga bir vaqtda ruxsat bersa, tramvay qaysi yo'nalishda ketishidan qat'i nazar oldin o'tadi. Avtobusning yo'nalishli ekani tramvay oldida imtiyoz bermaydi.",
+  "manba": "YHQ 101-band",
+  "qiyinlik": 3,
+  "toifa": "D",
+  "rasm": "assets/savol/74.png"
+ },
+ {
+  "id": 75,
+  "bob": "Tezlik",
+  "savol": "Yo'l chetida ko'k fonda aholi punkti nomi yozilgan. Yengil mashina bu yerda ko'pi bilan qanday tezlikda yura oladi?",
+  "javoblar": [
+   "60 km/soat",
+   "70 km/soat",
+   "80 km/soat",
+   "100 km/soat"
+  ],
+  "togri": 3,
+  "izoh": "5.24 belgisidan keyin aholi punktidagi harakat talablari qo'llanmaydi. Boshqa cheklov bo'lmasa, yengil mashina uchun aholi punktidan tashqaridagi 100 km/soat amal qiladi.",
+  "manba": "YHQ 1-ilova, 5.24-belgi; 79-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/75.png"
+ },
+ {
+  "id": 76,
+  "bob": "Yo'l belgilari",
+  "savol": "Yuk mashinasining ruxsat etilgan to'liq vazni 10 tonna. Hozir u bo'sh va 6 tonna. Shu belgidan o'tib ketsa bo'ladimi?",
+  "javoblar": [
+   "Ha, hozirgi haqiqiy vazni belgidagidan kam",
+   "Yo'q, to'liq vazni 7 tonnadan ko'p",
+   "Yo'q, barcha yuk mashinalariga taqiqlangan",
+   "Ha, faqat kunduzi"
+  ],
+  "togri": 0,
+  "izoh": "3.11 \"Vazn cheklangan\" belgisi haqiqiy umumiy vaznga qaraydi. Shu mashina yuk ortib, 7 tonnadan oshsa, o'tishi taqiqlanadi.",
+  "manba": "YHQ 1-ilova, 3.11-belgi",
+  "qiyinlik": 3,
+  "toifa": "C",
+  "rasm": "assets/savol/76.png"
+ },
+ {
+  "id": 77,
+  "bob": "Texnik holat",
+  "savol": "Yo'lovchi avtobusi (M2, M3 toifa) shinasida protektor naqshi kamida necha millimetr qolgan bo'lishi kerak?",
+  "javoblar": [
+   "0,8 mm",
+   "2 mm",
+   "1 mm",
+   "1,6 mm"
+  ],
+  "togri": 1,
+  "izoh": "Avtobuslar uchun chegara 2 mm. Yengil mashinalarga 1,6 mm, og'ir yuk mashinalariga 1 mm, mototsikllarga 0,8 mm. Bundan kam bo'lsa, foydalanish taqiqlanadi.",
+  "manba": "YHQ 3-ilova, 5.1-band",
+  "qiyinlik": 2,
+  "toifa": "D",
+  "rasm": "assets/savol/77.png"
+ },
+ {
+  "id": 78,
+  "bob": "Manyovrlar",
+  "savol": "Belgi bilan belgilangan qiyalikda to'siq bor. Ko'k mashina pastga tushyapti, qizil mashina tepaga chiqyapti. Kim yo'l beradi?",
+  "javoblar": [
+   "Qizil mashina, chunki to'siq uning tomonida",
+   "Kichikroq mashina",
+   "Ko'k mashina",
+   "Kim keyin kelgan bo'lsa"
+  ],
+  "togri": 2,
+  "izoh": "1.13 va 1.14 belgilari bilan belgilangan qiyalikda to'siq harakatni qiyinlashtirsa, nishablikka, ya'ni pastga tushayotgan haydovchi yo'l beradi.",
+  "manba": "YHQ 128-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/78.png"
+ },
+ {
+  "id": 79,
+  "bob": "Yo'lovchilar",
+  "savol": "Mashina yo'l chetida to'xtadi. Yo'lovchi odatda qaysi tomondan tushishi kerak?",
+  "javoblar": [
+   "A tomondan, qatnov qismiga",
+   "B tomondan, trotuarga",
+   "Farqi yo'q",
+   "Haydovchi qayerdan tushsa, o'sha yerdan"
+  ],
+  "togri": 1,
+  "izoh": "Yo'lovchi mashina to'liq to'xtagach, trotuar yoki yo'l yoqasi tomondan chiqadi va tushadi. Buning iloji bo'lmasa, xavf va xalaqit tug'dirmasdan qatnov qismi tomondan tushish mumkin.",
+  "manba": "YHQ 23-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/79.png"
+ },
+ {
+  "id": 80,
+  "bob": "Yo'l belgilari",
+  "savol": "Belgidan keyin ketma-ket ikkita chorraha bor. Ko'k mashina qayerda o'ngga burilishi mumkin?",
+  "javoblar": [
+   "Hech qayerda",
+   "Faqat 1-chorrahada",
+   "Ikkalasida ham",
+   "Faqat 2-chorrahada"
+  ],
+  "togri": 3,
+  "izoh": "3.18.1 \"O'ngga burilish taqiqlangan\" belgisi qaysi kesishma oldiga o'rnatilsa, faqat o'sha kesishmaga ta'sir qiladi.",
+  "manba": "YHQ 1-ilova, 3.18.1-belgi va 3-bo'lim izohi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/80.png"
+ },
+ {
+  "id": 81,
+  "bob": "To'xtash",
+  "savol": "Rasmdagi ikkita belgi birga turibdi. Bu yerda trotuar chetiga qaysi transportni qo'yish mumkin?",
+  "javoblar": [
+   "Yengil mashina va mototsiklni",
+   "Istalgan transportni",
+   "Faqat yuk mashinasini",
+   "Faqat avtobusni"
+  ],
+  "togri": 0,
+  "izoh": "Trotuar chetida faqat yengil mashina, mototsikl, moped, velosiped va shu kabilar turishi mumkin. Buning uchun 5.15 belgisi bilan birga qo'yish usulini ko'rsatuvchi 7.6-turkum belgisi bo'lishi kerak.",
+  "manba": "YHQ 89-band; 1-ilova, 7.6.2, 7.6.3, 7.6.6–7.6.9-belgilar",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/81.png"
+ },
+ {
+  "id": 82,
+  "bob": "Piyodalar",
+  "savol": "Ko'zi ojiz piyoda o'tish joyi yo'q yerda oq hassa bilan ishora beryapti. Yo'nalishli avtobus haydovchisi nima qiladi?",
+  "javoblar": [
+   "Signal berib o'tib ketadi",
+   "Jadvaldan kechiksa, to'xtamaydi",
+   "Uni o'tkazib yuboradi",
+   "Faqat o'tish joyida to'xtashi shart"
+  ],
+  "togri": 2,
+  "izoh": "Oq hassa bilan ishora berayotgan ko'zi ojiz piyodani barcha haydovchilar har qanday joyda, o'tish joyidan tashqarida ham o'tkazib yuborishi kerak.",
+  "manba": "YHQ 113-band",
+  "qiyinlik": 1,
+  "toifa": "D",
+  "rasm": "assets/savol/82.png"
+ },
+ {
+  "id": 83,
+  "bob": "Chorrahalar",
+  "savol": "Ko'k mashina asosiy yo'lda, tramvay ikkinchi darajali yo'lda kelyapti. Svetofor yo'q. Kim birinchi o'tadi?",
+  "javoblar": [
+   "Tramvay, u har doim birinchi",
+   "Ko'k mashina",
+   "O'ng tomondagisi",
+   "Kelishib o'tishadi"
+  ],
+  "togri": 1,
+  "izoh": "Ikkinchi darajali yo'ldagi haydovchi, tramvay ham, asosiy yo'ldan kelayotganlarga yo'l beradi. Tramvay imtiyozi faqat yo'llar teng bo'lganda ishlaydi.",
+  "manba": "YHQ 104-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/83.png"
+ },
+ {
+  "id": 84,
+  "bob": "Tartibga soluvchi",
+  "savol": "Tartibga soluvchi qo'llarini yonga uzatgan. Tramvay uning yon tomonidan kelyapti. Tramvay qayoqqa yura oladi?",
+  "javoblar": [
+   "To'g'riga va o'ngga",
+   "Barcha yo'nalishlarda",
+   "Hech qayoqqa",
+   "Faqat to'g'riga"
+  ],
+  "togri": 3,
+  "izoh": "Bu ishorada yon tomondan kelgan tramvay faqat to'g'riga yuradi. Relssiz transport esa to'g'riga va o'ngga yura oladi.",
+  "manba": "YHQ 38-band",
+  "qiyinlik": 3,
+  "toifa": "D",
+  "rasm": "assets/savol/84.png"
+ },
+ {
+  "id": 85,
+  "bob": "Yo'l belgilari",
+  "savol": "Chorrahaning ikki tomonida shu belgilar turibdi. Ko'k mashina qayoqqa yura oladi?",
+  "javoblar": [
+   "Faqat chapga",
+   "Faqat to'g'riga",
+   "To'g'riga va o'ngga",
+   "Faqat o'ngga"
+  ],
+  "togri": 0,
+  "izoh": "3.1 \"Kirish taqiqlangan\" belgisi shu yo'lga kirishni taqiqlaydi (yo'nalishli transportdan tashqari). Bu yerda to'g'ridagi va o'ngdagi yo'llar yopiq, chapdagisi ochiq.",
+  "manba": "YHQ 1-ilova, 3.1-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/85.png"
+ },
+ {
+  "id": 86,
+  "bob": "Manyovrlar",
+  "savol": "Uzun yuk mashinasi chetki o'ng tasmadan burilsa, sig'maydi. U qo'shni tasmadan o'ngga burilishi mumkinmi?",
+  "javoblar": [
+   "Yo'q, hech qachon",
+   "Faqat shahar tashqarisida",
+   "Ha, xavfsizlikni ta'minlab, boshqalarga xalaqit bermasa",
+   "Faqat IIO xodimi ruxsat bersa"
+  ],
+  "togri": 2,
+  "izoh": "Gabariti sabab chetki holatdan burila olmaydigan transport bu talabdan chetga chiqishi mumkin. Sharti: harakat xavfsiz bo'lsin va boshqalarga xalaqit bermasin.",
+  "manba": "YHQ 58-band",
+  "qiyinlik": 2,
+  "toifa": "C",
+  "rasm": "assets/savol/86.png"
+ },
+ {
+  "id": 87,
+  "bob": "Shatakka olish",
+  "savol": "Mashina qattiq ulagich bilan shatakka olindi. Ikki mashina orasidagi masofa ko'pi bilan qancha bo'lishi mumkin?",
+  "javoblar": [
+   "2 metr",
+   "4 metr",
+   "6 metr",
+   "8 metr"
+  ],
+  "togri": 1,
+  "izoh": "Qattiq ulagichda masofa 4 metrdan oshmaydi. Egiluvchan ulagichda (arqon, tros) esa 4–6 metr oralig'ida bo'ladi.",
+  "manba": "YHQ 144-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/87.png"
+ },
+ {
+  "id": 88,
+  "bob": "Velosiped va mopedlar",
+  "savol": "Elektrosamokatda trotuardan ketyapsiz. Ko'pi bilan qanday tezlikda yurish mumkin?",
+  "javoblar": [
+   "5 km/soat",
+   "20 km/soat",
+   "25 km/soat",
+   "10 km/soat"
+  ],
+  "togri": 3,
+  "izoh": "Individual harakatlanish vositasi trotuar va piyodalar yo'lkasida 10 km/soatdan oshmaydi. Ular bo'lmasa, yo'lning o'ng chetida 20 km/soatgacha yuradi. Piyodalar har doim imtiyozga ega.",
+  "manba": "YHQ 12-2, 12-3-bandlar",
+  "qiyinlik": 2,
+  "toifa": "A",
+  "rasm": "assets/savol/88.png"
+ },
+ {
+  "id": 89,
+  "bob": "Shatakka olish",
+  "savol": "Buzilgan avtobus qattiq yoki egiluvchan ulagich bilan shatakka olindi. Ichida yo'lovchi tashish mumkinmi?",
+  "javoblar": [
+   "Yo'q, taqiqlanadi",
+   "Ha, 10 kishigacha",
+   "Ha, faqat qattiq ulagichda",
+   "Ha, hamma o'tirgan bo'lsa"
+  ],
+  "togri": 0,
+  "izoh": "Shatakka olingan avtobus, trolleybus va yuk mashinasi yukxonasida odam tashish taqiqlanadi. Rulda esa haydovchi bo'lishi kerak.",
+  "manba": "YHQ 142, 143-bandlar",
+  "qiyinlik": 2,
+  "toifa": "D",
+  "rasm": "assets/savol/89.png"
+ },
+ {
+  "id": 90,
+  "bob": "Quvib o'tish",
+  "savol": "Yo'l bo'sh va yaxshi ko'rinadi. Shu belgidan keyin ko'k yengil mashina yuk mashinasini quvib o'tsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, hammaga taqiqlangan",
+   "Faqat yuk mashinasi 40 km/soatdan sekin bo'lsa",
+   "Ha, belgi yengil mashinaga taalluqli emas",
+   "Faqat o'ng tomondan"
+  ],
+  "togri": 2,
+  "izoh": "3.22 belgisi to'liq vazni 3,5 tonnadan ortiq yuk mashinalariga quvib o'tishni taqiqlaydi. Yengil mashina umumiy qoidalarga amal qilib quvib o'tishi mumkin.",
+  "manba": "YHQ 1-ilova, 3.22-belgi",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/90.png"
+ },
+ {
+  "id": 91,
+  "bob": "Yo'l belgilari",
+  "savol": "Ro'parangizda shu belgi turibdi. U nimani bildiradi?",
+  "javoblar": [
+   "Yo'l ikki tomonga ayrilishini, to'g'riga yo'l yo'qligini",
+   "Yo'l torayishini",
+   "Quvib o'tish mumkinligini",
+   "Temir yo'l kesishmasi yaqinligini"
+  ],
+  "togri": 0,
+  "izoh": "1.31.3 \"Burilishning yo'nalishi\" belgisi T-simon chorrahada, yo'l ayrilishida yoki ta'mirlanayotgan joyni aylanib o'tishda harakat yo'nalishini ko'rsatadi.",
+  "manba": "YHQ 1-ilova, 1.31.3-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/91.png"
+ },
+ {
+  "id": 92,
+  "bob": "Piyodalar",
+  "savol": "Svetoforsiz o'tish joyi oldida qo'shni tasmadagi oq mashina to'xtadi. Ko'k mashina haydovchisi nima qiladi?",
+  "javoblar": [
+   "Tezlashib o'tib ketadi",
+   "Oq mashina oldida piyoda yo'qligiga ishonch hosil qilib, keyin yuradi",
+   "Signal berib, to'xtamay o'tadi",
+   "Oq mashinani o'ngdan aylanib o'tadi"
+  ],
+  "togri": 1,
+  "izoh": "To'xtagan mashina piyodani to'sib turgan bo'lishi mumkin. Qo'shni tasmadagi haydovchi uning oldida piyoda yo'qligiga ishonch hosil qilgandan keyingina harakatni davom ettiradi.",
+  "manba": "YHQ 110-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/92.png"
+ },
+ {
+  "id": 93,
+  "bob": "Tartibga soluvchi",
+  "savol": "Tartibga soluvchi o'ng qo'lini oldinga uzatgan. Piyodalar qaysi joydan o'tishi mumkin?",
+  "javoblar": [
+   "1: uning oldidan",
+   "2: o'ng yonidan",
+   "Hamma joydan",
+   "3: uning orqasidan"
+  ],
+  "togri": 3,
+  "izoh": "O'ng qo'l oldinga uzatilganda piyodalarga faqat tartibga soluvchining orqa tomonidan qatnov qismini kesib o'tishga ruxsat beriladi.",
+  "manba": "YHQ 38-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/93.png"
+ },
+ {
+  "id": 94,
+  "bob": "Chorrahalar",
+  "savol": "Yo'llar teng ahamiyatli, svetofor yo'q. Uchalasi ham to'g'riga ketadi. Qaysi tartibda o'tishadi?",
+  "javoblar": [
+   "Avtobus, tramvay, ko'k mashina",
+   "Ko'k mashina, avtobus, tramvay",
+   "Tramvay, ko'k mashina, avtobus",
+   "Tramvay, avtobus, ko'k mashina"
+  ],
+  "togri": 2,
+  "izoh": "Teng yo'llarda tramvay birinchi o'tadi. Avtobusning o'ng tomonida ko'k mashina turibdi, shuning uchun avtobus unga yo'l beradi va oxirida o'tadi.",
+  "manba": "YHQ 105-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/94.png"
+ },
+ {
+  "id": 95,
+  "bob": "Quvib o'tish",
+  "savol": "Tepalikning oxiriga yaqinlashdingiz, oldinda sekin yuk mashinasi. Qarshi tasma bo'sh ko'rinadi. Quvib o'tsa bo'ladimi?",
+  "javoblar": [
+   "Ha, qarshi tasma bo'sh",
+   "Ha, uzoqni yorituvchi farani yoqib",
+   "Ha, yuk mashinasi juda sekin bo'lsa",
+   "Yo'q, bu joyda taqiqlangan"
+  ],
+  "togri": 3,
+  "izoh": "Tepalikning oxirida va ko'rinish cheklangan joylarda quvib o'tish taqiqlanadi: qarshidan kelayotgan mashina tepalik ortida ko'rinmaydi.",
+  "manba": "YHQ 86-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/95.png"
+ },
+ {
+  "id": 96,
+  "bob": "Maxsus ishoralar",
+  "savol": "Kunduzi mashina yaqinni yorituvchi faralarini yoqib kelyapti. Qoidalarda bu nima hisoblanadi?",
+  "javoblar": [
+   "Ogohlantiruvchi ishora",
+   "Qoidabuzarlik",
+   "Avariya ishorasi",
+   "Yo'l berish belgisi"
+  ],
+  "togri": 0,
+  "izoh": "Kunduzi yaqinni yorituvchi farani yoqish ogohlantiruvchi ishoralar qatoriga kiradi: mashina boshqalarga yaxshiroq ko'rinadi. Lekin u oldin o'tish huquqini bermaydi.",
+  "manba": "YHQ 44, 46-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/96.png"
+ },
+ {
+  "id": 97,
+  "bob": "Texnik holat",
+  "savol": "Yuk mashinasining qo'shaloq shinalari orasiga tosh qisilib qolibdi. Nima qilish kerak?",
+  "javoblar": [
+   "Yo'lda o'zi tushib ketadi, haydayverish",
+   "Toshni olib tashlamaguncha yurmaslik",
+   "Tezlikni 50 km/soatdan oshirmaslik",
+   "Faqat yuksiz haydash"
+  ],
+  "togri": 1,
+  "izoh": "Qo'shaloq shinalar orasida xavf tug'diruvchi begona jism bo'lsa, transportdan foydalanish taqiqlanadi: tosh otilib, orqadagi mashinaga tegishi mumkin.",
+  "manba": "YHQ 3-ilova, 5.3-band",
+  "qiyinlik": 1,
+  "toifa": "C",
+  "rasm": "assets/savol/97.png"
+ },
+ {
+  "id": 98,
+  "bob": "Svetofor",
+  "savol": "Asosiy yashil yondi, lekin o'ngga qaragan qo'shimcha tarmoq o'chiq. Ko'k mashina o'ngga burilishi mumkinmi?",
+  "javoblar": [
+   "Ha, asosiy yashil yetarli",
+   "Ha, piyoda bo'lmasa",
+   "Yo'q, o'ngga burilish taqiqlangan",
+   "Ha, tezlikni kamaytirib"
+  ],
+  "togri": 2,
+  "izoh": "Qo'shimcha tarmoqdagi ishora o'chiq bo'lsa, u boshqaradigan yo'nalishda harakatlanish taqiqlanadi. O'ngga burilish uchun yashil yo'naltirgich yonishini kutish kerak.",
+  "manba": "YHQ 32-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/98.png"
+ },
+ {
+  "id": 99,
+  "bob": "Chorrahalar",
+  "savol": "Tramvayga qizil bilan birga o'ngga yashil yo'naltirgich yondi. Ko'k mashinaga yashil yonib turibdi. Kim yo'l beradi?",
+  "javoblar": [
+   "Tramvay yo'l beradi",
+   "Ko'k mashina, tramvay har doim oldin",
+   "Ikkalasi ham to'xtaydi",
+   "Kim tezroq bo'lsa, o'sha o'tadi"
+  ],
+  "togri": 0,
+  "izoh": "Qizil yoki sariq bilan birga yongan yo'naltirgich bo'yicha yurayotgan tramvay boshqa yo'nalishdagi transportga yo'l beradi. Bu yerda tramvayning odatdagi imtiyozi ishlamaydi.",
+  "manba": "YHQ 101-band, 2-xatboshi",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/99.png"
+ },
+ {
+  "id": 100,
+  "bob": "Yo'l belgilari",
+  "savol": "Yo'nalishingizda 2 ta tasma bor, chorraha oldida shu belgi turibdi. Chap tasmadagi ko'k mashina nima qila oladi?",
+  "javoblar": [
+   "Faqat to'g'riga yurish",
+   "To'g'riga yoki o'ngga yurish",
+   "Istalgan tomonga yurish",
+   "Chapga burilish yoki qayrilib olish"
+  ],
+  "togri": 3,
+  "izoh": "5.8.1 belgisi har tasmadan qayoqqa yurish mumkinligini ko'rsatadi, boshqa yo'nalish taqiqlanadi. Chetki chap tasmadan chapga burilishga ruxsat qayrilib olishga ham ruxsat beradi.",
+  "manba": "YHQ 1-ilova, 5.8.1-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/100.png"
+ },
+ {
+  "id": 101,
+  "bob": "Quvib o'tish",
+  "savol": "Oldinda xavfli burilish belgisi turibdi, daraxtlar ortida yo'l ko'rinmaydi. Yuk mashinasini shu burilishda quvib o'tsa bo'ladimi?",
+  "javoblar": [
+   "Ha, qarshida mashina ko'rinmayapti",
+   "Yo'q, taqiqlanadi",
+   "Ha, signal berib",
+   "Ha, tezlik 40 km/soatdan past bo'lsa"
+  ],
+  "togri": 1,
+  "izoh": "1.11.1 belgisi kichik radiusli yoki ko'rinishi cheklangan burilishdan ogohlantiradi. Ko'rinishi cheklangan joylarda quvib o'tish taqiqlanadi.",
+  "manba": "YHQ 86-band; 1-ilova, 1.11.1-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/101.png"
+ },
+ {
+  "id": 102,
+  "bob": "Svetofor",
+  "savol": "O'rta tasma ustida qizil X yonib turibdi. Ko'k mashina o'rta tasmaga o'tsa bo'ladimi?",
+  "javoblar": [
+   "Ha, tasma bo'sh bo'lsa",
+   "Ha, faqat quvib o'tish uchun",
+   "Yo'q, bu tasmada yurish taqiqlangan",
+   "Ha, avariya chirog'ini yoqib"
+  ],
+  "togri": 2,
+  "izoh": "Bu reversiv svetofor: harakat yo'nalishi o'zgarib turadigan tasmalarga qo'yiladi. Qizil X tasmani yopadi, pastga qaragan yashil ko'rsatkich esa ochadi.",
+  "manba": "YHQ 35-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/102.png"
+ },
+ {
+  "id": 103,
+  "bob": "Svetofor",
+  "savol": "Ikki tomoni qo'sh uzuq chiziqli o'rta tasma ustidagi reversiv svetofor umuman yonmayapti. Bu tasmaga kirsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, kirish taqiqlangan",
+   "Ha, o'chiq svetofor hech narsani taqiqlamaydi",
+   "Ha, faqat yengil mashinaga",
+   "Ha, tunda"
+  ],
+  "togri": 0,
+  "izoh": "1.9 chizig'i bilan belgilangan tasma ustidagi reversiv svetofor o'chiq bo'lsa, shu tasmaga kirish taqiqlanadi.",
+  "manba": "YHQ 35-band; 2-ilova, 1.9-chiziq",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/103.png"
+ },
+ {
+  "id": 104,
+  "bob": "Chorrahalar",
+  "savol": "Asosiy yo'l (sarg'ish) chorrahada buriladi. Ko'k va qizil mashinalar asosiy yo'lda, oq mashina ikkinchi darajali yo'lda. Ko'k va qizil to'g'riga, oq chapga ketadi. Qaysi tartibda o'tishadi?",
+  "javoblar": [
+   "Ko'k, qizil, oq",
+   "Oq, qizil, ko'k",
+   "Ko'k, oq, qizil",
+   "Qizil, ko'k, oq"
+  ],
+  "togri": 3,
+  "izoh": "Asosiy yo'ldagilar oldin o'tadi. Ular o'zaro teng yo'llar qoidasiga amal qiladi: qizil mashina ko'kning o'ng tomonida, shuning uchun birinchi yuradi. Oq mashina oxirida o'tadi.",
+  "manba": "YHQ 104–106-bandlar",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/104.png"
+ },
+ {
+  "id": 105,
+  "bob": "To'xtash",
+  "savol": "To'xtagan mashina bilan yo'l o'rtasidagi uzluksiz chiziq orasida kamida qancha masofa qolishi kerak?",
+  "javoblar": [
+   "1,5 metr",
+   "2 metr",
+   "3 metr",
+   "5 metr"
+  ],
+  "togri": 2,
+  "izoh": "Masofa 3 metrdan kam bo'lgan joyda to'xtash taqiqlanadi: orqadan kelgan mashina uzluksiz chiziqni bosmay o'ta olmaydi.",
+  "manba": "YHQ 91-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/105.png"
+ },
+ {
+  "id": 106,
+  "bob": "Odam va yuk tashish",
+  "savol": "Bitta tirkamali avtopoyezd DYHXX bilan kelishmasdan yurishi uchun uzunligi ko'pi bilan qancha bo'lishi kerak?",
+  "javoblar": [
+   "12 metr",
+   "20 metr",
+   "16 metr",
+   "24 metr"
+  ],
+  "togri": 1,
+  "izoh": "Avtopoyezd 20 metrdan, yakka mashina esa 12 metrdan uzun bo'lsa, harakatlanishi DYHXX bilan kelishiladi. Eni va balandligi uchun ham alohida chegaralar bor.",
+  "manba": "YHQ 164-band",
+  "qiyinlik": 2,
+  "toifa": "C",
+  "rasm": "assets/savol/106.png"
+ },
+ {
+  "id": 107,
+  "bob": "Maxsus ishoralar",
+  "savol": "Orqadan mayoqchasi va maxsus tovushli ishorasi yoqilgan tez yordam mashinasi kelyapti. Qizil mashina haydovchisi nima qilishi shart?",
+  "javoblar": [
+   "Unga yo'l berishi",
+   "Tezlashib oldinda ketishi",
+   "O'z tasmasida keskin to'xtashi",
+   "Hech narsa, yo'l bo'sh"
+  ],
+  "togri": 0,
+  "izoh": "Ko'k yoki qizil mayoqchasi va maxsus tovushli ishorasi yoqilgan transportga yo'l berish shart. Bunday mashinani quvib o'tish ham taqiqlanadi.",
+  "manba": "YHQ 26-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/107.png"
+ },
+ {
+  "id": 108,
+  "bob": "Turar joy dahasi",
+  "savol": "Ko'chaga kirishda shu belgi turibdi. Bu hududda nima taqiqlanadi?",
+  "javoblar": [
+   "Yo'lovchini tushirish",
+   "Soatiga 15 km tezlikda yurish",
+   "Piyodaning qatnov qismida yurishi",
+   "Mashina haydashni o'rgatish"
+  ],
+  "togri": 3,
+  "izoh": "5.38 \"Turar joy dahasi\" hududida haydashni o'rgatish va dvigatelni yoqib qo'yib to'xtab turish taqiqlanadi. Piyodalar qatnov qismida ham yuradi va imtiyozga ega, tezlik esa 20 km/soatdan oshmaydi.",
+  "manba": "YHQ 78, 123, 124-bandlar; 1-ilova, 5.38-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/108.png"
+ },
+ {
+  "id": 109,
+  "bob": "Yo'l belgilari",
+  "savol": "Qaysi belgi teng ahamiyatli yo'llar kesishuvi yaqinligini bildiradi?",
+  "javoblar": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "togri": 3,
+  "izoh": "1.6 belgisida qora X tasvirlangan. Undan keyingi chorrahada asosiy yo'l yo'q: svetofor bo'lmasa, o'ngdan kelayotganga yo'l beriladi.",
+  "manba": "YHQ 1-ilova, 1.6-belgi; 105-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/109.png"
+ },
+ {
+  "id": 110,
+  "bob": "Temir yo'l kesishmasi",
+  "savol": "Shlagbaum ochiq, lekin kesishma svetofori qizil. To'xtash chizig'i bor. Ko'k mashina nima qiladi?",
+  "javoblar": [
+   "Shlagbaum ochiq, o'tib ketadi",
+   "To'xtash chizig'i oldida to'xtaydi",
+   "Poyezd ko'rinmasa, o'tadi",
+   "Relsga yaqinroq borib qaraydi"
+  ],
+  "togri": 1,
+  "izoh": "Shlagbaum qanday turganidan qat'i nazar, svetofor taqiqlasa kesishmaga kirib bo'lmaydi. To'xtash chizig'i, 2.5 belgisi yoki svetofor oldida to'xtash kerak.",
+  "manba": "YHQ 118, 119-bandlar",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/110.png"
+ },
+ {
+  "id": 111,
+  "bob": "Shatakka olish",
+  "savol": "Shatakka olingan mashinaning rulida haydovchi bo'lmasligi mumkinmi?",
+  "javoblar": [
+   "Yo'q, hech qachon",
+   "Ha, masofa 1 km dan kam bo'lsa",
+   "Ha, qattiq ulagich uni to'g'ri yo'lda aniq izdan yurgizsa",
+   "Ha, arqon kalta bo'lsa"
+  ],
+  "togri": 2,
+  "izoh": "Odatda rulda haydovchi bo'lishi shart. Istisno: qattiq ulagichning tuzilishi to'g'ri chiziqda shatakdagi mashinani oldingisining izidan yurgizsa.",
+  "manba": "YHQ 142-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/111.png"
+ },
+ {
+  "id": 112,
+  "bob": "Maxsus ishoralar",
+  "savol": "Shahar ko'chasida oldingizga to'satdan bola yugurib chiqdi. Tovushli signal berish mumkinmi?",
+  "javoblar": [
+   "Ha, hodisaning oldini olish uchun",
+   "Yo'q, shaharda har doim taqiqlangan",
+   "Faqat kunduzi",
+   "Faqat IIO xodimi yo'q joyda"
+  ],
+  "togri": 0,
+  "izoh": "Tovushli ishora zarur hollarda yo'l-transport hodisasining oldini olish uchun beriladi. Aholi punktidan tashqarida quvib o'tishdan ogohlantirish uchun ham mumkin. Boshqa hollarda taqiqlanadi.",
+  "manba": "YHQ 48-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/112.png"
+ },
+ {
+  "id": 113,
+  "bob": "Haydashni o'rgatish",
+  "savol": "O'quv mashinasida o'rgatuvchi uchun nima bo'lishi shart?",
+  "javoblar": [
+   "Ikkinchi rul",
+   "Qo'shimcha ilashma va tormoz tepkilari, orqa ko'zgu",
+   "Qizil mayoqcha",
+   "Faqat \"Oʻ\" belgisi yetarli"
+  ],
+  "togri": 1,
+  "izoh": "O'quv mashinasida taniqlik belgisi, o'rgatuvchi uchun qo'shimcha ilashma va tormoz tepkilari, orqani ko'rsatuvchi ko'zgu hamda GPS qurilmasi bo'ladi.",
+  "manba": "YHQ 150-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/113.png"
+ },
+ {
+  "id": 114,
+  "bob": "Texnik holat",
+  "savol": "Yengil mashina (M1 toifa) rulining erkin yurishi (lyuft) ko'pi bilan necha gradus bo'lishi mumkin?",
+  "javoblar": [
+   "5 gradus",
+   "25 gradus",
+   "10 gradus",
+   "20 gradus"
+  ],
+  "togri": 2,
+  "izoh": "Yengil mashinada rul lyufti 10 gradusdan oshsa, undan foydalanish taqiqlanadi. Katta avtobus va yuk mashinalari uchun chegara kattaroq.",
+  "manba": "YHQ 3-ilova, 2.1-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/114.png"
+ },
+ {
+  "id": 115,
+  "bob": "Svetofor",
+  "savol": "Qizil yonib turibdi, lekin chapga qaragan qo'shimcha yashil yo'naltirgich yondi. Taqiqlovchi belgi yo'q. Ko'k mashina nima qila oladi?",
+  "javoblar": [
+   "Chapga burilish yoki qayrilib olish",
+   "Faqat chapga burilish, qayrilib olish mumkin emas",
+   "Chapga burilish yoki to'g'riga yurish",
+   "Asosiy yashil yonguncha kutish"
+  ],
+  "togri": 0,
+  "izoh": "Chapga ruxsat bergan yo'naltirgich qayrilib olishga ham ruxsat beradi, agar belgi buni taqiqlamasa. Bunda boshqa yo'nalishdan kelayotganlarga yo'l beriladi.",
+  "manba": "YHQ 32, 100-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/115.png"
+ },
+ {
+  "id": 116,
+  "bob": "Svetofor",
+  "savol": "Tramvay svetoforida to'rtta oq chiroqdan ikkitasi yondi: yuqoridagi o'ng va pastdagi. Tramvay qayoqqa yura oladi?",
+  "javoblar": [
+   "Faqat to'g'riga",
+   "Istalgan tomonga",
+   "Hech qayoqqa, kutadi",
+   "Faqat o'ngga"
+  ],
+  "togri": 3,
+  "izoh": "Pastki chiroq harakatga ruxsat beradi, yuqoridagisi yo'nalishni ko'rsatadi: chapdagisi chapga, o'rtadagisi to'g'riga, o'ngdagisi o'ngga.",
+  "manba": "YHQ 36-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/116.png"
+ },
+ {
+  "id": 117,
+  "bob": "Svetofor",
+  "savol": "Maxsus tasmadagi yo'nalishli avtobusga T shaklidagi svetofor o'rnatilgan. Yuqoridagi uchta oq chiroq yoniq, pastdagisi o'chiq. Avtobus nima qiladi?",
+  "javoblar": [
+   "Istalgan yo'nalishda yuradi",
+   "To'xtab, ruxsatni kutadi",
+   "Faqat to'g'riga yuradi",
+   "Boshqalarga yo'l berib o'tadi"
+  ],
+  "togri": 1,
+  "izoh": "Yuqoridagi uchta chiroq yonib, pastdagisi o'chiq bo'lsa, harakatlanish taqiqlanadi. Yurish uchun pastki chiroq ham yonishi kerak.",
+  "manba": "YHQ 36-band",
+  "qiyinlik": 3,
+  "toifa": "D",
+  "rasm": "assets/savol/117.png"
+ },
+ {
+  "id": 118,
+  "bob": "Manyovrlar",
+  "savol": "Ko'k mashina hovlidan yo'lga chiqyapti. Trotuarda piyoda, yo'lda qizil mashina kelyapti. Ko'k mashina kimga yo'l beradi?",
+  "javoblar": [
+   "Faqat piyodaga",
+   "Faqat qizil mashinaga, u yo'lda ketyapti",
+   "Piyodaga ham, qizil mashinaga ham",
+   "Hech kimga, u o'ngda"
+  ],
+  "togri": 2,
+  "izoh": "Yondosh hududdan (hovli, turargoh, yoqilg'i shoxobchasi) chiqayotgan haydovchi yo'ldagi piyodalarga ham, transportga ham yo'l beradi. Bunday chiqish chorraha hisoblanmaydi.",
+  "manba": "YHQ 54-band; 6-band (\"chorraha\" ta'rifi)",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/118.png"
+ },
+ {
+  "id": 119,
+  "bob": "Manyovrlar",
+  "savol": "Ko'k mashina chap chirog'ini yoqib, chap tasmaga o'tmoqchi. O'sha tasmada qizil mashina to'g'riga ketyapti. Kim yo'l beradi?",
+  "javoblar": [
+   "Qizil mashina, unga ishora berildi",
+   "Orqada kelayotgani",
+   "Ko'k mashina",
+   "Hech kim, ikkalasi baravar yuradi"
+  ],
+  "togri": 2,
+  "izoh": "Burilish chirog'i faqat niyatni bildiradi, oldin o'tish huquqini bermaydi. Tasma almashtirayotgan haydovchi yo'nalishini o'zgartirmaganlarga yo'l beradi.",
+  "manba": "YHQ 46, 55-bandlar",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/119.png"
+ },
+ {
+  "id": 120,
+  "bob": "Manyovrlar",
+  "savol": "Traktorning eng yuqori tezligi 35 km/soat, yo'nalishda 2 ta tasma bor. U qachon chap tasmaga o'tishi mumkin?",
+  "javoblar": [
+   "O'ng tasmada yo'l qoplamasi notekis bo'lsa",
+   "Chapga burilish uchun qayta tizilsa",
+   "Chap tasma bo'm-bo'sh bo'lsa",
+   "Orqadan hech kim kelmasa"
+  ],
+  "togri": 1,
+  "izoh": "Tezligi 40 km/soatdan oshmaydigan transport chetki o'ng qatorda yuradi. Istisno: quvib yoki aylanib o'tish, chapga burilish, qayrilib olish va ruxsat etilgan joyda chapda to'xtash.",
+  "manba": "YHQ 68-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/120.png"
+ },
+ {
+  "id": 121,
+  "bob": "To'xtash",
+  "savol": "Issiq kun. Mototsiklchi soyada dam olish uchun yo'l o'tkazgich ostida to'xtamoqchi, u yerda ruxsat beruvchi belgi yo'q. Mumkinmi?",
+  "javoblar": [
+   "Ha, taqiqlovchi belgi yo'q",
+   "Ha, mototsikl kam joy oladi",
+   "Yo'q, bu joyda to'xtash taqiqlangan",
+   "Ha, 10 daqiqadan oshmasa"
+  ],
+  "togri": 2,
+  "izoh": "Ko'prik, yo'l o'tkazgich va estakada ostida to'xtash taqiqlanadi. Istisno: belgi bilan to'xtab turishga ruxsat berilgan qism.",
+  "manba": "YHQ 91-band",
+  "qiyinlik": 2,
+  "toifa": "A"
+ },
+ {
+  "id": 122,
+  "bob": "To'xtash",
+  "savol": "Ko'prikda yo'nalishingizda 2 ta tasma bor. Daryoni suratga olish uchun o'ng chetda bir daqiqa to'xtasa bo'ladimi?",
+  "javoblar": [
+   "Ha, chap tasma o'tishga ochiq",
+   "Yo'q, bu ko'prik ustida taqiqlangan",
+   "Ha, avariya chirog'ini yoqib",
+   "Ha, chunki to'xtash 5 daqiqadan oshmaydi"
+  ],
+  "togri": 1,
+  "izoh": "Bir yo'nalishda uchtadan kam tasmasi bor ko'prik, yo'l o'tkazgich va estakada ustida to'xtash taqiqlanadi. Vaqtning ahamiyati yo'q.",
+  "manba": "YHQ 91-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/122.png"
+ },
+ {
+  "id": 123,
+  "bob": "To'xtash",
+  "savol": "Begona hovli darvozasi oldi bo'sh, taqiqlovchi belgi yo'q. Mashinani darvozani to'sib qoldirsa bo'ladimi?",
+  "javoblar": [
+   "Ha, belgi yo'q joyda mumkin",
+   "Ha, oynaga telefon raqami yozib qoldirilsa",
+   "Ha, faqat kunduzi",
+   "Yo'q, kirish-chiqish to'silib qoladi"
+  ],
+  "togri": 3,
+  "izoh": "Boshqa transportning kirish va chiqishiga imkon qoldirmaydigan joyda to'xtash taqiqlanadi. Buning uchun alohida belgi shart emas.",
+  "manba": "YHQ 91, 92-bandlar",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/123.png"
+ },
+ {
+  "id": 124,
+  "bob": "Chorrahalar",
+  "savol": "Sariq avtobus aylanma harakatlanish chorrahasi ichida yuribdi, ko'k mashina aylanaga o'ng tomondan kirmoqchi. Kim yo'l beradi?",
+  "javoblar": [
+   "Avtobus, chunki ko'k mashina o'ngda",
+   "Avtobus, chunki u katta va sekin",
+   "Kim keyin yetib kelsa, o'sha",
+   "Ko'k mashina, u aylanaga kirmoqda"
+  ],
+  "togri": 3,
+  "izoh": "Aylana ichida yurayotgan transport kirib kelayotganlardan ustun. O'ng tomon qoidasi bu yerda ishlamaydi.",
+  "manba": "YHQ 98-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/124.png"
+ },
+ {
+  "id": 125,
+  "bob": "Chorrahalar",
+  "savol": "Asosiy yo'l (sarg'ish) burilib ketadi va hozir bo'sh. Yashil va oq mashinalar ikkinchi darajali yo'llardan to'g'riga ketmoqchi, yashil mashina oqning o'ngida. Kim birinchi o'tadi?",
+  "javoblar": [
+   "Oq mashina",
+   "Yashil mashina",
+   "Kim oldin kelsa, o'sha",
+   "Ikkalasi baravar"
+  ],
+  "togri": 1,
+  "izoh": "Ikkinchi darajali yo'ldagilar o'zaro teng yo'llar qoidasiga amal qiladi: o'ngdan kelayotganga yo'l beriladi. Shuning uchun oq mashina kutadi.",
+  "manba": "YHQ 105, 106-bandlar",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/125.png"
+ },
+ {
+  "id": 126,
+  "bob": "Temir yo'l kesishmasi",
+  "savol": "Kesishma oldida mashinalar navbatda turibdi, qarshi tasma bo'sh. Qizil mashina navbatni qarshi tasmadan aylanib o'tsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, bu taqiqlangan",
+   "Ha, qarshidan hech kim kelmayapti",
+   "Ha, shlagbaum ochiq bo'lsa",
+   "Ha, navbat 5 tadan ko'p bo'lsa"
+  ],
+  "togri": 0,
+  "izoh": "Kesishma oldida turgan mashinalarni qarama-qarshi bo'lakka chiqib aylanib o'tish taqiqlanadi. Qarshi tasma bo'sh bo'lsa ham navbatda kutiladi.",
+  "manba": "YHQ 118-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/126.png"
+ },
+ {
+  "id": 127,
+  "bob": "Manyovrlar",
+  "savol": "Oldinda 1.13 \"Tik nishablik\" belgisi. Yoqilg'ini tejash uchun uzatmani neytralga qo'yib tushsa bo'ladimi?",
+  "javoblar": [
+   "Ha, tormoz soz bo'lsa",
+   "Ha, yo'l quruq bo'lsa",
+   "Ha, tezlik 40 km/soatdan oshmasa",
+   "Yo'q, bu taqiqlangan"
+  ],
+  "togri": 3,
+  "izoh": "1.13 belgisi qo'yilgan qismda uzatma va ilashish mexanizmi ajratilgan holda yurish taqiqlanadi. Neytralda uzatma ajratilgan bo'ladi, shuning uchun bunday tushish mumkin emas.",
+  "manba": "YHQ 130-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/127.png"
+ },
+ {
+  "id": 128,
+  "bob": "Yoritish asboblari",
+  "savol": "Quyuq tumanda yo'l chetida to'xtab turibsiz, gabarit chiroqlari yoniq. Ro'paradan mashina yaqinlashyapti. Gabaritga qo'shimcha qaysi chiroqni yoqsa bo'ladi?",
+  "javoblar": [
+   "Tumanga qarshi faralarni",
+   "Uzoqni yorituvchi faralarni",
+   "Izlovchi-farani",
+   "Gabaritdan boshqasi mumkin emas"
+  ],
+  "togri": 0,
+  "izoh": "Ko'rinish yetarli bo'lmaganda gabarit yoqilishi shart, unga yaqinni yorituvchi va tumanga qarshi faralarni qo'shish mumkin. Uzoqni yorituvchi fara ro'paradagining ko'zini qamashtiradi, izlovchi-fara ham bunday paytda yoqilmaydi.",
+  "manba": "YHQ 135, 136, 139-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 129,
+  "bob": "Shatakka olish",
+  "savol": "Yo'l yaxmalak. Buzilgan mashinani egiluvchan ulagich (arqon) bilan shatakka olsa bo'ladimi?",
+  "javoblar": [
+   "Ha, tezlik 20 km/soatdan oshmasa",
+   "Ha, arqon 6 metrdan uzun bo'lmasa",
+   "Yo'q, taqiqlangan",
+   "Ha, avariya chirog'i yoqilsa"
+  ],
+  "togri": 2,
+  "izoh": "Yo'l yaxmalak yoki sirpanchiq bo'lsa, egiluvchan ulagich bilan shatakka olish taqiqlanadi. Tezlik yoki arqon uzunligi buni o'zgartirmaydi.",
+  "manba": "YHQ 145-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 130,
+  "bob": "Shatakka olish",
+  "savol": "Uzunligi 10 metr yuk mashinasi 8 metrli avtobusni 3 metrli qattiq ulagich bilan shatakka olmoqchi. Mumkinmi?",
+  "javoblar": [
+   "Yo'q, umumiy uzunlik 20 metrdan oshadi",
+   "Ha, ulagich 4 metrdan qisqa",
+   "Ha, ulagichsiz uzunlik 20 metrdan kam",
+   "Yo'q, avtobusni shatakka olish har doim taqiqlangan"
+  ],
+  "togri": 0,
+  "izoh": "10 + 8 + 3 = 21 metr. Ikki mashina va ulagichning umumiy uzunligi 20 metrdan oshsa, shatakka olish taqiqlanadi.",
+  "manba": "YHQ 145-band",
+  "qiyinlik": 3,
+  "toifa": "C",
+  "rasm": "assets/savol/130.png"
+ },
+ {
+  "id": 131,
+  "bob": "Haydashni o'rgatish",
+  "savol": "O'quvchi o'qishni tugatganda endi 18 yoshga to'lgan. U qaysi toifadagi transportni boshqarish huquqini hali ololmaydi?",
+  "javoblar": [
+   "A toifa",
+   "B toifa",
+   "C toifa",
+   "D toifa"
+  ],
+  "togri": 3,
+  "izoh": "Yosh chegarasi: A uchun 16, B va C uchun 18, BE va CE uchun 19, D va DE uchun 21 yosh.",
+  "manba": "YHQ 149-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 132,
+  "bob": "Odam va yuk tashish",
+  "savol": "Zavod bu yuk mashinasiga ko'pi bilan 5 tonna yuk belgilagan. 6 tonna g'isht mahkam joylandi, bortdan oshmadi va usti yopildi. Yo'lga chiqsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, yuk belgilangan vazndan og'ir",
+   "Ha, yuk mahkam joylangan",
+   "Ha, tezlik 50 km/soatdan oshmasa",
+   "Ha, \"Katta o'lchamli yuk\" belgisi bilan"
+  ],
+  "togri": 0,
+  "izoh": "Yuk vazni ishlab chiqargan korxona shu mashina uchun belgilagan miqdordan oshmasligi kerak. Yukning mahkamligi buni o'zgartirmaydi.",
+  "manba": "YHQ 160-band",
+  "qiyinlik": 1,
+  "toifa": "C"
+ },
+ {
+  "id": 133,
+  "bob": "Yo'l chiziqlari",
+  "savol": "Turargohda joylar uzluksiz oq chiziq bilan ajratilgan. Yoningizdagi joy bo'sh. Oradagi chiziqni bosib, o'sha joyga o'tsa bo'ladimi?",
+  "javoblar": [
+   "Ha, joy bo'sh ekan",
+   "Ha, turargohda chiziqlar shart emas",
+   "Ha, orqaga yurib bo'lsa",
+   "Yo'q, chiziqni bosish taqiqlangan"
+  ],
+  "togri": 3,
+  "izoh": "To'xtab turish joyining chegarasi 1.1 chizig'i bilan belgilanadi, uni bosib o'tish taqiqlanadi. Joyga ochiq tomonidan kirib-chiqiladi.",
+  "manba": "YHQ 2-ilova, 1.1-chiziq",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/133.png"
+ },
+ {
+  "id": 134,
+  "bob": "Yo'l chiziqlari",
+  "savol": "Tasmalar orasida qo'sh chiziq: A mashina tomonida uzuq-uzuq, B mashina tomonida uzluksiz. Oddiy qayta tizilish uchun qaysi biri chiziqni bosib o'ta oladi?",
+  "javoblar": [
+   "Faqat B",
+   "Ikkalasi ham",
+   "Faqat A",
+   "Hech biri"
+  ],
+  "togri": 2,
+  "izoh": "1.11 chizig'ini uzuq-uzuq tomondan bosib o'tish mumkin. Uzluksiz tomondan esa faqat quvib yoki aylanib o'tishni tugatayotganda ruxsat bor.",
+  "manba": "YHQ 2-ilova, 1.11-chiziq",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/134.png"
+ },
+ {
+  "id": 135,
+  "bob": "Texnik holat",
+  "savol": "Og'ir yuk mashinasida (N3 toifa) rul lyufti 22 gradus chiqdi. Shu ko'rsatkich bilan undan foydalansa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, chegara 10 gradus",
+   "Ha, chegara 25 gradus",
+   "Yo'q, chegara 20 gradus",
+   "Ha, chegara 30 gradus"
+  ],
+  "togri": 1,
+  "izoh": "N2 va N3 toifali yuk mashinalarida lyuft 25 gradusgacha bo'lishi mumkin. Yengil mashinada (M1) 10, avtobus va yengil yuk mashinasida (M2, M3, N1) 20 gradus.",
+  "manba": "YHQ 3-ilova, 2.1-band",
+  "qiyinlik": 3,
+  "toifa": "C"
+ },
+ {
+  "id": 136,
+  "bob": "Yo'l belgilari",
+  "savol": "Qaysi belgi oldinda shlagbaumi YO'Q temir yo'l kesishmasi borligini bildiradi?",
+  "javoblar": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "togri": 2,
+  "izoh": "1.2 belgisi shlagbaumsiz kesishmadan ogohlantiradi. 1.1 shlagbaumli kesishma, 1.5 tramvay yo'li, 1.9 esa ko'tarma ko'prik.",
+  "manba": "YHQ 1-ilova, 1.2-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/136.png"
+ },
+ {
+  "id": 137,
+  "bob": "Yo'l belgilari",
+  "savol": "Kesishma oldida shu belgi turibdi. Bitta poyezd o'tib ketdi. Haydovchi nimani yodda tutishi kerak?",
+  "javoblar": [
+   "Bu yerda shlagbaum tushishini kutish kerak",
+   "Bu yerda izlar bir nechta, yana poyezd kelishi mumkin",
+   "Bu tramvay yo'li, poyezd boshqa kelmaydi",
+   "Kesishmada faqat bitta iz bor, endi bemalol yurish mumkin"
+  ],
+  "togri": 1,
+  "izoh": "1.3.2 ikki va undan ortiq izli, shlagbaumsiz kesishma oldiga qo'yiladi. Birinchi poyezd ortidan qo'shni izda ikkinchisi kelayotgan bo'lishi mumkin.",
+  "manba": "YHQ 1-ilova, 1.3.2-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/137.png"
+ },
+ {
+  "id": 138,
+  "bob": "Yo'l belgilari",
+  "savol": "Shu belgidan keyin, chorrahadan tashqarida, yo'lni tramvay izi kesib o'tadi (depo emas). Tramvay kelyapti. Kim birinchi o'tadi?",
+  "javoblar": [
+   "Ko'k mashina, tramvay chapdan kelyapti",
+   "Ko'k mashina, u to'g'riga ketyapti",
+   "Kim oldin yetib kelsa, o'sha",
+   "Tramvay"
+  ],
+  "togri": 3,
+  "izoh": "Tramvay yo'li chorrahadan tashqarida yo'lni kesib o'tsa, tramvay ustun. Faqat depodan chiqish joyi bundan mustasno.",
+  "manba": "YHQ 1-ilova, 1.5-belgi; 131-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/138.png"
+ },
+ {
+  "id": 139,
+  "bob": "Yo'l belgilari",
+  "savol": "Belgi ostidagi taxtachada \"200 m\" yozilgan. U nimani bildiradi?",
+  "javoblar": [
+   "Notekis yo'l 200 metr davom etishini",
+   "Yo'lning notekis qismigacha 200 metr qolganini",
+   "Oldingi mashinadan 200 metr orqada yurishni",
+   "Belgi ortda qolgan 200 metrga tegishliligini"
+  ],
+  "togri": 1,
+  "izoh": "7.1.1 taxtachasi xavfli joygacha bo'lgan masofani ko'rsatadi. Xavfli joyning uzunligini esa boshqa taxtacha, 7.2.1 bildiradi.",
+  "manba": "YHQ 1-ilova, 7.1.1 va 1.16-belgilar",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/139.png"
+ },
+ {
+  "id": 140,
+  "bob": "Yo'l belgilari",
+  "savol": "Shu belgi va uning ostidagi taxtachani ko'rdingiz. Qanday tushunasiz?",
+  "javoblar": [
+   "500 metrgacha to'xtash taqiqlangan",
+   "Oldinda sirpanchiq qism bor, uzunligi 500 metr",
+   "Sirpanchiq qism 500 metrdan keyin takrorlanadi",
+   "Sirpanchiq qism 500 metrdan keyin boshlanadi"
+  ],
+  "togri": 1,
+  "izoh": "7.2.1 taxtachasi (ikki yonida yo'naltirgich) xavfli joyning uzunligini ko'rsatadi. Butun 500 metrda tezlikni past ushlang.",
+  "manba": "YHQ 1-ilova, 7.2.1 va 1.15-belgilar",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/140.png"
+ },
+ {
+  "id": 141,
+  "bob": "Yo'l belgilari",
+  "savol": "Qaysi belgi yo'l IKKALA tomondan torayishini bildiradi?",
+  "javoblar": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "togri": 0,
+  "izoh": "1.18.1 ikki tomonlama torayish. 1.18.2 va 1.18.3 torayish faqat bir tomondan ekanini, 1.19 esa ikki tomonlama harakat boshlanishini bildiradi.",
+  "manba": "YHQ 1-ilova, 1.18.1-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/141.png"
+ },
+ {
+  "id": 142,
+  "bob": "Yo'l belgilari",
+  "savol": "Bir tomonlama yo'lda ketyapsiz va shu belgini ko'rdingiz. Endi nimaga tayyor turasiz?",
+  "javoblar": [
+   "Qarshidan mashinalar kelishiga",
+   "Yo'l bir tomonlama bo'lib davom etishiga",
+   "Tasmalar soni ko'payishiga",
+   "Oldinda yo'l berk bo'lishiga"
+  ],
+  "togri": 0,
+  "izoh": "1.19 belgisi qarama-qarshi harakatli qism boshlanishini bildiradi. O'z tomoningizda, yo'lning o'ngida yuring.",
+  "manba": "YHQ 1-ilova, 1.19-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/142.png"
+ },
+ {
+  "id": 143,
+  "bob": "Yo'l belgilari",
+  "savol": "Shahar tashqarisida ta'mirlash haqidagi shu belgi IKKINCHI marta uchradi. Ish joyi boshlanishiga kamida qancha qolgan?",
+  "javoblar": [
+   "10 metr",
+   "300 metr",
+   "150 metr",
+   "50 metr"
+  ],
+  "togri": 3,
+  "izoh": "Aholi punktidan tashqarida 1.23 takrorlanadi. Ikkinchisi xavfli qism boshlanishiga kamida 50 metr qolganda qo'yiladi.",
+  "manba": "YHQ 1-ilova, 1-bo'lim izohi, 1.23-belgi",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/143.png"
+ },
+ {
+  "id": 144,
+  "bob": "Yo'l belgilari",
+  "savol": "Qaysi belgi yo'lga ataylab o'rnatilgan sun'iy notekislikdan ogohlantiradi?",
+  "javoblar": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "togri": 3,
+  "izoh": "1.31 sun'iy notekislikdan ogohlantiradi, u tezlikni majburan pasaytirish uchun qo'yiladi. 1.16 esa o'nqir-cho'nqir, buzilgan yo'lni bildiradi.",
+  "manba": "YHQ 1-ilova, 1.31-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/144.png"
+ },
+ {
+  "id": 145,
+  "bob": "Yo'l belgilari",
+  "savol": "Sizga yashil yondi, lekin chorraha ortida tirbandlik bor, kirsangiz ko'ndalang yo'lni to'sib qolasiz. Shu belgi nimani talab qiladi?",
+  "javoblar": [
+   "Chorrahaga kirmaslikni",
+   "Tezroq kirib, joy egallashni",
+   "Signal berib, sekin kirishni",
+   "Chorraha o'rtasida kutishni"
+  ],
+  "togri": 0,
+  "izoh": "1.33 belgisi bor joyda ko'ndalang harakatni to'sib qo'yadigan bo'lsangiz, chorrahaga kirish taqiqlanadi. Yashil chiroq buni o'zgartirmaydi.",
+  "manba": "YHQ 1-ilova, 1.33-belgi; 97-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/145.png"
+ },
+ {
+  "id": 146,
+  "bob": "To'xtash",
+  "savol": "Shahar tashqarisida shu belgi qo'yilgan yo'l. Mashinani qatnov qismining chetida yarim soatga qoldirsa bo'ladimi?",
+  "javoblar": [
+   "Ha, bu belgi to'xtab turishga aloqador emas",
+   "Yo'q, bu yerda taqiqlangan",
+   "Ha, lekin faqat kunduzi",
+   "Ha, avariya chirog'i yoqib qo'yilsa"
+  ],
+  "togri": 1,
+  "izoh": "Aholi punktidan tashqarida 2.1 \"Asosiy yo'l\" belgisi qo'yilgan yo'lning qatnov qismida to'xtab turish taqiqlanadi.",
+  "manba": "YHQ 1-ilova, 2.1-belgi; 92-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/146.png"
+ },
+ {
+  "id": 147,
+  "bob": "Yo'l belgilari",
+  "savol": "Shu belgidan o'tdingiz. Keyingi svetoforsiz chorrahada endi nimaga ishonib bo'lmaydi?",
+  "javoblar": [
+   "Quvib o'tish taqiqlanganiga",
+   "Chapga burilish mumkinligiga",
+   "Asosiy yo'ldagi ustunligingizga",
+   "Belgilangan tezlik chegarasiga"
+  ],
+  "togri": 2,
+  "izoh": "2.2 belgisi asosiy yo'l tugaganini bildiradi. Endi keyingi chorrahada ustunlik o'z-o'zidan sizniki emas, belgilarga va o'ng tomonga qarang.",
+  "manba": "YHQ 1-ilova, 2.2-belgi; 105-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/147.png"
+ },
+ {
+  "id": 148,
+  "bob": "Yo'l belgilari",
+  "savol": "Ko'k mashina to'g'riga ketyapti, oldida shu belgi. Sariq mashina o'ngdagi yon yo'ldan chiqmoqchi. Svetofor yo'q. Kim yo'l beradi?",
+  "javoblar": [
+   "Ko'k mashina, chunki sariq uning o'ngida",
+   "Ikkalasi to'xtab, kelishib oladi",
+   "Sariq mashina",
+   "Ko'k mashina, chunki belgi ogohlantiryapti"
+  ],
+  "togri": 2,
+  "izoh": "2.3.2 o'ngdan ikkinchi darajali yo'l tutashishini bildiradi. Siz asosiy yo'ldasiz, yon yo'ldan chiqayotgan mashina kutadi.",
+  "manba": "YHQ 1-ilova, 2.3.2-belgi; 104-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/148.png"
+ },
+ {
+  "id": 149,
+  "bob": "Yo'l belgilari",
+  "savol": "Chorraha oldida shu belgi turibdi, kesishayotgan yo'l yaxshi ko'rinadi va bo'm-bo'sh. To'xtamasdan o'tsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, kamida 3 soniya kutish kerak",
+   "Ha, bu belgi ustunlik beradi",
+   "Yo'q, har doim to'liq to'xtash shart",
+   "Ha, yo'l beradigan hech kim yo'q"
+  ],
+  "togri": 3,
+  "izoh": "2.4 belgisi kesib o'tilayotgan yo'ldagilarga yo'l berishni talab qiladi. Majburiy to'xtashni esa 2.5 (STOP) belgisi talab qiladi.",
+  "manba": "YHQ 1-ilova, 2.4-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/149.png"
+ },
+ {
+  "id": 150,
+  "bob": "Yo'l belgilari",
+  "savol": "Chorraha oldida shu belgi bor, asfaltda to'xtash chizig'i yo'q. Ko'k mashina aynan qayerda to'xtashi kerak?",
+  "javoblar": [
+   "Yo'l bo'sh bo'lsa, hech qayerda",
+   "Belgiga 10 metr yetmasdan, yo'l yoqasida",
+   "Kesib o'tiladigan yo'lning chetida",
+   "Chorrahaning o'rtasida"
+  ],
+  "togri": 2,
+  "izoh": "2.5 belgisida to'xtash majburiy: chiziq bo'lsa uning oldida, bo'lmasa kesib o'tiladigan yo'lning chetida. Yo'l bo'sh bo'lsa ham to'xtaladi.",
+  "manba": "YHQ 1-ilova, 2.5-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/150.png"
+ },
+ {
+  "id": 151,
+  "bob": "Yo'l belgilari",
+  "savol": "Ko'k mashina oldida shu ikki belgi turibdi, u to'g'riga ketmoqchi. Oq mashina asosiy yo'l (sarg'ish) bo'ylab chapdan kelyapti. Svetofor yo'q. Kim birinchi o'tadi?",
+  "javoblar": [
+   "Ko'k mashina, chunki u oqning o'ngida",
+   "Ko'k mashina, chunki u to'g'riga ketadi",
+   "Oq mashina",
+   "Kim oldin yetib kelsa, o'sha"
+  ],
+  "togri": 2,
+  "izoh": "2.4 bilan 7.13 birga tursa, asosiy yo'ldan kelayotganlarga yo'l beriladi. Bu yerda o'ng tomon qoidasi emas, belgi hal qiladi.",
+  "manba": "YHQ 1-ilova, 2.4 va 7.13-belgilar",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/151.png"
+ },
+ {
+  "id": 152,
+  "bob": "Yo'l belgilari",
+  "savol": "Shahar tashqarisida shu belgi va ostida \"STOP 250 m\" taxtachasi turibdi. 250 metrdan keyin nima qilish shart?",
+  "javoblar": [
+   "Chorraha oldida to'liq to'xtash",
+   "Yo'l yoqasiga chiqib kutish",
+   "Hech narsa, ustunlik sizda bo'ladi",
+   "Faqat tezlikni pasaytirish"
+  ],
+  "togri": 0,
+  "izoh": "7.1.2 taxtachasi 2.4 bilan birga turadi: oldindagi chorrahada 2.5 (STOP) belgisi bor va ungacha necha metr qolgani yozilgan.",
+  "manba": "YHQ 1-ilova, 7.1.2, 2.4 va 2.5-belgilar",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/152.png"
+ },
+ {
+  "id": 153,
+  "bob": "Yo'l belgilari",
+  "savol": "Shu belgidan keyingi ko'chada yashaysiz. O'z mashinangizda uyingizga kirsangiz bo'ladimi?",
+  "javoblar": [
+   "Ha, uyga yaqin chorrahadan kirib",
+   "Yo'q, faqat avtobus kira oladi",
+   "Yo'q, bu belgi hammaga taalluqli",
+   "Ha, lekin faqat tunda"
+  ],
+  "togri": 0,
+  "izoh": "3.2 belgisi uning ta'sir oralig'ida yashovchi yoki ishlovchilarning mashinalariga ta'sir qilmaydi. Ular manzilga yaqin chorrahadan kirib chiqadi.",
+  "manba": "YHQ 1-ilova, 3.2-belgi va 3-bo'lim izohi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/153.png"
+ },
+ {
+  "id": 154,
+  "bob": "Yo'l belgilari",
+  "savol": "Shu belgi turgan yo'lga yengil mashina ortiga tirkama ulab kirmoqchi. Mumkinmi?",
+  "javoblar": [
+   "Yo'q, har qanday tirkama taqiqlangan",
+   "Ha, tirkama bo'sh bo'lsagina",
+   "Yo'q, tirkama uchun alohida yo'l kerak",
+   "Ha, bu belgi unga tegishli emas"
+  ],
+  "togri": 3,
+  "izoh": "3.7 belgisi yuk avtomobili va traktorning tirkama bilan yurishini, shuningdek, mexanik transportni shatakka olishni taqiqlaydi. Tirkamali yengil mashina bunga kirmaydi.",
+  "manba": "YHQ 1-ilova, 3.7-belgi",
+  "qiyinlik": 3,
+  "toifa": "BE",
+  "rasm": "assets/savol/154.png"
+ },
+ {
+  "id": 155,
+  "bob": "Yo'l belgilari",
+  "savol": "Shu belgi turgan yo'lga moped haydovchisi kirmoqchi. Mumkinmi?",
+  "javoblar": [
+   "Ha, chetki o'ng tasmadan yursa",
+   "Yo'q, belgi mopedga ham tegishli",
+   "Yo'q, faqat kechasi taqiqlangan",
+   "Ha, mopedda dvigatel bor, velosiped emas"
+  ],
+  "togri": 1,
+  "izoh": "Belgida faqat velosiped chizilgan bo'lsa ham, 3.9 velosipedda ham, mopedda ham harakatlanishni taqiqlaydi.",
+  "manba": "YHQ 1-ilova, 3.9-belgi",
+  "qiyinlik": 2,
+  "toifa": "A1",
+  "rasm": "assets/savol/155.png"
+ },
+ {
+  "id": 156,
+  "bob": "Yo'l belgilari",
+  "savol": "Shu belgi yo'lning o'ng tomonida turibdi. Piyoda chap tomondagi trotuardan yursa bo'ladimi, u yerda belgi yo'q?",
+  "javoblar": [
+   "Ha, chap tomonga ta'siri yo'q",
+   "Ha, lekin bolalar bilan yurish mumkin emas",
+   "Yo'q, u yo'lning ikki tomoniga ham ta'sir qiladi",
+   "Yo'q, piyoda boshqa ko'chadan yurishi kerak"
+  ],
+  "togri": 0,
+  "izoh": "3.10 belgisi yo'lning qaysi tomoniga qo'yilgan bo'lsa, faqat o'sha tomonda piyodalar yurishini taqiqlaydi.",
+  "manba": "YHQ 1-ilova, 3.10-belgi va 3-bo'lim izohi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/156.png"
+ },
+ {
+  "id": 157,
+  "bob": "Yo'l belgilari",
+  "savol": "Belgida \"8 t\" yozilgan. Yuk mashinasining oldingi o'qiga 6 tonna, orqa o'qiga 9 tonna tushyapti. O'tsa bo'ladimi?",
+  "javoblar": [
+   "Ha, o'rtacha 7,5 tonna chiqadi",
+   "Yo'q, orqa o'qda ortiqcha",
+   "Ha, oldingi o'q chegaradan oshmagan",
+   "Yo'q, ikki o'qqa teng tushishi shart"
+  ],
+  "togri": 1,
+  "izoh": "3.12 belgisi har bir o'qqa alohida qaraydi. Bitta o'qqa tushgan haqiqiy og'irlik belgidagidan oshsa ham harakat taqiqlanadi.",
+  "manba": "YHQ 1-ilova, 3.12-belgi",
+  "qiyinlik": 3,
+  "toifa": "C",
+  "rasm": "assets/savol/157.png"
+ },
+ {
+  "id": 158,
+  "bob": "Yo'l belgilari",
+  "savol": "Belgida \"3,5 m\" yozilgan. Mashinaning o'zi 3,1 metr, ustidagi yuk bilan 3,7 metr. O'tsa bo'ladimi?",
+  "javoblar": [
+   "Ha, faqat tezlikni 20 km/soatga tushirib",
+   "Yo'q, belgi hamma yukli mashinani taqiqlaydi",
+   "Ha, mashinaning o'zi 3,5 metrdan past",
+   "Yo'q, balandlik yuk bilan birga hisoblanadi"
+  ],
+  "togri": 3,
+  "izoh": "3.13 belgisida gabarit balandlik yuk bilan ham, yuksiz ham hisobga olinadi. 3,7 metr 3,5 metrdan ortiq, demak boshqa yo'l tanlanadi.",
+  "manba": "YHQ 1-ilova, 3.13-belgi",
+  "qiyinlik": 1,
+  "toifa": "C",
+  "rasm": "assets/savol/158.png"
+ },
+ {
+  "id": 159,
+  "bob": "Yo'l belgilari",
+  "savol": "Mashinangiz juda KENG yuk ortgan. Qaysi belgidagi raqamga ayniqsa e'tibor berasiz?",
+  "javoblar": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "togri": 1,
+  "izoh": "3.14 gabarit kenglikni cheklaydi. 3.13 balandlikni, 3.15 uzunlikni, 3.11 esa haqiqiy vaznni cheklaydi.",
+  "manba": "YHQ 1-ilova, 3.14-belgi",
+  "qiyinlik": 1,
+  "toifa": "C",
+  "rasm": "assets/savol/159.png"
+ },
+ {
+  "id": 160,
+  "bob": "Yo'l belgilari",
+  "savol": "Yo'lda avariya sabab shu belgi qo'yilgan. Yo'nalishli avtobus o'tib ketsa bo'ladimi?",
+  "javoblar": [
+   "Ha, avtobusga taqiqlovchi belgilar ta'sir qilmaydi",
+   "Ha, ichida yo'lovchi bo'lsa",
+   "Yo'q, faqat yuk mashinasi o'ta oladi",
+   "Yo'q, istisnosiz hammaga taqiqlangan"
+  ],
+  "togri": 3,
+  "izoh": "3.17.2 \"Xavf-xatar\" belgisi avariya, yong'in kabi holatlarda qo'yiladi. U yo'nalishli transportga ham istisno bermaydi.",
+  "manba": "YHQ 1-ilova, 3.17.2-belgi",
+  "qiyinlik": 2,
+  "toifa": "D",
+  "rasm": "assets/savol/160.png"
+ },
+ {
+  "id": 161,
+  "bob": "Yo'l belgilari",
+  "savol": "Chorraha oldida faqat shu belgi turibdi, chiziqlar ham to'sqinlik qilmaydi. Ko'k mashina chapga burilsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, faqat o'ngga burilish mumkin",
+   "Ha, taqiq faqat qayrilishga tegishli",
+   "Ha, lekin bu faqat avtobuslarga mumkin",
+   "Yo'q, chapga burilish ham taqiqlangan"
+  ],
+  "togri": 1,
+  "izoh": "3.19 faqat qayrilib olishni taqiqlaydi. Chapga burilishni alohida belgi, 3.18.2 taqiqlaydi.",
+  "manba": "YHQ 1-ilova, 3.19-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/161.png"
+ },
+ {
+  "id": 162,
+  "bob": "Quvib o'tish",
+  "savol": "Shu belgidan keyin oldinda yakka traktor 25 km/soat tezlikda ketyapti. Chiziq uzuq, qarshi tasma bo'sh. Ko'k mashina uni quvib o'tsa bo'ladimi?",
+  "javoblar": [
+   "Ha, lekin faqat o'ng tomondan",
+   "Yo'q, belgi hech qanday istisno bermaydi",
+   "Yo'q, traktorni quvib o'tish har doim taqiqlangan",
+   "Ha, u 40 km/soatdan sekin yuryapti"
+  ],
+  "togri": 3,
+  "izoh": "3.20 quvib o'tishni taqiqlaydi, lekin 40 km/soatdan sekin ketayotgan yakka transport bundan mustasno. Boshqa xavfsizlik shartlari saqlanadi.",
+  "manba": "YHQ 1-ilova, 3.20-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/162.png"
+ },
+ {
+  "id": 163,
+  "bob": "Yo'l belgilari",
+  "savol": "Yo'lda quvib o'tish ham, tezlik ham cheklangan edi. Qaysi belgi bu ikkala cheklovni birdan tugatadi?",
+  "javoblar": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "togri": 3,
+  "izoh": "3.31 bir nechta cheklovni bir vaqtda tugatadi. 3.21, 3.23 va 3.25 esa har biri faqat bitta cheklovning oxirini bildiradi.",
+  "manba": "YHQ 1-ilova, 3.31-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/163.png"
+ },
+ {
+  "id": 164,
+  "bob": "Tezlik",
+  "savol": "Toshkent ko'chasida \"40\" belgisidan keyin ko'k yengil mashina chorrahadan o'tdi, yangi belgi yo'q. Endi eng yuqori tezlik qancha?",
+  "javoblar": [
+   "70 km/soat",
+   "50 km/soat",
+   "60 km/soat",
+   "40 km/soat"
+  ],
+  "togri": 2,
+  "izoh": "3.24 belgisi eng yaqin chorrahagacha ta'sir qiladi. Undan keyin Toshkent shahridagi umumiy chegara, 60 km/soat qaytadi.",
+  "manba": "YHQ 1-ilova, 3.24-belgi va 3-bo'lim izohi; 78-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/164.png"
+ },
+ {
+  "id": 165,
+  "bob": "Yo'l belgilari",
+  "savol": "Shahar tashqarisida shu belgi turibdi. Yuk mashinasini quvib o'tishdan oldin uni ogohlantirish uchun signal bersa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, signal hatto hodisa xavfida ham taqiqlangan",
+   "Ha, shahar tashqarisida doim mumkin",
+   "Ha, signal qisqa bo'lsa",
+   "Yo'q, bu yerda shunday signal taqiqlangan"
+  ],
+  "togri": 3,
+  "izoh": "Odatda shahar tashqarisida quvib o'tishda signal berish mumkin. 3.26 belgisi bor joyda esa faqat hodisaning oldini olish uchun ruxsat bor.",
+  "manba": "YHQ 1-ilova, 3.26-belgi; 48, 49-bandlar",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/165.png"
+ },
+ {
+  "id": 166,
+  "bob": "To'xtash",
+  "savol": "Yo'nalishsiz yengil taksi shu belgi ostida yo'lovchini tushirish uchun to'xtadi va darhol ketadi. Bu qoidabuzarlikmi?",
+  "javoblar": [
+   "Ha, bu yerda hamma uchun to'xtash taqiqlangan",
+   "Yo'q, yo'lovchi tushirayotgan taksi istisno",
+   "Ha, faqat avtobus to'xtashi mumkin",
+   "Yo'q, 10 daqiqagacha hamma to'xtay oladi"
+  ],
+  "togri": 1,
+  "izoh": "3.27 yo'nalishsiz yengil taksiga yo'lovchi tushirish-chiqarish yoki yuk ortish-tushirish vaqtida ta'sir qilmaydi. Mijoz kutib turishga bu istisno emas.",
+  "manba": "YHQ 1-ilova, 3.27-belgi va 3-bo'lim izohi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/166.png"
+ },
+ {
+  "id": 167,
+  "bob": "To'xtash",
+  "savol": "Shu belgi va taxtachadan o'tgach, darhol to'xtasa bo'ladimi? Boshqa taqiq yo'q.",
+  "javoblar": [
+   "Ha, taqiq shu yerda tugadi",
+   "Yo'q, yana 30 metr yurish kerak",
+   "Ha, lekin faqat 5 daqiqaga",
+   "Yo'q, taqiq shu yerdan boshlandi"
+  ],
+  "togri": 0,
+  "izoh": "Pastga qaragan yo'naltirgichli 7.2.3 taxtachasi 3.27–3.30 belgilari ta'sirining oxirini ko'rsatadi. Undan keyin bu taqiq amal qilmaydi.",
+  "manba": "YHQ 1-ilova, 7.2.3 va 3.27-belgilar",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/167.png"
+ },
+ {
+  "id": 168,
+  "bob": "To'xtash",
+  "savol": "Bugun oyning 15-kuni, soat 10:00. Oddiy haydovchi mashinasini shu belgi ostida ikki soatga qoldirsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, bu yerda har kuni taqiqlangan",
+   "Ha, belgi juft kunlarda ishlaydi",
+   "Yo'q, bugun toq kun",
+   "Ha, uch soatgacha mumkin"
+  ],
+  "togri": 2,
+  "izoh": "3.29 (bitta tik chiziqli) oyning toq kunlarida to'xtab turishni taqiqlaydi. 15 toq son, ertaga, 16-kuni esa bu belgi to'sqinlik qilmaydi.",
+  "manba": "YHQ 1-ilova, 3.29-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/168.png"
+ },
+ {
+  "id": 169,
+  "bob": "To'xtash",
+  "savol": "Shu belgi ostidagi taxtachada \"8:00–18:00\" yozilgan. Soat 20:00 da mashinani bir soatga qoldirsa bo'ladimi? Boshqa taqiq yo'q.",
+  "javoblar": [
+   "Yo'q, belgi kecha-yu kunduz ishlaydi",
+   "Ha, bu vaqtda belgi amal qilmaydi",
+   "Yo'q, taxtacha faqat ruxsat vaqtini bildiradi",
+   "Ha, lekin faqat 10 daqiqaga"
+  ],
+  "togri": 1,
+  "izoh": "7.5.4 taxtachasi belgi kunning qaysi vaqtida amal qilishini ko'rsatadi. 20:00 bu oraliqqa kirmaydi, shuning uchun to'xtab turish mumkin.",
+  "manba": "YHQ 1-ilova, 7.5.4 va 3.28-belgilar",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/169.png"
+ },
+ {
+  "id": 170,
+  "bob": "Tezlik",
+  "savol": "Toshkent ko'chasida shu belgi va taxtacha turibdi, boshqa tezlik belgisi yo'q. Yengil mashina bu yerda ko'pi bilan qancha tezlikda yura oladi?",
+  "javoblar": [
+   "50 km/soat",
+   "70 km/soat",
+   "60 km/soat",
+   "40 km/soat"
+  ],
+  "togri": 2,
+  "izoh": "7.4.1 taxtachasi \"40\" cheklovini faqat 3,5 tonnadan og'ir yuk transportiga tatbiq etadi. Yengil mashina uchun shahar chegarasi, 60 km/soat qoladi.",
+  "manba": "YHQ 1-ilova, 7.4.1 va 3.24-belgilar; 78-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/170.png"
+ },
+ {
+  "id": 171,
+  "bob": "Tezlik",
+  "savol": "Yo'lda doimiy \"60\" belgisi bor, yoniga sariq fonli ko'chma \"40\" belgisi qo'yilgan. Qaysi tezlikka amal qilinadi?",
+  "javoblar": [
+   "40 km/soat, vaqtincha belgi ustun",
+   "Istalganiga, belgilar bir-birini bekor qiladi",
+   "60 km/soat, doimiy belgi ustun",
+   "50 km/soat, ikkalasining o'rtachasi"
+  ],
+  "togri": 0,
+  "izoh": "Vaqtincha va doimiy belgilar bir-biriga zid bo'lsa, vaqtincha belgiga amal qilinadi. Vaqtincha belgilar sariq rangda bo'ladi.",
+  "manba": "YHQ 1-ilova, 7-bo'lim izohi, 3.24-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/171.png"
+ },
+ {
+  "id": 172,
+  "bob": "Yo'l belgilari",
+  "savol": "Yo'l boshida shu belgi turibdi. Ko'k mashina chorrahagacha o'ng tomondagi hovliga burilsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, chorrahagacha faqat to'g'riga yuriladi",
+   "Faqat hovlida yashovchi burilishi mumkin",
+   "Yo'q, avval chorrahadan o'tish kerak",
+   "Ha, belgi buni taqiqlamaydi"
+  ],
+  "togri": 3,
+  "izoh": "Yo'l qismi boshidagi 4.1.1 yaqin chorrahagacha ta'sir qiladi, lekin o'ng tomondagi hovli va boshqa yondosh hududga burilishni taqiqlamaydi.",
+  "manba": "YHQ 1-ilova, 4.1.1-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/172.png"
+ },
+ {
+  "id": 173,
+  "bob": "Yo'l belgilari",
+  "savol": "Chorraha oldida faqat shu belgi bor. Ko'k mashina bu yerda orqaga qayrilib olsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, buning uchun alohida belgi kerak",
+   "Ha, chunki istalgan tomonga yurish mumkin",
+   "Ha, bunga ham ruxsat bor",
+   "Yo'q, faqat chapga burilish mumkin"
+  ],
+  "togri": 2,
+  "izoh": "4.1.3 chapga yurishni buyuradi. Chapga burilishga ruxsat beradigan belgilar qayrilib olishga ham ruxsat beradi.",
+  "manba": "YHQ 1-ilova, 4.1.3-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/173.png"
+ },
+ {
+  "id": 174,
+  "bob": "Yo'l belgilari",
+  "savol": "Yo'l o'rtasidagi to'siqda shu belgi turibdi. Uni qaysi tomondan aylanib o'tish mumkin?",
+  "javoblar": [
+   "Yo'l bo'sh bo'lgan tomondan",
+   "Faqat chap tomondan",
+   "Faqat o'ng tomondan",
+   "Ikkala tomondan ham"
+  ],
+  "togri": 2,
+  "izoh": "4.2.2 to'siqni faqat yo'naltirgich ko'rsatgan tomondan, ya'ni o'ngdan aylanib o'tishni buyuradi. Har ikki tomonga ruxsatni 4.2.3 beradi.",
+  "manba": "YHQ 1-ilova, 4.2.2-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/174.png"
+ },
+ {
+  "id": 175,
+  "bob": "Yo'l belgilari",
+  "savol": "Ruxsat etilgan to'liq vazni 5 tonna yuk mashinasi shu belgili ko'chadan shunchaki kesib o'tmoqchi, u yerda ishi yo'q. Mumkinmi?",
+  "javoblar": [
+   "Yo'q, u ruxsat etilganidan og'ir",
+   "Ha, bu belgi faqat tavsiya beradi",
+   "Yo'q, bu ko'chaga faqat avtobus kira oladi",
+   "Ha, yuk ortilmagan bo'lsa"
+  ],
+  "togri": 0,
+  "izoh": "4.4 yengil mashina, avtobus, mototsikl, moped, skuter va 3,5 tonnagacha yuk mashinasiga ruxsat beradi. Og'irroq mashina faqat shu yerda yashovchi yoki ishlovchiga tegishli bo'lsa yoki shu yerga xizmat ko'rsatsa kiradi.",
+  "manba": "YHQ 1-ilova, 4.4-belgi",
+  "qiyinlik": 3,
+  "toifa": "C",
+  "rasm": "assets/savol/175.png"
+ },
+ {
+  "id": 176,
+  "bob": "Yo'l belgilari",
+  "savol": "Shu belgi qo'yilgan yo'lka bor, trotuar ham, piyodalar yo'lkasi ham yo'q. Piyoda bu yo'lkadan yursa bo'ladimi?",
+  "javoblar": [
+   "Ha, bunday holda ruxsat bor",
+   "Ha, lekin faqat velosiped yetaklab",
+   "Yo'q, qatnov qismidan yurishi shart",
+   "Yo'q, u faqat velosipedchilarniki"
+  ],
+  "togri": 0,
+  "izoh": "4.5 velosiped yo'lkasini bildiradi. Trotuar yoki piyodalar yo'lkasi bo'lmasa, piyodalar ham undan yurishi mumkin.",
+  "manba": "YHQ 1-ilova, 4.5-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/176.png"
+ },
+ {
+  "id": 177,
+  "bob": "Tezlik",
+  "savol": "Shu belgidan keyin yo'l ochiq va quruq. Haydovchi 40 km/soat tezlikda ketmoqchi. To'g'rimi?",
+  "javoblar": [
+   "Yo'q, aniq 50 km/soat bilan yurish shart",
+   "Yo'q, kamida 50 km/soat bilan yurish kerak",
+   "Ha, belgi eng yuqori tezlikni bildiradi",
+   "Ha, 50 faqat tavsiya etilgan tezlik"
+  ],
+  "togri": 1,
+  "izoh": "Ko'k doiradagi raqam (4.7) eng kam tezlik: faqat shu yoki undan yuqori tezlikda yuriladi. Eng yuqori tezlikni qizil hoshiyali 3.24 cheklaydi.",
+  "manba": "YHQ 1-ilova, 4.7-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/177.png"
+ },
+ {
+  "id": 178,
+  "bob": "To'xtash",
+  "savol": "Shahar ichida shu belgili yo'l. Ko'k yengil mashina yo'lning CHAP chetida to'xtasa bo'ladimi? Taqiqlovchi belgi yo'q.",
+  "javoblar": [
+   "Yo'q, faqat o'ng chetda to'xtash mumkin",
+   "Ha, lekin faqat yuk tushirish uchun",
+   "Ha, bir tomonlama yo'lda bu mumkin",
+   "Yo'q, bu yo'lda umuman to'xtab bo'lmaydi"
+  ],
+  "togri": 2,
+  "izoh": "5.5 bir tomonlama yo'lni bildiradi. Aholi punktida bunday yo'lning chap tomonida ham to'xtash mumkin. Faqat yuk tushirish sharti og'ir yuk mashinasiga tegishli.",
+  "manba": "YHQ 1-ilova, 5.5-belgi; 88-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/178.png"
+ },
+ {
+  "id": 179,
+  "bob": "Yo'l belgilari",
+  "savol": "O'ng tasma shu belgi va uzluksiz chiziq bilan ajratilgan. Tirbandlikda ko'k mashina shu bo'sh tasmadan to'g'riga ketsa bo'ladimi?",
+  "javoblar": [
+   "Ha, avtobus ko'rinsa, qaytib chiqsa",
+   "Yo'q, u yerdan faqat taksilar yuradi",
+   "Ha, tasma bo'sh turgan paytda",
+   "Yo'q, tasma avtobuslarniki"
+  ],
+  "togri": 3,
+  "izoh": "5.9 belgisi bilan ajratilgan tasmada boshqa transportning yurishi va to'xtashi taqiqlanadi. Tirbandlik bunga istisno emas.",
+  "manba": "YHQ 1-ilova, 5.9-belgi; 132-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/179.png"
+ },
+ {
+  "id": 180,
+  "bob": "Yo'l belgilari",
+  "savol": "Ajratuvchi mintaqadagi ochiq joyda shu belgi turibdi. Ko'k mashina shu yerdan chapdagi ko'chaga burilsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, bu yerda qayrilish ham taqiqlangan",
+   "Ha, qayrilish mumkin joyda burilish ham mumkin",
+   "Yo'q, bu yerda faqat qayrilib olinadi",
+   "Ha, qarshidagilarga yo'l bersa"
+  ],
+  "togri": 2,
+  "izoh": "5.11.1 qayrilib olish joyini bildiradi va shu yerda chapga burilish taqiqlanadi.",
+  "manba": "YHQ 1-ilova, 5.11.1-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/180.png"
+ },
+ {
+  "id": 181,
+  "bob": "To'xtash",
+  "savol": "Do'kon oldida shu belgi va taxtacha turibdi, joy bo'sh. Haydovchining nogironligi yo'q, mashinada \"Nogiron\" taniqlik belgisi ham yo'q. Shu yerga qo'ysa bo'ladimi?",
+  "javoblar": [
+   "Ha, 10 daqiqagacha mumkin",
+   "Yo'q, bu joy ajratib qo'yilgan",
+   "Ha, boshqa bo'sh joy qolmagan bo'lsa",
+   "Ha, haydovchi mashinadan tushmasa"
+  ],
+  "togri": 1,
+  "izoh": "5.15 bilan 7.17 birga tursa, joy nogironligi bor haydovchilarning \"Nogiron\" belgili mashinalari uchun ajratilgan. Boshqalarga u yerda qisqa to'xtash ham taqiqlanadi.",
+  "manba": "YHQ 1-ilova, 5.15 va 7.17-belgilar; 91-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/181.png"
+ },
+ {
+  "id": 182,
+  "bob": "Tezlik",
+  "savol": "Toshkent ko'chasida shu belgi bor, boshqa tezlik belgisi yo'q. Yo'l bo'sh va quruq. 50 km/soat bilan yurish taqiqlanganmi?",
+  "javoblar": [
+   "Yo'q, belgi 40 ni faqat tavsiya qiladi",
+   "Yo'q, belgi yuk mashinalariga tegishli",
+   "Ha, bu yerda aniq 40 bilan yurish shart",
+   "Ha, 40 km/soatdan oshirish mumkin emas"
+  ],
+  "togri": 0,
+  "izoh": "5.18 tavsiya etilgan tezlikni bildiradi. Majburiy chegara bu yerda shahar uchun 60 km/soat, lekin tavsiyaga amal qilish xavfsizroq.",
+  "manba": "YHQ 1-ilova, 5.18-belgi; 78-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/182.png"
+ },
+ {
+  "id": 183,
+  "bob": "Yo'l belgilari",
+  "savol": "Svetoforda qizil, uning o'ng yonida shu belgi bor. Ko'k mashina o'ngga burilsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, faqat avtobus burilishi mumkin",
+   "Yo'q, qizilda har doim turish shart",
+   "Ha, piyoda va boshqa transportga yo'l berib",
+   "Ha, bu belgi unga ustunlik beradi"
+  ],
+  "togri": 2,
+  "izoh": "5.42 belgisi qizilda o'ngga burilishga ruxsat beradi, lekin ustunlik bermaydi: piyodalar va boshqa transport o'tkazib yuboriladi.",
+  "manba": "YHQ 1-ilova, 5.42-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/183.png"
+ },
+ {
+  "id": 184,
+  "bob": "Yo'l belgilari",
+  "savol": "Yo'l boshida shu belgi turibdi. Traktor bu yo'lga kirsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, traktorga ruxsat yo'q",
+   "Ha, chetki o'ng tasmadan yursa",
+   "Ha, bu yo'l hamma transportga ochiq",
+   "Yo'q, bu yerga faqat yengil mashina kiradi"
+  ],
+  "togri": 0,
+  "izoh": "5.3 avtomobil, avtobus, mototsikl, elektromototsikl, moped, skuter va kichik hajmdagi mototransport uchun mo'ljallangan yo'lni bildiradi. Traktor bu ro'yxatda yo'q.",
+  "manba": "YHQ 1-ilova, 5.3-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/184.png"
+ },
+ {
+  "id": 185,
+  "bob": "Yo'l belgilari",
+  "savol": "Tog'dan tushayotganda tormoz ishlamay qoldi. Shu belgi ko'rsatgan yo'l nima uchun kerak?",
+  "javoblar": [
+   "Tormozsiz mashinani to'xtatish uchun",
+   "Sekin yuk mashinalarini quvib o'tish uchun",
+   "Tog'dan tezroq tushish uchun",
+   "Dam olish va tunab qolish uchun"
+  ],
+  "togri": 0,
+  "izoh": "Tik nishablikda tormozi ishlamay qolgan mashinani haydovchi 5.40 belgisi qo'yilgan falokatli holatlar yo'liga yo'naltirishi kerak.",
+  "manba": "YHQ 1-ilova, 5.40-belgi; 129-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/185.png"
+ },
+ {
+  "id": 186,
+  "bob": "Avtomagistral",
+  "savol": "Shu belgidan keyin haydovchi telefonda gaplashish uchun yo'l chetida bir daqiqaga to'xtamoqchi. Mumkinmi?",
+  "javoblar": [
+   "Ha, chetki o'ng tasmada tursa",
+   "Ha, 10 daqiqagacha to'xtash mumkin",
+   "Ha, avariya chirog'ini yoqib",
+   "Yo'q, faqat maxsus maydonchada to'xtaladi"
+  ],
+  "togri": 3,
+  "izoh": "5.1 avtomagistralni bildiradi. Bu yerda 5.15 yoki 6.11 belgisi qo'yilgan maydonchadan boshqa joyda to'xtash taqiqlanadi.",
+  "manba": "YHQ 1-ilova, 5.1-belgi; 121-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/186.png"
+ },
+ {
+  "id": 187,
+  "bob": "To'xtash",
+  "savol": "Yo'l chetida bekatning shu belgisi bor, 1.17 chizig'i va bekat maydonchasi yo'q. Ko'k mashina belgi yonida yo'lovchini tushirish uchun to'xtamoqchi, avtobus ko'rinmayapti. Mumkinmi?",
+  "javoblar": [
+   "Yo'q, bekat yonida to'xtash har doim taqiqlangan",
+   "Ha, yarim soatgacha turish mumkin",
+   "Ha, avtobus harakatiga xalaqit bermasa",
+   "Yo'q, buni faqat taksi qila oladi"
+  ],
+  "togri": 2,
+  "izoh": "Bunday joyda bekat belgisidan 15 metrdan yaqinda to'xtash taqiqlanadi. Yo'lovchi chiqarish yoki tushirish, yo'nalishli transportga xalaqit bermasa, bundan mustasno.",
+  "manba": "YHQ 1-ilova, 5.12-belgi; 91-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/187.png"
+ },
+ {
+  "id": 188,
+  "bob": "Yo'l belgilari",
+  "savol": "Elektromobilingiz quvvati tugayapti. Qaysi belgi sizga kerakli joyni ko'rsatadi?",
+  "javoblar": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "togri": 1,
+  "izoh": "6.3.3 elektromobillarni quvvatlash shoxobchasi. 6.3.1 yonilg'i quyish, 6.4 texnik xizmat, 6.5 esa avtomobil yuvish joyi.",
+  "manba": "YHQ 1-ilova, 6.3.3-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/188.png"
+ },
+ {
+  "id": 189,
+  "bob": "Yo'l belgilari",
+  "savol": "Yonilg'i kam qoldi. Shu belgi ostidagi taxtachada o'ngga yo'naltirgich va \"500 m\" bor. Shoxobcha qayerda?",
+  "javoblar": [
+   "Yo'ldan chetda, o'ngga burilib 500 metrda",
+   "Yo'lning chap tomonida, 500 metr orqada",
+   "Shu yo'l bo'ylab 500 metr oldinda",
+   "Shu joydan boshlab 500 metr cho'zilgan"
+  ],
+  "togri": 0,
+  "izoh": "7.1.3 yo'ldan chetda joylashgan manzilgacha bo'lgan masofani bildiradi. Shu yo'lning o'zida oldindagi joy uchun 7.1.1 qo'yiladi.",
+  "manba": "YHQ 1-ilova, 7.1.3 va 6.3.1-belgilar",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/189.png"
+ },
+ {
+  "id": 190,
+  "bob": "To'xtash",
+  "savol": "Shahar tashqarisida uyqu keldi. Shu belgi ko'rsatgan maydonchada ertalabgacha to'xtab tursa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, bu yerda 10 daqiqadan ortiq turib bo'lmaydi",
+   "Ha, maydoncha shu uchun",
+   "Yo'q, bu maydoncha faqat avtobuslar uchun",
+   "Ha, lekin dvigatel ishlab turishi shart"
+  ],
+  "togri": 1,
+  "izoh": "6.11 dam olish joyini bildiradi. Aholi punktidan tashqarida tunash uchun faqat maxsus maydonchada yoki yo'ldan tashqarida to'xtaladi.",
+  "manba": "YHQ 1-ilova, 6.11-belgi; 90-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/190.png"
+ },
+ {
+  "id": 191,
+  "bob": "Piyodalar",
+  "savol": "Svetoforsiz o'tish joyida piyoda sizning tasmangizni kesib o'tyapti. Ko'k mashina to'g'riga ketyapti. Haydovchi nima qiladi?",
+  "javoblar": [
+   "Sekinlashadi yoki to'xtab, uni o'tkazadi",
+   "Tezlashib, piyodadan oldin o'tib oladi",
+   "Farani yoqib-o'chirib, piyodani to'xtatadi",
+   "Signal berib, shu tezlikda davom etadi"
+  ],
+  "togri": 0,
+  "izoh": "Tartibga solinmagan o'tish joyida haydovchi yo'nalishini kesib o'tayotgan piyodani o'tkazib yuborish uchun sekinlashishi yoki to'xtashi shart.",
+  "manba": "YHQ 109-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/191.png"
+ },
+ {
+  "id": 192,
+  "bob": "Piyodalar",
+  "savol": "Svetoforli o'tish joyi. Ko'k mashinaga yashil yondi, lekin piyoda hali uning tasmasini kesib o'tyapti. Haydovchi nima qiladi?",
+  "javoblar": [
+   "Yashil yongani uchun darhol yuradi",
+   "Piyoda o'tib bo'lguncha kutadi",
+   "Signal berib, piyodani orqaga qaytaradi",
+   "Piyodaning oldidan tez o'tib ketadi"
+  ],
+  "togri": 1,
+  "izoh": "Yashil yongan bo'lsa ham, haydovchi piyodaga qatnov qismini kesib o'tishni tugallashga imkon berishi kerak.",
+  "manba": "YHQ 111-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/192.png"
+ },
+ {
+  "id": 193,
+  "bob": "Piyodalar",
+  "savol": "Zebradan keyin tirbandlik: ko'k mashina to'xtasa, zebra ustida qolib ketadi. Piyoda yo'q. Haydovchi nima qiladi?",
+  "javoblar": [
+   "Avariya ishorasini yoqib, zebrada to'xtaydi",
+   "Piyoda yo'q ekan, zebra ustida kutadi",
+   "Oldingi mashinaga taqalib, zebrada turadi",
+   "Zebraga kirmay, oldida kutadi"
+  ],
+  "togri": 3,
+  "izoh": "O'tish joyidan keyingi tirbandlik sizni zebra ustida to'xtashga majbur qilsa, unga kirish taqiqlanadi. Piyoda bor-yo'qligi ahamiyatsiz.",
+  "manba": "YHQ 112-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/193.png"
+ },
+ {
+  "id": 194,
+  "bob": "Piyodalar",
+  "savol": "Ko'k mashina yashilda o'ngga burilyapti. U buriladigan yo'lni piyoda ham yashilda kesib o'tyapti. Kim yo'l beradi?",
+  "javoblar": [
+   "Ko'k mashina",
+   "Kim keyin yetib kelsa, o'sha",
+   "Piyoda",
+   "Hech kim, ikkalasiga ham yashil"
+  ],
+  "togri": 0,
+  "izoh": "O'ngga yoki chapga burilayotgan haydovchi kesishayotgan yo'lning qatnov qismidan o'tayotgan piyodaga yo'l berishi kerak.",
+  "manba": "YHQ 96-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/194.png"
+ },
+ {
+  "id": 195,
+  "bob": "Piyodalar",
+  "savol": "Tramvay yo'l o'rtasidagi bekatda to'xtadi. Yo'lovchilar qatnov qismidan yurib, uning eshigiga boryapti. O'ngdagi ko'k mashina nima qiladi?",
+  "javoblar": [
+   "Faqat zebra bo'lsa yo'l beradi",
+   "To'xtab, yo'lovchilarga yo'l beradi",
+   "O'ng chetdan sekin o'tib ketadi",
+   "Signal berib, yo'lovchilarni to'xtatadi"
+  ],
+  "togri": 1,
+  "izoh": "Yo'lovchilar qatnov qismida chiqib-tushsa, haydovchi bekatdagi yo'nalishli transport eshigiga borayotgan yoki undan kelayotgan piyodalarga yo'l beradi.",
+  "manba": "YHQ 114-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 196,
+  "bob": "Piyodalar",
+  "savol": "Oldinda \"Bolalar guruhini tashish\" belgili avtobus avariya ishorasini yoqib to'xtadi. Bolalar yo'lni kesib o'tmoqchi. Nima qilasiz?",
+  "javoblar": [
+   "Sekinlashaman, kerak bo'lsa to'xtayman",
+   "Bolalar o'zi kutadi, davom etaman",
+   "Avtobusni tezroq aylanib o'taman",
+   "Signal berib, shu tezlikda o'taman"
+  ],
+  "togri": 0,
+  "izoh": "Bunday avtobus avariya ishorasi bilan to'xtaganda haydovchi tezlikni kamaytirishi, zarur bo'lsa to'xtab, bolalarni o'tkazib yuborishi shart.",
+  "manba": "YHQ 115-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 197,
+  "bob": "Piyodalar",
+  "savol": "Yo'l chetida katta furgon turibdi va yo'lni to'sib ko'rsatmayapti. Piyoda uning panasidan chiqib o'tmoqchi. Avval nima qilishi kerak?",
+  "javoblar": [
+   "Mashina kelmayotganiga ishonch hosil qilishi",
+   "Tez yugurib chiqib, yo'lni kesib o'tishi",
+   "Qo'lini ko'tarib, darhol yo'lga chiqishi",
+   "Furgon haydovchisidan ruxsat so'rashi"
+  ],
+  "togri": 0,
+  "izoh": "Piyoda yaqinlashayotgan transport yo'qligiga ishonmasdan turib, ko'rinishni to'sgan mashina yoki boshqa to'siq panasidan chiqmasligi kerak.",
+  "manba": "YHQ 19-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 198,
+  "bob": "Piyodalar",
+  "savol": "Piyoda zebradan o'tyapti va shu payt telefonida yozishyapti. Mashinalar uni o'tkazish uchun to'xtagan. Bu mumkinmi?",
+  "javoblar": [
+   "Faqat quloqchin bilan musiqa mumkin",
+   "Yo'q, o'tayotganda telefon taqiqlangan",
+   "Ha, mashinalar to'xtagan bo'lsa",
+   "Ha, zebrada piyoda ustun bo'lgani uchun"
+  ],
+  "togri": 1,
+  "izoh": "Qatnov qismida, zebrada ham, piyodaga telefondan foydalanish, musiqa eshitish va e'tiborni chalg'itadigan boshqa qurilmalar taqiqlanadi.",
+  "manba": "YHQ 19-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 199,
+  "bob": "Piyodalar",
+  "savol": "Piyoda yashilda yo'lni kesib o'tyapti. Ko'k mayoqchasi va maxsus tovushi yoqilgan tez yordam yaqinlashdi. Piyoda nima qiladi?",
+  "javoblar": [
+   "Yashil yongani uchun bemalol o'taveradi",
+   "Turgan joyida qimirlamay to'xtaydi",
+   "Yo'l berib, qatnov qismini tez bo'shatadi",
+   "Qo'l ko'tarib, tez yordamni to'xtatadi"
+  ],
+  "togri": 2,
+  "izoh": "Mayoqchasi va maxsus tovushi yoqilgan maxsus transportga piyodalar ham yo'l beradi va qatnov qismini zudlik bilan bo'shatadi.",
+  "manba": "YHQ 21-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 200,
+  "bob": "Piyodalar",
+  "savol": "Trotuar, yo'l yoqasi va velosiped yo'lkasi yo'q. Odam velosipedini yetaklab, qatnov qismi chetidan ketyapti. Qaysi tomonga yuradi?",
+  "javoblar": [
+   "Tunda qarshi, kunduzi yo'nalish bo'ylab",
+   "Oddiy piyodadek, transportga qarshi",
+   "Yetaklab yurish taqiqlangan",
+   "Transport harakati yo'nalishi bo'ylab"
+  ],
+  "togri": 3,
+  "izoh": "Velosiped, moped yoki mototsiklni yetaklab ketayotgan odam qatnov qismi chetida transport yo'nalishi bo'ylab yuradi. Oddiy piyoda esa qarshi yuradi.",
+  "manba": "YHQ 15-band",
+  "qiyinlik": 3,
+  "toifa": "B"
+ },
+ {
+  "id": 201,
+  "bob": "Svetofor",
+  "savol": "Chorraha bo'sh. Ko'k mashinaning svetoforida yashil miltillay boshladi. Hozir chorrahaga kirsa bo'ladimi?",
+  "javoblar": [
+   "Faqat o'ngga burilsa mumkin",
+   "Yo'q, bu ishora taqiqlaydi",
+   "Ha, bu ishora ham ruxsat beradi",
+   "Faqat yo'nalishli transportga mumkin"
+  ],
+  "togri": 2,
+  "izoh": "Miltillovchi yashil ham harakatlanishga ruxsat beradi. U yashil vaqti tugayotganini va tez orada taqiqlovchi ishora yonishini bildiradi.",
+  "manba": "YHQ 31-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/201.png"
+ },
+ {
+  "id": 202,
+  "bob": "Svetofor",
+  "savol": "Svetoforda faqat sariq miltillayapti. Ko'k mashina oldida 2.4 \"Yo'l bering!\" belgisi bor. U chorrahadan qanday o'tadi?",
+  "javoblar": [
+   "Belgiga amal qilib, asosiy yo'lga yo'l beradi",
+   "Yashil yonguncha to'xtab turadi",
+   "Miltillovchi sariq unga ustunlik beradi",
+   "O'ngdan kelayotganga yo'l beradi, xolos"
+  ],
+  "togri": 0,
+  "izoh": "Miltillovchi sariqda chorraha tartibga solinmagan hisoblanadi. Shuning uchun haydovchi imtiyoz belgilariga amal qiladi.",
+  "manba": "YHQ 31, 98-bandlar; 1-ilova, 2.4-belgi",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/202.png"
+ },
+ {
+  "id": 203,
+  "bob": "Svetofor",
+  "savol": "Yashildan keyin sariq yondi. Ko'k mashina to'xtash chizig'iga juda yaqin, keskin tormozsiz to'xtay olmaydi. U nima qiladi?",
+  "javoblar": [
+   "Keskin tormoz berib to'xtaydi",
+   "Chorraha o'rtasida to'xtab kutadi",
+   "Chiziqdan o'tib, zebrada to'xtaydi",
+   "Harakatni davom ettiradi"
+  ],
+  "togri": 3,
+  "izoh": "Sariq taqiqlaydi, lekin yashildan keyin yonganda keskin tormozsiz to'xtashga ulgurmaydigan haydovchiga davom etish ruxsat etilgan.",
+  "manba": "YHQ 42-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/203.png"
+ },
+ {
+  "id": 204,
+  "bob": "Svetofor",
+  "savol": "Svetoforda qizil va sariq birga yondi. Ko'k mashina to'xtash chizig'i oldida turibdi. Haydovchi nima qiladi?",
+  "javoblar": [
+   "Sekin chorraha o'rtasigacha chiqadi",
+   "O'ngga burilib ketadi",
+   "Joyida turib, yashilni kutadi",
+   "Darhol yuradi, yashil baribir yonadi"
+  ],
+  "togri": 2,
+  "izoh": "Qizil va sariq birga yonsa, harakat hali taqiqlangan. Bu ishora tez orada yashil yonishini bildiradi, xolos.",
+  "manba": "YHQ 31-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 205,
+  "bob": "Svetofor",
+  "savol": "Ko'k mashinaga yashil yondi, lekin chorrahada 2.4 \"Yo'l bering!\" belgisi ham turibdi. Haydovchi nimaga amal qiladi?",
+  "javoblar": [
+   "O'ng tomondan kelayotgan mashinaga",
+   "Avval belgiga, keyin svetoforga",
+   "2.4 belgisiga",
+   "Svetofor ishorasiga"
+  ],
+  "togri": 3,
+  "izoh": "Svetofor ishorasi imtiyoz belgisiga zid bo'lsa, svetoforga amal qilinadi. Belgi svetofor o'chganda yoki sariq miltillaganda kerak bo'ladi.",
+  "manba": "YHQ 43, 98-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/205.png"
+ },
+ {
+  "id": 206,
+  "bob": "Svetofor",
+  "savol": "Ko'k mashina yashilda chorrahaga kirdi. Chapga burilib chiqishdan oldin qizil yondi. Yo'lida boshqa svetofor yo'q. U nima qiladi?",
+  "javoblar": [
+   "Chorraha o'rtasida yashilni kutadi",
+   "Burilishni tugatib, chorrahadan chiqadi",
+   "Burilmasdan to'g'riga ketadi",
+   "Orqaga yurib, chiziqqa qaytadi"
+  ],
+  "togri": 1,
+  "izoh": "Ruxsat etuvchi ishorada chorrahaga kirgan haydovchi svetofor ishorasidan qat'i nazar mo'ljallangan yo'nalishda chiqib ketadi.",
+  "manba": "YHQ 102-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/206.png"
+ },
+ {
+  "id": 207,
+  "bob": "Svetofor",
+  "savol": "Chorrahaga yaqinlashganda svetoforingiz butunlay o'chib qoldi. Davom etishdan oldin nimaga ishonch hosil qilish kerak?",
+  "javoblar": [
+   "Piyodalar svetofori yashil ekaniga",
+   "Kamida 1 daqiqa o'tganiga",
+   "Ko'ndalang yo'nalish svetofori ham o'chganiga",
+   "Orqadagi mashina to'xtaganiga"
+  ],
+  "togri": 2,
+  "izoh": "Svetofor faqat sizda o'chgan bo'lishi mumkin. Ko'ndalang yo'nalishda ham ishlamayotganiga ishonib, keyin xavfsiz davom etiladi.",
+  "manba": "YHQ 43-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 208,
+  "bob": "Svetofor",
+  "savol": "Svetofor oynasida velosiped tasviri bor. U kimlarning harakatini boshqaradi?",
+  "javoblar": [
+   "Velosipedchilar va piyodalarni",
+   "Velosiped va mototsikl haydovchilarini",
+   "Velosiped va elektrosamokat haydovchilarini",
+   "Faqat velosipedchilarni"
+  ],
+  "togri": 2,
+  "izoh": "Velosiped tasvirli ishora velosipedchilar va individual harakatlanish vositalari, masalan elektrosamokat haydovchilariga ta'sir qiladi.",
+  "manba": "YHQ 34-band; 6-band",
+  "qiyinlik": 2,
+  "toifa": "A"
+ },
+ {
+  "id": 209,
+  "bob": "Yo'l chiziqlari",
+  "savol": "Yo'l chetida uzluksiz sariq chiziq bor (1.4). Shaxsiy yengil mashinada yo'lovchini 1 daqiqada tushirib ketsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, bu yerda to'xtash taqiqlangan",
+   "Faqat dam olish kunlari mumkin",
+   "Ha, haydovchi mashinadan tushmasa",
+   "Ha, 10 daqiqagacha mumkin"
+  ],
+  "togri": 0,
+  "izoh": "Uzluksiz sariq 1.4 chizig'i to'xtash taqiqlangan joyni bildiradi. Qisqa to'xtash ham mumkin emas. U belgisiz, yolg'iz o'zi ham amal qiladi.",
+  "manba": "YHQ 2-ilova, 1.4-chiziq; 91-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 210,
+  "bob": "Yo'l chiziqlari",
+  "savol": "Yo'l chetida uzuq-uzuq sariq chiziq bor (1.10). Boshqa taqiq yo'q. Yo'lovchini tushirish uchun 3 daqiqaga to'xtasa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, to'xtash umuman taqiqlangan",
+   "Ha, bu yerda tunab qolish ham mumkin",
+   "Ha, bu yerda faqat to'xtab turish taqiqlangan",
+   "Yo'q, bu faqat avtobus bekati"
+  ],
+  "togri": 2,
+  "izoh": "Uzuq-uzuq sariq 1.10 faqat to'xtab turishni taqiqlaydi. Yo'lovchini tushirish uchun qisqa to'xtashga to'sqinlik qilmaydi.",
+  "manba": "YHQ 2-ilova, 1.10-chiziq; 6, 92-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 211,
+  "bob": "Yo'l chiziqlari",
+  "savol": "Yo'l o'rtasida 1.11 chizig'i: siz tomonda uzuq-uzuq, narigi tomonda uzluksiz. Quvib o'tdingiz. O'z tasmangizga qaytsangiz bo'ladimi?",
+  "javoblar": [
+   "Yo'q, uzluksiz tomondan o'tib bo'lmaydi",
+   "Ha, quvib o'tishni tugatishda mumkin",
+   "Faqat chiziq tugagandan keyin",
+   "Faqat qarshidan mashina kelsa"
+  ],
+  "togri": 1,
+  "izoh": "1.11 ni uzuq tomondan bosib o'tish mumkin. Uzluksiz tomondan esa faqat quvib yoki aylanib o'tishni tugatayotganda o'tiladi.",
+  "manba": "YHQ 2-ilova, 1.11-chiziq",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/211.png"
+ },
+ {
+  "id": 212,
+  "bob": "Yo'l chiziqlari",
+  "savol": "Yo'l o'rtasidagi uzuq-uzuq chiziq o'zgardi: bo'laklari uzun, oralari uch barobar qisqa (1.6). Bu nimadan ogohlantiradi?",
+  "javoblar": [
+   "Tezlik cheklovi tugaganidan",
+   "Piyodalar o'tish joyi yaqinligidan",
+   "Uzluksiz chiziq yaqinligidan",
+   "Avtobus bekati boshlanganidan"
+  ],
+  "togri": 2,
+  "izoh": "1.6 yaqinlashish chizig'i oldinda 1.1 yoki 1.11 chizig'i boshlanishini bildiradi. Quvib o'tayotgan bo'lsangiz, vaqtida qaytish kerak.",
+  "manba": "YHQ 2-ilova, 1.6-chiziq",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 213,
+  "bob": "Yo'l chiziqlari",
+  "savol": "Ko'k mashina chorraha oldida o'ng tasmada. Tasmasidagi 1.18 yo'naltirgichi faqat o'ngga qaragan. U to'g'riga ketsa bo'ladimi?",
+  "javoblar": [
+   "Ha, oldinda mashina bo'lmasa",
+   "Yo'q, bu tasmadan faqat o'ngga",
+   "Ha, o'ng chirog'ini yoqmasa",
+   "Ha, chiziq faqat tavsiya beradi"
+  ],
+  "togri": 1,
+  "izoh": "1.18 har bir tasmadan qaysi yo'nalishga yurish mumkinligini ko'rsatadi. To'g'riga ketish uchun oldindan tegishli tasmaga o'tish kerak.",
+  "manba": "YHQ 2-ilova, 1.18-chiziq",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/213.png"
+ },
+ {
+  "id": 214,
+  "bob": "Yo'l chiziqlari",
+  "savol": "Ta'mirlash joyida vaqtinchalik chiziqlar chizilgan, ular eski doimiy chiziqlarga zid. Qaysi biriga amal qilasiz?",
+  "javoblar": [
+   "Doimiy chiziqlarga",
+   "Vaqtinchalik chiziqlarga",
+   "Qaysi biri yorqinroq bo'lsa, o'shanga",
+   "Hech qaysisiga, oldingi mashina iziga"
+  ],
+  "togri": 1,
+  "izoh": "Vaqtinchalik va doimiy chiziqlar bir-biriga zid kelsa, haydovchi vaqtinchalik chiziqlarga amal qiladi.",
+  "manba": "YHQ 2-ilova, 1-bo'lim",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 215,
+  "bob": "Yo'l chiziqlari",
+  "savol": "5.8.1 belgisi sizning tasmangizdan chapga burilishga ruxsat beradi. Asfaltdagi yo'naltirgich faqat to'g'rini ko'rsatadi. Nimaga amal qilasiz?",
+  "javoblar": [
+   "Ikkalasiga: chorrahada to'xtab turaman",
+   "O'zimga qulay bo'lganiga",
+   "Yo'l belgisiga",
+   "Asfaltdagi yo'naltirgichga"
+  ],
+  "togri": 2,
+  "izoh": "Belgi va yotiq chiziqlarning ma'nosi zid bo'lsa yoki chiziqni yaxshi farqlab bo'lmasa, yo'l belgisiga amal qilinadi.",
+  "manba": "YHQ 2-ilova, 1-bo'lim",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/215.png"
+ },
+ {
+  "id": 216,
+  "bob": "Yo'l chiziqlari",
+  "savol": "O'ngdagi qo'shimcha bo'lak asosiy tasmadan 1.8 enli uzuq-uzuq chizig'i bilan ajratilgan. Bu qanday bo'lak va unga o'tsa bo'ladimi?",
+  "javoblar": [
+   "To'xtab turish joyi, mumkin",
+   "Avtobus tasmasi, mumkin emas",
+   "Velosiped tasmasi, mumkin emas",
+   "Sekinlashish yoki tezlashish bo'lagi, mumkin"
+  ],
+  "togri": 3,
+  "izoh": "1.8 tezlashish yoki sekinlashish bo'lagini asosiy bo'lakdan ajratadi. Uni istalgan tomondan bosib o'tish mumkin.",
+  "manba": "YHQ 2-ilova, 1.8-chiziq",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 217,
+  "bob": "Avtomagistral",
+  "savol": "Avtomagistral bo'm-bo'sh. O'quvchi yonidagi o'rgatuvchi bilan shu yerda haydashni mashq qilsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, bu yerda o'rgatish taqiqlangan",
+   "Ha, tezlik 50 km/soatdan oshmasa",
+   "Ha, faqat chetki o'ng tasmada",
+   "Ha, o'rgatuvchi yonida bo'lsa"
+  ],
+  "togri": 0,
+  "izoh": "Avtomagistralda transport vositasini o'rganish uchun boshqarish taqiqlanadi. Yo'l bo'shligi yoki o'rgatuvchi borligi buni o'zgartirmaydi.",
+  "manba": "YHQ 121-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/217.png"
+ },
+ {
+  "id": 218,
+  "bob": "Avtomagistral",
+  "savol": "Avtomagistralda bir yo'nalishda 3 ta tasma bor. Yuk mashinasi oldingisidan o'zib ketish uchun chetki chap tasmaga o'tsa bo'ladimi?",
+  "javoblar": [
+   "Ha, chap tasma bo'sh bo'lsa",
+   "Ha, tezligi 80 km/soatdan oshsa",
+   "Yo'q, bu tasmada yurishi taqiqlangan",
+   "Ha, faqat o'zib ketish vaqtida"
+  ],
+  "togri": 2,
+  "izoh": "Avtomagistralda yuk avtomobillariga yo'lning chetki chap qatorida harakatlanish taqiqlanadi. O'zib ketish bundan istisno emas.",
+  "manba": "YHQ 121-band",
+  "qiyinlik": 2,
+  "toifa": "C",
+  "rasm": "assets/savol/218.png"
+ },
+ {
+  "id": 219,
+  "bob": "Avtomagistral",
+  "savol": "Ko'k mashina tezlashish bo'lagidan avtomagistralga chiqyapti. Qo'shni tasmada qizil mashina to'g'riga kelyapti. Kim yo'l beradi?",
+  "javoblar": [
+   "Ko'k mashina",
+   "Qizil mashina, chunki ko'k o'ngda",
+   "Qizil mashina, u chapga o'tib beradi",
+   "Tezligi pastroq bo'lgani"
+  ],
+  "togri": 0,
+  "izoh": "Tezlashish bo'lagidagi haydovchi qo'shni tasmadagi transportga yo'l berib, keyin oqimga qo'shiladi.",
+  "manba": "YHQ 61-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/219.png"
+ },
+ {
+  "id": 220,
+  "bob": "Avtomagistral",
+  "savol": "Avtomagistralda mashina buzilib, o'ng tasmada to'xtab qoldi. Haydovchi nima qilishi kerak?",
+  "javoblar": [
+   "Avariya ishorasini yoqib, chetki chiziqdan o'ngga olish",
+   "Ajratuvchi mintaqa yoniga surib qo'yish",
+   "Orqaga yurgizib, chiqishgacha qaytish",
+   "Joyida qoldirib, evakuatorni kutish"
+  ],
+  "togri": 0,
+  "izoh": "Majburiy to'xtaganda mashina belgilanadi va qatnov qismi chetini bildiruvchi chiziqdan o'ngdagi tasmaga olib chiqish uchun barcha chora ko'riladi.",
+  "manba": "YHQ 50, 122-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 221,
+  "bob": "Avtomagistral",
+  "savol": "Qaysi transportning avtomagistralda harakatlanishi taqiqlangan?",
+  "javoblar": [
+   "Mototsikl",
+   "Skuter",
+   "Shaharlararo avtobus",
+   "Tirkamali yengil mashina"
+  ],
+  "togri": 1,
+  "izoh": "Avtomagistralga skuter, moped, velosiped, traktor va tezligi 40 km/soatdan kam transport chiqishi taqiqlanadi. Mototsikl bu ro'yxatda yo'q.",
+  "manba": "YHQ 121-band",
+  "qiyinlik": 1,
+  "toifa": "A",
+  "rasm": "assets/savol/221.png"
+ },
+ {
+  "id": 222,
+  "bob": "Turar joy dahasi",
+  "savol": "5.38 \"Turar joy dahasi\" belgisidan keyin piyoda qatnov qismida ketyapti. Orqasidan ko'k mashina kelyapti. Kim imtiyozli?",
+  "javoblar": [
+   "Kim oldin signal bersa, o'sha",
+   "Piyoda",
+   "Hech kim, piyoda trotuarga chiqishi shart",
+   "Ko'k mashina"
+  ],
+  "togri": 1,
+  "izoh": "Turar joy dahasida piyodalar qatnov qismida ham yuradi va imtiyozga ega. Ular ham mashinalarga asossiz xalaqit bermasligi kerak.",
+  "manba": "YHQ 123-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/222.png"
+ },
+ {
+  "id": 223,
+  "bob": "Turar joy dahasi",
+  "savol": "Hovlida mashinada 15 daqiqa dam olmoqchisiz. Havo sovuq. Dvigatelni yoqib qo'yib tursangiz bo'ladimi?",
+  "javoblar": [
+   "Ha, haydovchi rulda o'tirsa",
+   "Ha, qish faslida ruxsat etilgan",
+   "Ha, tezlik nolga teng bo'lsa",
+   "Yo'q, hovlida bu taqiqlangan"
+  ],
+  "togri": 3,
+  "izoh": "Turar joy dahasida dvigatelni ishlatib to'xtab turish (10 daqiqadan ko'p) taqiqlanadi. Bu talab uylar orasidagi hovlilarga ham tegishli.",
+  "manba": "YHQ 124, 127-bandlar; 6-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 224,
+  "bob": "Turar joy dahasi",
+  "savol": "Ko'k mashina 5.39 belgisi yonidan o'tib, turar joy dahasidan yo'lga chiqyapti. Yo'lda chapdan qizil mashina kelyapti. Kim birinchi o'tadi?",
+  "javoblar": [
+   "Ko'k mashina, chunki u o'ngda",
+   "Qizil mashina",
+   "Ko'k mashina, chunki belgi unda",
+   "Tezligi yuqoriroq bo'lgani"
+  ],
+  "togri": 1,
+  "izoh": "Turar joy dahasidan chiqayotgan haydovchi boshqa harakat ishtirokchilariga yo'l beradi. \"O'ng tomon\" qoidasi bu yerda ishlamaydi.",
+  "manba": "YHQ 126, 54-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/224.png"
+ },
+ {
+  "id": 225,
+  "bob": "Turar joy dahasi",
+  "savol": "Yuk mashinasining ruxsat etilgan to'liq vazni 8 tonna. Haydovchi uni hovlida tunga qoldirmoqchi. Bu qayerda mumkin?",
+  "javoblar": [
+   "Istalgan bo'sh joyda, yuki bo'lmasa",
+   "Uyning yonida, yo'lni to'smasa",
+   "Faqat belgilangan maxsus joyda",
+   "Hovlining istalgan chetida, chiroq yoqib"
+  ],
+  "togri": 2,
+  "izoh": "Turar joy dahasi va hovlida 3,5 tonnadan og'ir yuk avtomobili faqat belgi yoki chiziq bilan belgilangan maxsus joyda to'xtab turadi.",
+  "manba": "YHQ 124, 127-bandlar",
+  "qiyinlik": 2,
+  "toifa": "C"
+ },
+ {
+  "id": 226,
+  "bob": "Chorrahalar",
+  "savol": "Ko'k mashina yashilda keng chorrahaga kirdi. Yo'lida ikkinchi svetofor qizil, oldida to'xtash chizig'i bor. U nima qiladi?",
+  "javoblar": [
+   "Orqaga yurib, birinchi chiziqqa qaytadi",
+   "Faqat ko'ndalang mashina bo'lsa to'xtaydi",
+   "To'xtamay chiqadi, yashilda kirgan",
+   "Ikkinchi svetofor oldida to'xtaydi"
+  ],
+  "togri": 3,
+  "izoh": "Odatda yashilda kirgan haydovchi chorrahadan chiqib ketadi. Lekin yo'lidagi svetofor oldida to'xtash chizig'i bo'lsa, shu svetoforga ham amal qiladi.",
+  "manba": "YHQ 102-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/226.png"
+ },
+ {
+  "id": 227,
+  "bob": "Chorrahalar",
+  "savol": "Ikkalasiga ham yashil. Ko'k mashina chapga, qarshidan kelayotgan oq mashina o'ngga buriladi. Ular bitta yo'lga kiradi. Kim birinchi?",
+  "javoblar": [
+   "Ikkalasi bir vaqtda, farqi yo'q",
+   "Oq mashina",
+   "Ko'k mashina",
+   "Kim oldin chiroq yoqsa, o'sha"
+  ],
+  "togri": 1,
+  "izoh": "Yashilda chapga burilayotgan haydovchi qarshidan to'g'riga ketayotganga ham, o'ngga burilayotganga ham yo'l beradi.",
+  "manba": "YHQ 99-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/227.png"
+ },
+ {
+  "id": 228,
+  "bob": "Chorrahalar",
+  "savol": "Ko'k mashinaga yashil yondi. Ko'ndalang yo'ldan kirgan oq mashina hali chorrahadan chiqib ulgurmagan. Ko'k mashina nima qiladi?",
+  "javoblar": [
+   "Signal berib, oq mashinani to'xtatadi",
+   "Oq mashinaga chiqib ketishga yo'l beradi",
+   "Darhol yuradi, yashil unga yongan",
+   "Oq mashinani oldidan aylanib o'tadi"
+  ],
+  "togri": 1,
+  "izoh": "Yashil yonganda ham chorrahadan o'tishni tugallayotgan transport va piyodalarga yo'l berish shart.",
+  "manba": "YHQ 103-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/228.png"
+ },
+ {
+  "id": 229,
+  "bob": "Chorrahalar",
+  "savol": "Svetofor yo'q. Ko'k mashina asosiy yo'lda (2.1), qizil mashina o'ngdan ikkinchi darajali yo'ldan kelyapti. Ikkalasi to'g'riga ketadi. Kim birinchi?",
+  "javoblar": [
+   "Chorrahaga oldin yetib kelgani",
+   "Tezligi yuqoriroq bo'lgani",
+   "Qizil mashina, chunki u o'ngda",
+   "Ko'k mashina"
+  ],
+  "togri": 3,
+  "izoh": "Ikkinchi darajali yo'ldagi haydovchi asosiy yo'ldagiga yo'l beradi. \"O'ng tomon\" qoidasi teng ahamiyatli yo'llarda ishlaydi.",
+  "manba": "YHQ 104-band; 1-ilova, 2.1-belgi",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/229.png"
+ },
+ {
+  "id": 230,
+  "bob": "Chorrahalar",
+  "savol": "Tunda qor bosgan yo'lda chorrahaga keldingiz. Yo'lingiz qoplamasini aniqlab bo'lmaydi, imtiyoz belgisi yo'q. O'zingizni qaysi yo'lda deb bilasiz?",
+  "javoblar": [
+   "Teng ahamiyatli yo'lda",
+   "Turar joy dahasida",
+   "Asosiy yo'lda",
+   "Ikkinchi darajali yo'lda"
+  ],
+  "togri": 3,
+  "izoh": "Qoplama bor-yo'qligini aniqlab bo'lmasa va imtiyoz belgisi bo'lmasa, haydovchi o'zini ikkinchi darajali yo'lda deb hisoblab, yo'l beradi.",
+  "manba": "YHQ 108-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 231,
+  "bob": "Chorrahalar",
+  "savol": "Yo'llar teng ahamiyatli, svetofor va belgi yo'q. Ko'k pastdan, qizil o'ngdan, oq yuqoridan kelyapti. Hammasi to'g'riga ketadi. Tartib qanday?",
+  "javoblar": [
+   "Qizil, oq, ko'k",
+   "Ko'k, qizil, oq",
+   "Oq, qizil, ko'k",
+   "Qizil, ko'k, oq"
+  ],
+  "togri": 2,
+  "izoh": "Teng yo'llarda har kim o'ngidagiga yo'l beradi. Oqning o'ngi bo'sh, qizilning o'ngida oq, ko'kning o'ngida qizil bor.",
+  "manba": "YHQ 105-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/231.png"
+ },
+ {
+  "id": 232,
+  "bob": "Tartibga soluvchi",
+  "savol": "Svetofor qizil, lekin tartibga soluvchi qo'llarini yonga uzatib, ko'k mashinaga yon tomoni bilan turibdi. Ko'k to'g'riga ketsa bo'ladimi?",
+  "javoblar": [
+   "Ha, tartibga soluvchi ruxsat beryapti",
+   "Yo'q, qizil ishora ustun turadi",
+   "Faqat yo'nalishli transport keta oladi",
+   "Yo'q, ikkalasi ham ruxsat berishi kerak"
+  ],
+  "togri": 0,
+  "izoh": "Tartibga soluvchining ishorasi svetoforga zid bo'lsa, tartibga soluvchiga amal qilinadi. Yon tomonidan to'g'riga va o'ngga yurish mumkin.",
+  "manba": "YHQ 38, 43-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/232.png"
+ },
+ {
+  "id": 233,
+  "bob": "Tartibga soluvchi",
+  "savol": "Tartibga soluvchi o'ng qo'lini oldinga uzatgan. Ko'k mashina uning orqa tomonidan kelyapti. Qayoqqa yura oladi?",
+  "javoblar": [
+   "Faqat o'ngga",
+   "To'g'riga va o'ngga",
+   "Barcha yo'nalishlarda",
+   "Hech qayoqqa, to'xtaydi"
+  ],
+  "togri": 3,
+  "izoh": "O'ng qo'l oldinga uzatilganda uning orqa tomonidan va o'ng yonidan barcha transportning harakatlanishi taqiqlanadi.",
+  "manba": "YHQ 38-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/233.png"
+ },
+ {
+  "id": 234,
+  "bob": "Manyovrlar",
+  "savol": "Bir yo'nalishda 3 ta tasma bor. Ko'k mashina o'ng, qizil mashina chap tasmadan bir vaqtda o'rta tasmaga o'tmoqchi. Kim yo'l beradi?",
+  "javoblar": [
+   "Chirog'ini keyinroq yoqqani",
+   "Orqaroqda ketayotgani",
+   "Qizil mashina",
+   "Ko'k mashina"
+  ],
+  "togri": 2,
+  "izoh": "Bir vaqtda qayta tizilishda o'ng tomondagi transportga yo'l beriladi. Ko'k mashina qizilning o'ngida turibdi.",
+  "manba": "YHQ 55-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/234.png"
+ },
+ {
+  "id": 235,
+  "bob": "Manyovrlar",
+  "savol": "Shahar ichida avtobus bekatdan chap chirog'ini yoqib qo'zg'alyapti. Orqadan o'ng tasmada ko'k mashina kelyapti. Ko'k mashina nima qiladi?",
+  "javoblar": [
+   "Avtobusga yo'l beradi",
+   "Tezlashib, avtobusdan oldin o'tadi",
+   "Signal berib, avtobusni to'xtatadi",
+   "Yo'l bermaydi, avtobus kutishi shart"
+  ],
+  "togri": 0,
+  "izoh": "Aholi punktida bekatdan qo'zg'alayotgan avtobus va trolleybusga yo'l beriladi. Avtobus ham yo'l berilganiga ishonib, keyin yuradi.",
+  "manba": "YHQ 133-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/235.png"
+ },
+ {
+  "id": 236,
+  "bob": "Manyovrlar",
+  "savol": "Chorrahadan tashqarida yo'l tor. Ko'k mashina o'ng chetdan qayrilib olmoqchi. Orqasidan sariq, qarshidan oq mashina kelyapti. Kimga yo'l beradi?",
+  "javoblar": [
+   "Ikkalasiga ham",
+   "Hech kimga, unga yo'l beriladi",
+   "Faqat sariq mashinaga",
+   "Faqat oq mashinaga"
+  ],
+  "togri": 0,
+  "izoh": "O'ng chetdan qayrilib olishga yo'l qo'yiladi, lekin haydovchi shu yo'nalishdagi va qarshidan kelayotgan transportga yo'l berishi shart.",
+  "manba": "YHQ 59-band",
+  "qiyinlik": 3,
+  "toifa": "B",
+  "rasm": "assets/savol/236.png"
+ },
+ {
+  "id": 237,
+  "bob": "Manyovrlar",
+  "savol": "Ikki tomonlama yo'l uzuq-uzuq chiziqlar bilan 3 ta tasmaga bo'lingan. Belgi yo'q. Ko'k mashina o'rta tasmada doim yursa bo'ladimi?",
+  "javoblar": [
+   "Ha, bu eng tez tasma hisoblanadi",
+   "Yo'q, unga umuman chiqib bo'lmaydi",
+   "Ha, o'ng tasma bo'sh bo'lsa ham",
+   "Yo'q, faqat manyovr uchun chiqiladi"
+  ],
+  "togri": 3,
+  "izoh": "Bunday yo'lda o'rta tasmaga faqat quvib o'tish, aylanib o'tish, chapga burilish va qayrilib olish uchun chiqiladi.",
+  "manba": "YHQ 66-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/237.png"
+ },
+ {
+  "id": 238,
+  "bob": "Manyovrlar",
+  "savol": "Yo'l tekis va tor. Ko'k mashina tomonida qulagan daraxt yotibdi, qarshidan qizil mashina kelyapti. Ikkalasi birga sig'maydi. Kim yo'l beradi?",
+  "javoblar": [
+   "Ko'k mashina",
+   "Qizil mashina",
+   "Kichikroq mashina",
+   "To'siqqa keyinroq yetgani"
+  ],
+  "togri": 0,
+  "izoh": "To'siq qaysi haydovchining tomonida bo'lsa, o'sha yo'l beradi. Ko'k mashina to'siq oldida kutib, keyin aylanib o'tadi.",
+  "manba": "YHQ 75-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/238.png"
+ },
+ {
+  "id": 239,
+  "bob": "Manyovrlar",
+  "savol": "Burilish yonida yo'l oldinga faqat 80 metrgacha ko'rinadi. Chiziq uzuq-uzuq, mashina yo'q. Shu joyda qayrilib olsa bo'ladimi?",
+  "javoblar": [
+   "Ha, avariya ishorasi yoqilsa",
+   "Ha, 50 metrdan ko'p ko'rinsa yetarli",
+   "Yo'q, ko'rinish 100 metrdan kam",
+   "Ha, chiziq uzuq-uzuq bo'lgani uchun"
+  ],
+  "togri": 2,
+  "izoh": "Yo'l biror yo'nalishda 100 metrdan kam ko'rinadigan joyda qayrilib olish taqiqlanadi. Orqaga yurish ham mumkin emas.",
+  "manba": "YHQ 62, 63-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 240,
+  "bob": "Tezlik",
+  "savol": "Ko'k mashina qizil mashina ortidan ketyapti. Oradagi masofa qanday bo'lishi kerak?",
+  "javoblar": [
+   "Boshqa mashina sig'maydigan darajada kam",
+   "Qizil keskin tormozlasa ham urilmaydigan",
+   "Har doim aniq 5 metr",
+   "Bitta mashina uzunligiga teng"
+  ],
+  "togri": 1,
+  "izoh": "Qoida bitta raqam bermaydi: masofa oldingi mashina keskin tormoz berganda ham to'qnashmaslikni kafolatlashi kerak. Tezlik va yo'lga qarab tanlanadi.",
+  "manba": "YHQ 73-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/240.png"
+ },
+ {
+  "id": 241,
+  "bob": "Quvib o'tish",
+  "savol": "Ko'k mashina ikkinchi darajali yo'lda (2.4), svetofor yo'q. Oldingi sekin mashinani chorrahaning o'zida quvib o'tsa bo'ladimi?",
+  "javoblar": [
+   "Ha, chorrahada svetofor bo'lmasa",
+   "Yo'q, bu yerda taqiqlangan",
+   "Ha, asosiy yo'l bo'sh bo'lsa",
+   "Ha, chap chirog'ini yoqsa"
+  ],
+  "togri": 1,
+  "izoh": "Tartibga solinmagan chorrahada asosiy hisoblanmaydigan yo'lda quvib o'tish taqiqlanadi. Tartibga solingan chorrahada ham mumkin emas.",
+  "manba": "YHQ 86-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/241.png"
+ },
+ {
+  "id": 242,
+  "bob": "Quvib o'tish",
+  "savol": "Har yo'nalishda bittadan tasma. Qizil mashina yuk mashinasini quvib o'tyapti. Ko'k mashina ham chiqib, qizilni quvib o'tsa bo'ladimi?",
+  "javoblar": [
+   "Ha, tovushli signal bersa",
+   "Ha, qizil sekinroq ketayotgan bo'lsa",
+   "Ha, qarshi tasma uzoqqacha bo'sh bo'lsa",
+   "Yo'q, quvib o'tayotganni quvish taqiqlangan"
+  ],
+  "togri": 3,
+  "izoh": "Quvib yoki aylanib o'tayotgan transport vositasini quvib o'tish taqiqlanadi. Avval oldingi manyovr tugashini kutish kerak.",
+  "manba": "YHQ 86-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/242.png"
+ },
+ {
+  "id": 243,
+  "bob": "To'xtash",
+  "savol": "Piyodalar o'tish joyiga 7 metr qoldi. Shu yerda yo'l chetida 2 daqiqaga to'xtasa bo'ladimi?",
+  "javoblar": [
+   "Ha, 5 metrdan ko'p qolgan bo'lsa bas",
+   "Ha, zebraning ustiga chiqmasa bas",
+   "Yo'q, kamida 10 metr qolishi kerak",
+   "Yo'q, kamida 30 metr qolishi kerak"
+  ],
+  "togri": 2,
+  "izoh": "Piyodalar o'tish joyida va undan oldin 10 metrdan kam masofada to'xtash taqiqlanadi, chunki mashina piyodani to'sib qo'yadi.",
+  "manba": "YHQ 91-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/243.png"
+ },
+ {
+  "id": 244,
+  "bob": "To'xtash",
+  "savol": "Ko'k mashina yo'l chetida to'xtadi. Chap yonidan velosipedchi yaqinlashyapti. Haydovchi eshigini hozir ochsa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, avval velosipedchini o'tkazadi",
+   "Ha, mashina to'liq to'xtagan bo'lsa",
+   "Ha, avariya ishorasi yoqilgan bo'lsa",
+   "Ha, velosipedchi aylanib o'tishi shart"
+  ],
+  "togri": 0,
+  "izoh": "Boshqa harakat ishtirokchilariga xalaqit bersa yoki xavf tug'dirsa, eshikni ochish taqiqlanadi. Avval ko'zguga qarash kerak.",
+  "manba": "YHQ 94-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/244.png"
+ },
+ {
+  "id": 245,
+  "bob": "Temir yo'l kesishmasi",
+  "savol": "Temir yo'l kesishmasiga 40 metr qoldi. Taqiqlovchi belgi yo'q. Mashinani shu yerda 1 soatga qoldirsa bo'ladimi?",
+  "javoblar": [
+   "Ha, 10 metrdan uzoq bo'lsa mumkin",
+   "Ha, belgi yo'q joyda mumkin",
+   "Yo'q, 100 metr yaqinida taqiqlangan",
+   "Yo'q, 50 metr yaqinida taqiqlangan"
+  ],
+  "togri": 3,
+  "izoh": "Temir yo'l kesishmasining ikkala tomonida 50 metr yaqinida to'xtab turish taqiqlanadi. Buning uchun alohida belgi shart emas.",
+  "manba": "YHQ 92-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 246,
+  "bob": "Umumiy tushunchalar",
+  "savol": "Haydovchi do'konga kirish uchun mashinani 20 daqiqaga atayin qoldirdi. Yo'lovchi ham, yuk ham yo'q. Qoidalarda bu nima deyiladi?",
+  "javoblar": [
+   "Yo'l berish",
+   "To'xtash",
+   "To'xtab turish",
+   "Majburiy to'xtash"
+  ],
+  "togri": 2,
+  "izoh": "10 daqiqadan uzoq, yo'lovchi yoki yuk bilan bog'liq bo'lmagan atayin to'xtash to'xtab turish deyiladi. 10 daqiqagacha bo'lsa, bu to'xtash.",
+  "manba": "YHQ 6-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 247,
+  "bob": "Umumiy tushunchalar",
+  "savol": "Tuman tushdi. Yo'lning ko'rinish masofasi necha metrdan kam bo'lsa, bu \"yetarlicha ko'rinmaslik\" hisoblanadi?",
+  "javoblar": [
+   "100 metr",
+   "200 metr",
+   "300 metr",
+   "500 metr"
+  ],
+  "togri": 2,
+  "izoh": "Yomg'ir, qor, tuman yoki g'ira-shira vaqtda yo'l 300 metrdan kam masofaga ko'rinsa, bu yetarlicha ko'rinmaslikdir. Bunda chiroqlar yoqiladi.",
+  "manba": "YHQ 6-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 248,
+  "bob": "Umumiy tushunchalar",
+  "savol": "Bir yo'nalishda 2 ta tasma bor. Ko'k mashina o'z tasmasida tezroq yurib, qo'shni tasmadagi oq mashinadan oldinga o'tdi. Bu qaysi harakat?",
+  "javoblar": [
+   "Quvib o'tish",
+   "Aylanib o'tish",
+   "Qayta tizilish",
+   "O'zib ketish"
+  ],
+  "togri": 3,
+  "izoh": "Ko'k mashina qarama-qarshi tasmaga chiqmadi, faqat tezroq yurdi. Bu o'zib ketish. Quvib o'tishda qarama-qarshi tasmaga chiqib, qaytiladi.",
+  "manba": "YHQ 6-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/248.png"
+ },
+ {
+  "id": 249,
+  "bob": "Umumiy tushunchalar",
+  "savol": "Tirbandlikda oldingizdagi mashinalar o'z tasmasida to'xtab turibdi. Qoidalarda ular \"to'siq\" hisoblanadimi?",
+  "javoblar": [
+   "Ha, agar 10 daqiqadan ortiq tursa",
+   "Yo'q, tirbandlikda to'xtagan mashina to'siq emas",
+   "Yo'q, mashina hech qachon to'siq bo'lmaydi",
+   "Ha, harakatsiz turgan har qanday mashina to'siq"
+  ],
+  "togri": 1,
+  "izoh": "To'siq bu buzilib qolgan mashina, tushgan yuk yoki yiqilgan daraxt kabi jism. Tirbandlik tufayli tasmasida to'xtagan mashina bunga kirmaydi.",
+  "manba": "YHQ 6-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/249.png"
+ },
+ {
+  "id": 250,
+  "bob": "Umumiy tushunchalar",
+  "savol": "Odam velosipedidan tushib, uni yetaklab ketyapti. Qoidalarga ko'ra u hozir kimga tenglashtiriladi?",
+  "javoblar": [
+   "Yo'lovchiga",
+   "Piyodaga",
+   "Haydovchiga",
+   "Velosipedchiga"
+  ],
+  "togri": 1,
+  "izoh": "Velosiped, moped, mototsikl yoki samokatni yetaklab ketayotgan odam piyodaga tenglashtiriladi. Velosipedchi esa uni boshqarib ketayotgan shaxs.",
+  "manba": "YHQ 6-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/250.png"
+ },
+ {
+  "id": 251,
+  "bob": "Umumiy tushunchalar",
+  "savol": "Shina yorilib, haydovchi to'xtash taqiqlangan joyda to'xtashga majbur bo'ldi. Boshqa iloji yo'q edi. Bu qoidabuzarlikmi?",
+  "javoblar": [
+   "Yo'q, bu majburiy to'xtash",
+   "Yo'q, agar 10 daqiqadan oshmasa",
+   "Ha, belgi hamma holatda amal qiladi",
+   "Ha, avval taqiq hududidan chiqish shart"
+  ],
+  "togri": 0,
+  "izoh": "Texnik nosozlik tufayli xavf tug'ilib to'xtash majburiy to'xtash deyiladi, bu qoidabuzarlik emas. Avariya ishorasi yoqiladi, belgi qo'yiladi va mashinani olib ketish choralari ko'riladi.",
+  "manba": "YHQ 6, 50, 51, 93-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 252,
+  "bob": "Umumiy tushunchalar",
+  "savol": "Ikki tomonlama yo'l o'rtasida qarama-qarshi yo'nalishlarni ajratuvchi xavfsizlik orolchasi bor. Ko'k mashina uni qaysi tomondan aylanib o'tadi?",
+  "javoblar": [
+   "O'ng tomondan",
+   "Qaysi tomon bo'sh bo'lsa, o'shandan",
+   "Chap tomondan",
+   "Piyoda turmagan tomondan"
+  ],
+  "togri": 0,
+  "izoh": "Ikki tomonlama yo'lda qarama-qarshi yo'nalishlarni ajratuvchi xavfsizlik orolchasi o'ng tomondan aylanib o'tiladi. Chapdan o'tish qarama-qarshi tasmaga olib chiqadi.",
+  "manba": "YHQ 6, 76-bandlar",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/252.png"
+ },
+ {
+  "id": 253,
+  "bob": "Haydovchining majburiyatlari",
+  "savol": "Haydovchi guvohnomasini uyda qoldirdi, ID-kartasi yonida. Xodimning plansheti ishlayapti. Guvohnoma qanday tekshiriladi?",
+  "javoblar": [
+   "Planshet orqali",
+   "Faqat qog'oz nusxasi bo'yicha",
+   "Haydovchining og'zaki so'zi bo'yicha",
+   "Uydan olib kelingandan keyin"
+  ],
+  "togri": 0,
+  "izoh": "Biometrik pasport yoki ID-karta yonida bo'lsa, haydovchilik guvohnomasi planshet orqali tekshiriladi. Planshetda aniqlab bo'lmasa, bu tartib ishlamaydi.",
+  "manba": "YHQ 7-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 254,
+  "bob": "Haydovchining majburiyatlari",
+  "savol": "Rul boshqarib ketayotgan haydovchi telefonda gaplashmoqchi. Qaysi usul taqiqlanmagan?",
+  "javoblar": [
+   "Bir qo'lda ushlab, tezlikni kamaytirib",
+   "Quloqchin orqali, qo'lni ishlatmasdan",
+   "Telefonni yelka bilan quloqqa qisib",
+   "Telefonni qo'lda ushlab, karnayini yoqib"
+  ],
+  "togri": 1,
+  "izoh": "Haydash paytida telefondan foydalanish taqiqlanadi. Faqat quloqchin yoki qo'lni ishlatmasdan gaplashish imkonini beradigan uskuna bundan mustasno.",
+  "manba": "YHQ 12-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 255,
+  "bob": "Haydovchining majburiyatlari",
+  "savol": "Yuk mashinasining ruxsat etilgan to'liq vazni 4 200 kg, tirkamasi yo'q. Uni boshqarish uchun qaysi toifa kerak?",
+  "javoblar": [
+   "B",
+   "C",
+   "D",
+   "BE"
+  ],
+  "togri": 1,
+  "izoh": "Ruxsat etilgan to'liq vazni 3 500 kg dan ortiq avtotransport uchun \"C\" toifa kerak. \"B\" toifa 3 500 kg dan oshmaydigan mashinalarga mo'ljallangan.",
+  "manba": "YHQ 8-band",
+  "qiyinlik": 1,
+  "toifa": "C"
+ },
+ {
+  "id": 256,
+  "bob": "Haydovchining majburiyatlari",
+  "savol": "Moped yoki skuterni boshqarish uchun haydovchilik guvohnomasida qaysi toifa bo'lishi kerak?",
+  "javoblar": [
+   "A1",
+   "A",
+   "B",
+   "C"
+  ],
+  "togri": 0,
+  "izoh": "Moped va skuterlar \"A1\" toifaga kiradi. \"A\" toifa esa mototsikl va elektromototsikllar uchun.",
+  "manba": "YHQ 8-band",
+  "qiyinlik": 1,
+  "toifa": "A"
+ },
+ {
+  "id": 257,
+  "bob": "Haydovchining majburiyatlari",
+  "savol": "Uzoq yo'lda haydovchi juda charchadi, ko'zi yumilib ketyapti va bu xavf tug'diryapti. Nima qilishi kerak?",
+  "javoblar": [
+   "Radioni baland qo'yib davom etishi",
+   "O'ng tasmaga o'tib davom etishi",
+   "Haydashni to'xtatishi",
+   "Oynani ochib, sekinroq yurishi"
+  ],
+  "togri": 2,
+  "izoh": "Yo'l harakati xavfsizligiga tahdid soladigan charchoqlik holatida transport vositasini boshqarish taqiqlanadi. Tezlikni kamaytirish bu taqiqni bekor qilmaydi.",
+  "manba": "YHQ 12-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 258,
+  "bob": "Haydovchining majburiyatlari",
+  "savol": "Mashina akangizniki, u yoningizda yo'q. Sug'urta polisi haydovchilar soni cheklanmagan, guvohnomangiz toifasi mos. Mashinani haydasangiz bo'ladimi?",
+  "javoblar": [
+   "Yo'q, notarial ishonchnoma olish shart",
+   "Ha, lekin faqat aholi punkti ichida",
+   "Yo'q, akangiz yoningizda o'tirishi shart",
+   "Ha, aka-uka yaqin qarindosh hisoblanadi"
+  ],
+  "togri": 3,
+  "izoh": "Polis cheklanmagan bo'lsa, egasining yaqin qarindoshlari (ota-ona, er-xotin, bolalar, aka-uka, opa-singil) mashinani boshqarishi mumkin. Qarindoshlikni DYHXX xodimi tekshiradi.",
+  "manba": "YHQ 7, 8-bandlar",
+  "qiyinlik": 3,
+  "toifa": "B"
+ },
+ {
+  "id": 259,
+  "bob": "Haydovchining majburiyatlari",
+  "savol": "Haydovchi rulni guvohnomasi yo'q do'stiga bermoqchi, o'zi yonida o'tirib nazorat qiladi. Yo'l bo'sh. Bu mumkinmi?",
+  "javoblar": [
+   "Yo'q, bunday shaxsga rulni topshirish taqiqlanadi",
+   "Ha, agar tezlik 20 km/soatdan oshmasa",
+   "Ha, egasi yonida o'tirsa bo'ladi",
+   "Ha, agar sug'urta polisi cheklanmagan bo'lsa"
+  ],
+  "togri": 0,
+  "izoh": "Tegishli toifadagi guvohnomasi yo'q shaxsga transport vositasini boshqarish uchun topshirish taqiqlanadi. Egasining yonida o'tirishi buni o'zgartirmaydi.",
+  "manba": "YHQ 12-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 260,
+  "bob": "Haydovchining majburiyatlari",
+  "savol": "Tunda yengil mashina yo'lda buzilib qoldi. Haydovchi ta'mirlash uchun qatnov qismiga chiqmoqchi. Avval nima qilishi shart?",
+  "javoblar": [
+   "Uzoqni yorituvchi farani yoqishi",
+   "IIOga xabar berib, javob kutishi",
+   "Kapotni ochib qo'yishi",
+   "Nur qaytargichli jilet kiyishi"
+  ],
+  "togri": 3,
+  "izoh": "Qorong'ida majburiy to'xtagan mashina haydovchisi ta'mirlash uchun qatnov qismiga chiqishdan oldin nur qaytargichli maxsus jilet kiyadi.",
+  "manba": "YHQ 11-band, \"e\" kichik bandi",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 261,
+  "bob": "Haydovchining majburiyatlari",
+  "savol": "Oldinda ko'k-qizil mayoqchasi yoniq kuzatuv mashinasi, ortidan bitta tasmada yaqin faralari yoniq 4 ta mashina saf bo'lib kelyapti. Siz (ko'k mashina) ular orasiga kirsangiz bo'ladimi?",
+  "javoblar": [
+   "Ha, agar burilish chirog'ini oldin yoqsa",
+   "Ha, agar oraliq masofa yetarli bo'lsa",
+   "Yo'q, jamlanma orasiga kirish taqiqlanadi",
+   "Yo'q, faqat chorrahada kirish mumkin"
+  ],
+  "togri": 2,
+  "izoh": "Ko'k yoki qizil mayoqchali mashina kuzatuvidagi 3 va undan ortiq mashina safi tashkiliy jamlanma deyiladi. Unga xalaqit berish va orasiga kirish taqiqlanadi.",
+  "manba": "YHQ 6, 12-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/261.png"
+ },
+ {
+  "id": 262,
+  "bob": "Yo'l-transport hodisasi",
+  "savol": "Ikki mashina to'qnashdi, jarohat yo'q, yo'l to'silmagan. Haydovchilar eng avval nima qilishi shart?",
+  "javoblar": [
+   "Avariya ishorasini yoqib, belgini o'rnatishi",
+   "Manzil almashib, joydan ketishi",
+   "Mashinalarni darhol yo'l chetiga surishi",
+   "Tushgan bo'laklarni yig'ib olishi"
+  ],
+  "togri": 0,
+  "izoh": "Haydovchilar darhol to'xtaydi, avariya ishorasini yoqadi va avariya belgisini qo'yadi. Mashina va hodisaga daxldor buyumlar joyidan qo'zg'atilmaydi.",
+  "manba": "YHQ 13-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 263,
+  "bob": "Yo'l-transport hodisasi",
+  "savol": "To'qnashgan ikki mashina yo'lni to'sib qo'ydi, jarohat yo'q. Qatnov qismini bo'shatishdan oldin nima qilish kerak?",
+  "javoblar": [
+   "Bo'laklarni yig'ib, izlarni tozalash",
+   "Guvohlar bilan mashinalar holati va izlarni qayd etish",
+   "Mashinalarni surib, joyini keyin eslab chizish",
+   "Sug'urta xodimi kelguncha yo'lni to'siq holda qoldirish"
+  ],
+  "togri": 1,
+  "izoh": "Avval mashinalar, buyumlar va izlar holati guvohlar ishtirokida, foto yoki video bilan ham qayd etiladi. Shundan keyin qatnov qismi bo'shatiladi.",
+  "manba": "YHQ 13-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/263.png"
+ },
+ {
+  "id": 264,
+  "bob": "Yo'l-transport hodisasi",
+  "savol": "Aholi punktidan tashqarida hodisa sodir bo'ldi. Avariya sababli to'xtash belgisi mashinadan kamida necha metr masofada qo'yiladi?",
+  "javoblar": [
+   "10 metr",
+   "15 metr",
+   "20 metr",
+   "30 metr"
+  ],
+  "togri": 3,
+  "izoh": "Aholi punktidan tashqarida bu masofa kamida 30 metr, aholi punktida esa kamida 15 metr. Belgi boshqalarni oldindan ogohlantirishi kerak.",
+  "manba": "YHQ 51-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/264.png"
+ },
+ {
+  "id": 265,
+  "bob": "Yo'l-transport hodisasi",
+  "savol": "Shoshilinch holat: tez yordam chaqirildi, yo'lakay mashina topilmadi. Haydovchi jarohatlangan kishini shifoxonaga o'zi olib bordi va ma'lumotlarini aytdi. Endi nima qiladi?",
+  "javoblar": [
+   "Hodisa joyiga qaytib keladi",
+   "Shifoxonada ertalabgacha qoladi",
+   "Uyiga borib, chaqiruvni kutadi",
+   "Mashinani ustaxonaga olib boradi"
+  ],
+  "togri": 0,
+  "izoh": "Avval tez yordam chaqiriladi, o'zi olib borish oxirgi chora. Shifoxonada o'zi va mashinasi haqida ma'lumot bergan haydovchi hodisa joyiga qaytib kelishi shart.",
+  "manba": "YHQ 13-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 266,
+  "bob": "Yo'l-transport hodisasi",
+  "savol": "Ikki sug'urtalangan mashina to'qnashdi: jarohat yo'q, aybdor aybiga iqror, nizo yo'q. Haydovchilar qaysi holda DYHXX yoki IIOga xabar bermasligi mumkin?",
+  "javoblar": [
+   "Hodisa tunda sodir bo'lgan bo'lsa",
+   "Ikkalasi og'zaki kelishib olsa",
+   "Sug'urta tartibida hodisa xabarnomasi tuzilsa",
+   "Zararni aybdor joyida naqd to'lasa"
+  ],
+  "togri": 2,
+  "izoh": "Sug'urta qoidalaridagi barcha shartlar bajarilib, hodisa xabarnomasi tuzilsa, xabar bermaslik mumkin. Jarohat, mastlik, nizo yoki uchinchi mashina bo'lsa, bu tartib ishlamaydi.",
+  "manba": "YHQ 14-band; VM 141-son qarori, 47²-band",
+  "qiyinlik": 3,
+  "toifa": "B"
+ },
+ {
+  "id": 267,
+  "bob": "Maxsus ishoralar",
+  "savol": "Mashina yo'lda to'satdan to'xtab qoldi, avariya chiroqlari esa ishlamayapti. Haydovchi nima qiladi?",
+  "javoblar": [
+   "Chap burilish chirog'ini yoqib qo'yadi",
+   "Uzoqni yorituvchi farani yoqadi",
+   "Avariya belgisini darhol o'rnatadi",
+   "Tovushli signalni to'xtovsiz beradi"
+  ],
+  "togri": 2,
+  "izoh": "To'satdan to'xtaganda avariya yorug'lik ishorasi yoqiladi. U ishlamasa, avariya sababli to'xtash belgisi darhol o'rnatiladi.",
+  "manba": "YHQ 51-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 268,
+  "bob": "Maxsus ishoralar",
+  "savol": "Haydovchining burilish chirog'i ishlamay qoldi. U chap qo'lini tirsakdan to'g'ri burchak ostida bukib, yuqoriga ko'tardi. Bu nimani bildiradi?",
+  "javoblar": [
+   "Orqaga yurishni",
+   "To'xtashni",
+   "Chapga burilishni",
+   "O'ngga burilishni"
+  ],
+  "togri": 3,
+  "izoh": "Chap qo'l tirsakdan bukilib yuqoriga ko'tarilsa, bu o'ngga burilish. Chapga burilishda chap qo'l yonga uzatiladi, to'xtashda qo'l yuqoriga ko'tariladi.",
+  "manba": "YHQ 45-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 269,
+  "bob": "Maxsus ishoralar",
+  "savol": "Qaysi holatda tovushli signal berish mumkin?",
+  "javoblar": [
+   "Hovliga kelib, yo'lovchini chaqirishda",
+   "Shahardan tashqarida quvib o'tishdan ogohlantirishda",
+   "Shaharda tirbandlikni tezlashtirishda",
+   "Tanish haydovchi bilan salomlashishda"
+  ],
+  "togri": 1,
+  "izoh": "Tovushli signal aholi punktidan tashqarida quvib o'tishdan ogohlantirish va hodisaning oldini olish uchun beriladi. Boshqa hollarda taqiqlanadi.",
+  "manba": "YHQ 48-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 270,
+  "bob": "Yoritish asboblari",
+  "savol": "Kunduzi kuchli yomg'ir quyib yubordi. Yengil mashinada qaysi chiroqlar yoqilishi kerak?",
+  "javoblar": [
+   "Faqat gabarit chiroqlari",
+   "Faqat avariya ishorasi",
+   "Kunduzi chiroq yoqish shart emas",
+   "Yaqinni yorituvchi faralar"
+  ],
+  "togri": 3,
+  "izoh": "Kuchli yomg'ir yoki qor yog'ayotganda kunduzi ham yaqinni yorituvchi faralar yoqiladi. Gabarit chiroqlarining o'zi yetarli emas.",
+  "manba": "YHQ 138-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 271,
+  "bob": "Yoritish asboblari",
+  "savol": "Tun, havo ochiq, yo'l uzoqqacha ko'rinadi. Tumanga qarshi orqa chiroqni yoqib yursa bo'ladimi?",
+  "javoblar": [
+   "Ha, agar yo'l yoritilmagan bo'lsa",
+   "Ha, qorong'i vaqtda uni doim yoqish mumkin",
+   "Yo'q, u faqat yetarlicha ko'rinmaydigan sharoitda yoqiladi",
+   "Yo'q, u faqat to'xtab turganda yoqiladi"
+  ],
+  "togri": 2,
+  "izoh": "Tumanga qarshi orqa chiroqni faqat yetarlicha ko'rinmaydigan sharoitda yoqish mumkin. Tunning o'zi bunga asos bo'lmaydi.",
+  "manba": "YHQ 140-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 272,
+  "bob": "Shatakka olish",
+  "savol": "Ko'k mashina buzilgan oq mashinani shatakka olib, yo'lga chiqmoqchi. Avariya ishorasi qaysi mashinada yoqiladi?",
+  "javoblar": [
+   "Oq mashinada",
+   "Hech birida, bu faqat to'xtaganda kerak",
+   "Ikkalasida ham",
+   "Ko'k mashinada"
+  ],
+  "togri": 0,
+  "izoh": "Avariya ishorasi shatakka olingan mashinada yoqiladi. Shatakka olib ketayotgan mashinada esa kunduzi yaqinni yorituvchi faralar yoqiladi.",
+  "manba": "YHQ 50, 138-bandlar",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/272.png"
+ },
+ {
+  "id": 273,
+  "bob": "Shatakka olish",
+  "savol": "Shatakka olingan oq mashinaning avariya chiroqlari ishlamaydi. Nima qilish kerak?",
+  "javoblar": [
+   "Uning orqasiga avariya belgisini o'rnatish",
+   "Oq mashinaning o'ng burilish chirog'ini yoqish",
+   "Har chorrahada tovushli signal berish",
+   "Shatakchining orqasiga avariya belgisini o'rnatish"
+  ],
+  "togri": 0,
+  "izoh": "Shatakka olingan mashinada avariya ishorasi bo'lmasa yoki ishlamasa, uning orqa qismiga avariya sababli to'xtash belgisi o'rnatiladi.",
+  "manba": "YHQ 52-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/273.png"
+ },
+ {
+  "id": 274,
+  "bob": "Shatakka olish",
+  "savol": "Buzilgan mashinaning ishchi tormozi ishlamaydi, haqiqiy vazni 0,9 tonna. Shatakchining haqiqiy vazni 2 tonna. Uni qanday olib ketish mumkin?",
+  "javoblar": [
+   "Qattiq ulagich bilan",
+   "Egiluvchan ulagich bilan, 6 metr oraliqda",
+   "Egiluvchan ulagich bilan, 4 metr oraliqda",
+   "Uni hech qanday usulda shatakka olib bo'lmaydi"
+  ],
+  "togri": 0,
+  "izoh": "Tormozi ishlamaydigan mashina shatakchi vaznining yarmidan og'ir bo'lmasa, uni faqat qattiq ulagich bilan yoki qisman ortib shatakka olish mumkin.",
+  "manba": "YHQ 145-band",
+  "qiyinlik": 3,
+  "toifa": "B"
+ },
+ {
+  "id": 275,
+  "bob": "Haydashni o'rgatish",
+  "savol": "O'quv mashinasida rulda o'quvchi, yonida o'rgatuvchi o'tiribdi. Qoidalarga ko'ra kim haydovchi hisoblanadi?",
+  "javoblar": [
+   "O'rgatuvchi",
+   "O'quvchi",
+   "Ikkalasi ham",
+   "Avtomaktab rahbari"
+  ],
+  "togri": 0,
+  "izoh": "Transport vositasini boshqarish o'rgatilayotganda o'rgatuvchi shaxs haydovchi hisoblanadi, garchi rulda o'quvchi o'tirgan bo'lsa ham.",
+  "manba": "YHQ 6-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 276,
+  "bob": "Haydashni o'rgatish",
+  "savol": "O'quvchi birinchi marta rulga o'tirmoqchi. Dastlabki mashg'ulot qayerda o'tkazilishi kerak?",
+  "javoblar": [
+   "Turar joy dahasi ichidagi yo'lda",
+   "Yopiq maydonchada yoki avtodromda",
+   "Mashina kam qatnaydigan ko'chada",
+   "Shahardan tashqaridagi bo'sh yo'lda"
+  ],
+  "togri": 1,
+  "izoh": "Dastlabki o'rgatish yopiq maydoncha yoki avtodromda o'tadi. Yo'lga faqat boshqarish ko'nikmasi bor o'quvchi o'rgatuvchi bilan chiqadi.",
+  "manba": "YHQ 146, 147-bandlar",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 277,
+  "bob": "Haydashni o'rgatish",
+  "savol": "Mashg'ulot vaqtida o'rgatuvchida tegishli toifadagi guvohnomadan tashqari yana qaysi hujjat bo'lishi shart?",
+  "javoblar": [
+   "O'quvchining imtihon varaqasi",
+   "Haydashni o'rgatish huquqini beruvchi hujjat",
+   "O'quvchining tibbiy ma'lumotnomasi",
+   "Avtodrom rahbarining ruxsat xati"
+  ],
+  "togri": 1,
+  "izoh": "O'rgatuvchida ikkita hujjat bo'ladi: haydashni o'rgatish huquqini beruvchi hujjat va shu toifadagi haydovchilik guvohnomasi.",
+  "manba": "YHQ 148-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 278,
+  "bob": "Haydashni o'rgatish",
+  "savol": "O'quv mashinasini o'quvchi boshqarib ketyapti. Kimga xavfsizlik kamarini taqmaslikka ruxsat beriladi?",
+  "javoblar": [
+   "Rulda o'tirgan o'quvchiga",
+   "Ikkalasiga ham",
+   "Amaliy mashg'ulot instruktoriga",
+   "Hech kimga"
+  ],
+  "togri": 2,
+  "izoh": "O'quvchi boshqarayotgan vaqtda amaliy mashg'ulotlar instruktoriga kamar taqmaslikka ruxsat bor. Ruldagi o'quvchi kamar taqishi shart.",
+  "manba": "YHQ 9-band",
+  "qiyinlik": 3,
+  "toifa": "B"
+ },
+ {
+  "id": 279,
+  "bob": "Odam va yuk tashish",
+  "savol": "Ota 10 yoshli o'g'lini mototsiklning orqa o'rindig'ida olib ketmoqchi, bolaga motoshlem ham olgan. Bu mumkinmi?",
+  "javoblar": [
+   "Yo'q, bola 12 yoshga to'lmagan",
+   "Yo'q, bola 16 yoshga to'lmagan",
+   "Ha, motoshlem qadalgan bo'lsa",
+   "Ha, tezlik 30 km/soatdan oshmasa"
+  ],
+  "togri": 0,
+  "izoh": "12 yoshga to'lmagan bolani mototsiklning orqa o'rindig'ida tashish taqiqlanadi. Motoshlem bu taqiqni bekor qilmaydi.",
+  "manba": "YHQ 159-band",
+  "qiyinlik": 1,
+  "toifa": "A"
+ },
+ {
+  "id": 280,
+  "bob": "Odam va yuk tashish",
+  "savol": "Yuk mashinasi yukxonasi odam tashishga moslashtirilmagan. Unda kim ketishi mumkin?",
+  "javoblar": [
+   "Kabinaga sig'magan har qanday ishchi",
+   "Yo'ldan olingan yo'lovchi, bort yonida o'tirib",
+   "Haydovchining qarindoshlari, tik turgan holda",
+   "Yukni kuzatib borayotgan kishi, pastdagi o'rindiqda"
+  ],
+  "togri": 3,
+  "izoh": "Bunday yukxonada faqat yukni olishga borayotgan yoki kuzatib borayotgan shaxslar bo'ladi. O'rindiq bort sathidan pastda bo'lishi kerak.",
+  "manba": "YHQ 154-band",
+  "qiyinlik": 2,
+  "toifa": "C"
+ },
+ {
+  "id": 281,
+  "bob": "Odam va yuk tashish",
+  "savol": "Bitta avtobus o'quvchilar guruhini kunduzi shahar ichidagi ekskursiyaga tashkiliy olib ketyapti. YHQga ko'ra avtobusda haydovchidan tashqari kim bo'lishi shart?",
+  "javoblar": [
+   "Katta yoshli kuzatib boruvchi",
+   "Avtobekat nazoratchisi",
+   "Avtobus egasining vakili",
+   "Hech kim, haydovchining o'zi yetarli"
+  ],
+  "togri": 0,
+  "izoh": "Bolalar guruhini tashkiliy tashishda katta yoshli kuzatib boruvchi bo'lishi shart. Avtobus oldi va orqasiga maxsus taniqlik belgisi ham qo'yiladi.",
+  "manba": "YHQ 156-band",
+  "qiyinlik": 1,
+  "toifa": "D"
+ },
+ {
+  "id": 282,
+  "bob": "Odam va yuk tashish",
+  "savol": "Yo'lda yuk siljib, orqa davlat raqamini to'sib qo'ydi. Uni joyida to'g'rilashning iloji bo'lmadi. Haydovchi nima qilishi shart?",
+  "javoblar": [
+   "Keyingi harakatlanishni to'xtatishi",
+   "Manzilgacha sekin yetib borishi",
+   "Avariya ishorasini yoqib davom etishi",
+   "Raqamni qog'ozga yozib, yukka yopishtirishi"
+  ],
+  "togri": 0,
+  "izoh": "Yuk davlat raqamini to'smasligi kerak. Haydovchi buni bartaraf etadi, iloji bo'lmasa, keyingi harakatlanishni to'xtatadi.",
+  "manba": "YHQ 162-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 283,
+  "bob": "Yo'lovchilar",
+  "savol": "Kamar taqishdan ozod etilmagan yo'lovchi old o'rindiqda o'tirdi. U xavfsizlik kamarini qachon taqishi shart?",
+  "javoblar": [
+   "Aholi punktidan chiqqanda",
+   "Tezlik 40 km/soatdan oshganda",
+   "Mashina asosiy yo'lga chiqqanda",
+   "Harakat boshlanishidan oldin"
+  ],
+  "togri": 3,
+  "izoh": "Haydovchi va old o'rindiqdagi yo'lovchi kamarni harakatni boshlashdan oldin taqadi. Tezlik va yo'l turi buni o'zgartirmaydi.",
+  "manba": "YHQ 9, 23-bandlar",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 284,
+  "bob": "Yo'lovchilar",
+  "savol": "Oq mashinaning o'ng eshigi devorga taqalib, ochilmayapti. Yo'lovchi chapdan, qatnov qismi tomondan tushsa bo'ladimi?",
+  "javoblar": [
+   "Ha, istalgan paytda, hech qanday shartsiz",
+   "Ha, lekin mashina sekin yurib turganda",
+   "Yo'q, bu tomondan tushish doim taqiqlangan",
+   "Ha, xavf tug'dirmasa va xalaqit bermasa"
+  ],
+  "togri": 3,
+  "izoh": "Trotuar yoki yo'l yoqasi tomondan tushib bo'lmasa, qatnov qismi tomondan tushish mumkin. Shart: xavf tug'dirmaslik va xalaqit bermaslik.",
+  "manba": "YHQ 23-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/284.png"
+ },
+ {
+  "id": 285,
+  "bob": "Yo'lovchilar",
+  "savol": "Bortli yuk mashinasi yukxonasida odam tashilmoqda. Mashina yurib ketayotganda yo'lovchiga nima taqiqlanadi?",
+  "javoblar": [
+   "Bosh kiyim kiyish",
+   "Boshqa yo'lovchi bilan gaplashish",
+   "Mahkamlangan o'rindiqda o'tirish",
+   "Tik turish"
+  ],
+  "togri": 3,
+  "izoh": "Harakatlanayotgan bortli yuk mashinasida tik turish, bortda yoki undan baland yuk ustida o'tirish taqiqlanadi. Buni haydovchi nazorat qiladi.",
+  "manba": "YHQ 24-band",
+  "qiyinlik": 1,
+  "toifa": "C"
+ },
+ {
+  "id": 286,
+  "bob": "Piyodalar",
+  "savol": "Trotuar ham, yo'l yoqasi ham yo'q. Yuksiz piyoda qatnov qismining chetidan yurmoqda. U qaysi yo'nalishda yurishi kerak?",
+  "javoblar": [
+   "Transport harakati bilan bir tomonga",
+   "Transport harakatiga qarama-qarshi",
+   "Yo'l o'rtasidagi chiziq bo'ylab",
+   "Qaysi tomon qulay bo'lsa, o'sha tomonga"
+  ],
+  "togri": 1,
+  "izoh": "Qatnov qismi chetida yurgan piyoda mashinalarga qarama-qarshi yurishi kerak. Velosiped yetaklagan odam esa transport yo'nalishi bo'ylab yuradi.",
+  "manba": "YHQ 15-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/286.png"
+ },
+ {
+  "id": 287,
+  "bob": "Piyodalar",
+  "savol": "Avtobusdan tushgan piyoda yo'lning narigi tomoniga o'tmoqchi. Avtobus bekatda turibdi. U avtobusning qaysi tomonidan o'tadi?",
+  "javoblar": [
+   "Haydovchi ko'rsatgan tomondan",
+   "Istalgan tomonidan",
+   "Orqa tomonidan",
+   "Old tomonidan"
+  ],
+  "togri": 2,
+  "izoh": "Piyoda to'xtab turgan avtobus va trolleybusning orqa tomonidan, tramvayning esa old tomonidan o'tadi.",
+  "manba": "YHQ 17, 19-bandlar",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/287.png"
+ },
+ {
+  "id": 288,
+  "bob": "Piyodalar",
+  "savol": "Piyoda yo'lni to'liq o'tishga ulgurmadi, xavfsizlik orolchasi yo'q. U qayerda to'xtashi kerak?",
+  "javoblar": [
+   "O'zi turgan tasmaning o'rtasida",
+   "Qarama-qarshi oqimlarni ajratuvchi chiziqda",
+   "Eng yaqin to'xtagan mashina oldida",
+   "Orqaga yugurib, chiqqan trotuarida"
+  ],
+  "togri": 1,
+  "izoh": "Ulgurmagan piyoda xavfsizlik orolchasida to'xtaydi. U bo'lmasa, qarama-qarshi yo'nalishdagi oqimlarni ajratuvchi chiziqda to'xtaydi.",
+  "manba": "YHQ 20-band",
+  "qiyinlik": 2,
+  "toifa": "B",
+  "rasm": "assets/savol/288.png"
+ },
+ {
+  "id": 289,
+  "bob": "Velosiped va mopedlar",
+  "savol": "Elektrosamokatdagi yigit piyodalar o'tish joyidan yo'lning narigi tomoniga o'tmoqchi. U qanday o'tishi kerak?",
+  "javoblar": [
+   "Samokatda, piyodalar bo'lmasa",
+   "Samokatda, bir oyog'ini yerga tekkizib",
+   "Samokatdan tushib, uni yetaklab",
+   "Samokatda, 10 km/soatdan oshmay"
+  ],
+  "togri": 2,
+  "izoh": "Piyodalar o'tish joyida elektrosamokatni minib yurish taqiqlanadi. Undan tushib, yetaklab o'tish mumkin.",
+  "manba": "YHQ 12-1-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/289.png"
+ },
+ {
+  "id": 290,
+  "bob": "Velosiped va mopedlar",
+  "savol": "Yo'lda moped yoki skuter boshqarishga kamida necha yoshdan ruxsat etiladi?",
+  "javoblar": [
+   "12 yoshdan",
+   "14 yoshdan",
+   "16 yoshdan",
+   "18 yoshdan"
+  ],
+  "togri": 2,
+  "izoh": "Yo'lda moped va skuterni 16 yoshdan boshqarish mumkin. Velosiped, elektrosamokat va arava uchun chegara 14 yosh.",
+  "manba": "YHQ 165-band",
+  "qiyinlik": 1,
+  "toifa": "A"
+ },
+ {
+  "id": 291,
+  "bob": "Velosiped va mopedlar",
+  "savol": "Velosiped yo'lkasi trotuar bilan kesishadi. Velosipedchi va piyoda bir vaqtda yaqinlashdi. Kim yo'l beradi?",
+  "javoblar": [
+   "Keyinroq yetib kelgani",
+   "Velosipedchi",
+   "O'ng tomonda turgani",
+   "Piyoda"
+  ],
+  "togri": 1,
+  "izoh": "Velosiped yo'lkasi piyodalar yo'lkasi yoki trotuar bilan kesishganda velosiped va elektrosamokat piyodaga yo'l beradi.",
+  "manba": "YHQ 169-band",
+  "qiyinlik": 1,
+  "toifa": "B",
+  "rasm": "assets/savol/291.png"
+ },
+ {
+  "id": 292,
+  "bob": "Velosiped va mopedlar",
+  "savol": "Velosipedda oyoq qo'ygichli qo'shimcha o'rindiq bor. Unda 9 yoshli bolani olib yursa bo'ladimi?",
+  "javoblar": [
+   "Ha, bola 12 yoshga to'lmagan bo'lsa",
+   "Yo'q, bunday o'rindiqda 7 yoshgacha bola tashiladi",
+   "Ha, velosipedchi 18 yoshga to'lgan bo'lsa",
+   "Yo'q, velosipedda hech kimni tashib bo'lmaydi"
+  ],
+  "togri": 1,
+  "izoh": "Velosipedda odam tashish taqiqlanadi. Istisno faqat bitta: oyoq qo'ygichli qo'shimcha o'rindiqda 7 yoshgacha bo'lgan bola.",
+  "manba": "YHQ 168-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 293,
+  "bob": "Velosiped va mopedlar",
+  "savol": "Cho'pon podani yo'ldan ruxsat etilgan joyda haydab o'tmoqchi, lekin qorong'i tushib qoldi. Nima qilishi kerak?",
+  "javoblar": [
+   "Podani kichik to'dalarga bo'lib o'tkazishi",
+   "Mashinalarni to'xtatib, tez o'tkazishi",
+   "Yorug' vaqtgacha podani yo'ldan o'tkazmasligi",
+   "Oldinda qizil chiroq ko'tarib o'tkazishi"
+  ],
+  "togri": 2,
+  "izoh": "Podani ruxsat etilgan joydan ham qorong'i vaqtda va yetarlicha ko'rinmaydigan sharoitda haydab o'tish taqiqlanadi.",
+  "manba": "YHQ 173-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 294,
+  "bob": "Taniqlik belgilari",
+  "savol": "Haydovchilik stajingiz 1 yil. Yengil mashina orqasiga sariq fonli \"!\" belgisini qo'yish majburiymi?",
+  "javoblar": [
+   "Ha, staj 3 yilga yetguncha majburiy",
+   "Ha, staj 2 yilga yetguncha majburiy",
+   "Yo'q, bunday belgi Qoidalarda yo'q",
+   "Yo'q, bu haydovchining xohishiga bog'liq"
+  ],
+  "togri": 3,
+  "izoh": "\"Haydovchilikni endi boshlagan\" belgisi staji 2 yildan kam haydovchilar uchun. U haydovchining xohishiga ko'ra o'rnatiladi.",
+  "manba": "YHQ 176-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 295,
+  "bob": "Taniqlik belgilari",
+  "savol": "Oldingi mashina orqasida qizil hoshiyali oq uchburchak ichida \"T\" harfi bor. Bu nimani bildiradi?",
+  "javoblar": [
+   "Mashina taksi bo'lib ishlaydi",
+   "Shinalari turumlangan (tishli, shipli)",
+   "Mashina tirkama tortib ketyapti",
+   "Mashinada tez buziladigan yuk bor"
+  ],
+  "togri": 1,
+  "izoh": "\"T\" harfli uchburchak \"Turumlangan\" belgisi. U tishli yoki shipli shinasi bor mexanik transport vositasining orqasiga qo'yiladi.",
+  "manba": "YHQ 176-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 296,
+  "bob": "Taniqlik belgilari",
+  "savol": "Mashinada sariq doira ichida uchta qora nuqta tushirilgan belgi bor. Uni kim boshqaryapti?",
+  "javoblar": [
+   "Shifokor haydovchi",
+   "Ko'rish qobiliyati past haydovchi",
+   "Kar haydovchi",
+   "Endi haydashni boshlagan haydovchi"
+  ],
+  "togri": 2,
+  "izoh": "Uchta qora doira tushirilgan sariq doira \"Kar haydovchi\" belgisidir. U mashinaning old va orqa tomonlariga qo'yiladi.",
+  "manba": "YHQ 176-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 297,
+  "bob": "Taniqlik belgilari",
+  "savol": "Mashina egiluvchan ulagich (arqon) bilan shatakka olindi. Arqonga kamida nechta qizil-oq chiziqli belgi o'rnatiladi?",
+  "javoblar": [
+   "1 ta",
+   "2 ta",
+   "3 ta",
+   "4 ta"
+  ],
+  "togri": 1,
+  "izoh": "Egiluvchan ulagich boshqalarga ko'rinishi uchun unga kamida ikkita qizil-oq chiziqli bayroqcha yoki kvadrat belgi o'rnatiladi.",
+  "manba": "YHQ 177-band",
+  "qiyinlik": 1,
+  "toifa": "B"
+ },
+ {
+  "id": 298,
+  "bob": "Texnik holat",
+  "savol": "Yengil mashinaning old o'qidagi chap va o'ng shinalar naqshi har xil, ikkalasi ham yangi. Shu holda yursa bo'ladimi?",
+  "javoblar": [
+   "Yo'q, to'rtala shina ham yangi bo'lishi shart",
+   "Ha, agar shinalar o'lchami bir xil bo'lsa",
+   "Ha, ikkala shina ham yangi bo'lgani uchun",
+   "Yo'q, bitta o'qda har xil naqshli shina taqiqlangan"
+  ],
+  "togri": 3,
+  "izoh": "Bitta o'qqa har xil o'lchamli, har xil konstruksiyali yoki har xil naqshli shina o'rnatilgan bo'lsa, mashinadan foydalanish taqiqlanadi.",
+  "manba": "YHQ 3-ilova, 5.5-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 299,
+  "bob": "Texnik holat",
+  "savol": "Kuchli yomg'irda oyna tozalagich ishlamay qoldi, joyida tuzatib bo'lmadi. Mashinani ustaxonaga qanday olib borish mumkin?",
+  "javoblar": [
+   "O'zi yurib, 20 km/soatdan oshmay",
+   "O'zi yurib, avariya ishorasini yoqib",
+   "O'zi yurib, oynani qo'lda artib turib",
+   "Evakuatorda yoki shatakka olib"
+  ],
+  "togri": 3,
+  "izoh": "Yomg'irda oyna tozalagichi ishlamaydigan mashinani boshqarish taqiqlanadi. Tuzatib bo'lmasa, u evakuator yoki shatak bilan olib boriladi.",
+  "manba": "YHQ 12-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ },
+ {
+  "id": 300,
+  "bob": "Texnik holat",
+  "savol": "Oynani qoraytirishga ruxsatnoma yo'q. Yengil mashina old yon oynalarining yorug'lik o'tkazuvchanligi kamida qancha bo'lishi kerak?",
+  "javoblar": [
+   "50 foiz",
+   "60 foiz",
+   "70 foiz",
+   "90 foiz"
+  ],
+  "togri": 2,
+  "izoh": "Old va yon oynalar yorug'likning kamida 70 foizini o'tkazishi kerak. Undan kam bo'lsa va ruxsatnoma bo'lmasa, mashinadan foydalanib bo'lmaydi.",
+  "manba": "YHQ 3-ilova, 7.4-band",
+  "qiyinlik": 2,
+  "toifa": "B"
+ }
+]
